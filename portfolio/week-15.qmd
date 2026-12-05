@@ -1,7 +1,7 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
@@ -23,5 +23,40 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: person/character/state map dan performance plan
+
+Capstone mengintegrasikan seluruh rangkaian: presentasi hasil pilot **Belajar Bareng STI 2025** kepada koordinator angkatan dan perwakilan peserta untuk memutuskan kelanjutan kegiatan.
+
+| Person | Character | State awal (dugaan) | Objective |
+|---|---|---|---|
+| Koordinator angkatan | Pragmatis, peduli beban | Desire | Keputusan lanjut/ubah/berhenti |
+| Perwakilan peserta | Antusias tapi sibuk | Interest | Masukan format |
+| Pemandu | Lelah tapi peduli | Desire | Beban yang adil |
+
+## Alur performance (rencana)
+
+1. **Target:** buka dengan pertanyaan tentang kebutuhan mereka, bukan dengan klaim keberhasilan.
+2. **Attention:** tampilkan satu temuan nyata dari form feedback.
+3. **Interest:** paparkan data kehadiran apa adanya, termasuk yang kurang.
+4. **Desire:** hubungkan dengan desired state yang disepakati di Minggu 9.
+5. **Action:** ajukan tiga opsi (lanjut, ubah format, berhenti) dan minta keputusan dengan owner dan deadline.
+
+**"No" sebagai outcome kompeten:** jika data tidak memenuhi threshold, saya siap mengusulkan berhenti dengan rapi sambil menjaga relasi.
+
+## Rencana evidence
+
+- Rekaman atau transkrip (dengan izin), dan catatan observer dari satu teman.
+- Decisive adaptation: catat satu momen ketika saya mengubah pendekatan karena respons audiens.
+- AI critique: bandingkan saran AI di Minggu 14 dengan yang benar-benar berguna.
+- Refleksi pribadi tentang perubahan cara saya berkomunikasi sejak Minggu 9.
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

@@ -1,7 +1,7 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
@@ -21,5 +21,42 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: barrier dan authority map
+
+| Pihak | Authority | Barrier yang mungkin | Yang dibutuhkan |
+|---|---|---|---|
+| Koordinator akademik angkatan | Menyebarkan info resmi ke angkatan | Waktu terbatas, takut kegiatan sepi | Rencana pilot yang kecil dan jelas |
+| Pengelola ruang / kampus | Izin ruang | Prosedur peminjaman | Pengajuan H-3 dengan penanggung jawab |
+| Teman yang kuat di materi | Menjadi pemandu sesi | Tidak mau terlihat "mengajar" | Peran fasilitator, bukan dosen |
+| Saya | Menyusun jadwal, form, dan rekap | Waktu kuliah sendiri | Pembagian tugas yang jelas |
+
+## Options dan trade-off
+
+| Opsi | Kelebihan | Trade-off |
+|---|---|---|
+| A. Sesi tatap muka mingguan | Interaksi kuat | Perlu ruang dan jadwal |
+| B. Sesi daring malam hari | Mudah diikuti | Partisipasi pasif |
+| C. Hybrid: tatap muka + rekap tertulis | Inklusif | Butuh notulis |
+| D. Micro-agreement: satu sesi percobaan | Risiko kecil, menghasilkan evidence | Belum ada komitmen jangka panjang |
+
+Rekomendasi rencana: **D lalu C**. Satu sesi percobaan menghasilkan evidence untuk keputusan berikutnya.
+
+## Draf agreement yang akan diajukan
+
+| Action | Owner | Deadline | Bukti |
+|---|---|---|---|
+| Polling waktu sesi percobaan | Saya | [tanggal] | Tangkapan layar hasil polling |
+| Pengumuman di grup angkatan | Koordinator | [tanggal] | Pesan pengumuman |
+| Peminjaman ruang | Saya | H-3 sesi | Bukti peminjaman |
+| Review hasil sesi | Saya + koordinator | H+2 sesi | Rekap form kepuasan |
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

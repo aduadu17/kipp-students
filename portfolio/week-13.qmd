@@ -1,7 +1,7 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
@@ -21,5 +21,49 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: public character, target, objective, dan TAIDA map
+
+| Elemen | Rencana |
+|---|---|
+| Public character | Mahasiswa yang mengajak, bukan "panitia resmi"; jujur bahwa ini pilot |
+| Target public | Angkatan STI 2025 (grup angkatan dan media sosial internal) |
+| Objective | Peserta mendaftar sesi berikutnya |
+| Target | Mahasiswa yang merasa tertinggal tapi enggan bertanya |
+| Attention | Pertanyaan pembuka yang relatable |
+| Interest | Format sesi singkat dan jelas |
+| Desire | Hasil pilot (diisi dengan data nyata) |
+| Action | Satu tautan pendaftaran |
+
+## Draf public artifact (siap disesuaikan dengan data nyata)
+
+> **Pernah nunda nanya karena takut pertanyaannya "terlalu dasar"?**
+>
+> Kami membuka **Belajar Bareng STI 2025**: sesi 90 menit tiap minggu untuk membahas materi yang paling sering bikin bingung.
+>
+> - Kirim pertanyaanmu H-1 lewat form, anonim boleh.
+> - Pemandu bergantian, sesama mahasiswa, bukan kelas tambahan.
+> - Rekap tertulis dibagikan untuk yang tidak bisa hadir.
+>
+> Hasil sesi percobaan: **[isi data nyata: jumlah peserta dan hasil form]**.
+>
+> Masih pilot, jadi masukanmu menentukan formatnya.
+> 👉 Daftar sesi berikutnya: **[tautan]** · Waktu: **[jadwal]** · Tempat: **[ruang]**
+
+## Context-collapse dan reputation check
+
+- [ ] Tidak mengklaim kegiatan resmi himpunan/prodi tanpa izin.
+- [ ] Tidak menjanjikan kenaikan nilai.
+- [ ] Data hasil pilot sesuai rekap form yang sebenarnya.
+- [ ] Tidak ada nama/foto peserta tanpa izin.
+- [ ] Rencana koreksi: jika ada info salah (jadwal/ruang), kirim ralat di kanal yang sama dalam 24 jam.
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

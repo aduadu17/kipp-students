@@ -1,7 +1,7 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
@@ -21,5 +21,39 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: stakeholder person map dan multi-state TAIDA
+
+| Stakeholder | Position (dugaan) | Interest | Constraint | State TAIDA awal |
+|---|---|---|---|---|
+| Koordinator angkatan | "Boleh, asal tidak merepotkan" | Angkatan aktif, beban ringan | Waktu | Interest |
+| Pemandu sebaya | "Saya tidak mau jadi pengajar" | Ikut belajar, dihargai | Takut salah menjelaskan | Attention |
+| Peserta | "Tergantung jadwal" | Lulus dan paham materi | Bentrok kuliah/organisasi | Attention–Interest |
+| Asisten mata kuliah (opsional) | "Bisa sesekali" | Mahasiswa lebih siap | Tidak boleh membocorkan soal | Target |
+
+## Position–interest dan common ground
+
+- **Common ground:** semua ingin persiapan ujian lebih baik dengan beban yang wajar.
+- **Konflik utama:** jadwal (peserta) vs ketersediaan pemandu; keinginan "dibahas soal ujian" vs batas etika asisten.
+
+## Options untuk negosiasi
+
+1. Rotasi pemandu per topik (beban terbagi).
+2. Pemandu mendapat rekap pertanyaan H-1 agar bisa bersiap.
+3. Asisten hanya menjawab konsep, bukan soal ujian.
+4. Dua slot waktu bergantian per minggu.
+5. Rekap tertulis untuk yang tidak bisa hadir.
+
+## Rencana relationship review
+
+Setelah negosiasi, saya akan mencatat siapa yang setuju, siapa yang tidak setuju dan alasannya (dissent dicatat, bukan dihapus), serta menanyakan ke tiap pihak: "Apakah kesepakatan ini terasa adil buatmu?"
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

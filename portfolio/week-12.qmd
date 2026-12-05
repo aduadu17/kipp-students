@@ -1,7 +1,7 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
@@ -21,5 +21,42 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: community person map
+
+| Kelompok | Fact | Story | Value | Position |
+|---|---|---|---|---|
+| Peserta aktif | Hadir di sesi percobaan | "Akhirnya ada tempat bertanya" | Kebersamaan | Lanjutkan |
+| Yang tidak hadir | Bentrok jadwal | "Kegiatan angkatan selalu jam yang sama" | Keadilan akses | Ubah jadwal |
+| Mahasiswa yang sudah paham | Jarang butuh bantuan | "Buang waktu" | Efisiensi | Tidak perlu |
+| Pemandu | Menyiapkan materi | "Capek kalau sendirian" | Keberlanjutan | Lanjut bila dibagi |
+
+## Tiga frames
+
+1. **Frame akses:** belajar bersama membuka kesempatan bertanya bagi yang malu bertanya di kelas.
+2. **Frame efisiensi:** pertanyaan dikumpulkan sekali dan dijawab untuk banyak orang.
+3. **Frame kontribusi:** mahasiswa yang paham mendapat pengalaman menjelaskan, yang juga menguatkan pemahamannya.
+
+## Lima options untuk deliberasi
+
+1. Tetap mingguan dengan rotasi pemandu.
+2. Hanya menjelang ujian (2 minggu intensif).
+3. Forum tanya-jawab tertulis plus satu sesi tatap muka.
+4. Kelompok kecil per topik, dikelola masing-masing.
+5. Dihentikan setelah pilot bila peserta di bawah threshold.
+
+## Safeguard dan review plan
+
+- Keputusan diambil lewat polling terbuka; hasil dan alasan minoritas dipublikasikan.
+- Tidak membagikan soal ujian atau materi berhak cipta di luar ketentuan.
+- Review setelah 3 pertemuan dengan indikator kehadiran dan form kepuasan.
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

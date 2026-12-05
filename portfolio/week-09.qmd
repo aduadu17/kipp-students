@@ -1,7 +1,7 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
@@ -21,5 +21,45 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: current dan desired state
+
+| Elemen | Rumusan awal (hypothesis, perlu dikonfirmasi target) |
+|---|---|
+| Target | Koordinator akademik angkatan (perwakilan yang biasa mengurus kegiatan belajar bersama) |
+| Current state (dugaan) | Teman belajar sendiri-sendiri; pertanyaan tersebar di grup chat dan sering tidak terjawab; menjelang ujian banyak yang panik |
+| Desired state (dugaan) | Ada satu waktu dan tempat rutin untuk bertanya; materi sulit dibahas sebelum ujian, bukan malam sebelumnya |
+| Value bagi target | Beban koordinator berkurang karena pertanyaan terkumpul; angkatan terlihat aktif secara akademik |
+| Acceptable risk | Pilot 3 pertemuan; boleh berhenti jika peserta < 5 orang |
+| Evidence threshold | Minimal 8 peserta pada pertemuan kedua dan ≥ 70% menilai sesi membantu (form singkat) |
+
+## Feature–benefit–value–outcome chain
+
+`Sesi 90 menit tiap minggu + daftar pertanyaan dikumpulkan H-1` → peserta datang dengan pertanyaan spesifik → pembahasan fokus, tidak mengulang kuliah → peserta lebih siap ujian dan koordinator tidak menjawab pertanyaan satu per satu → budaya belajar bersama di angkatan.
+
+Setiap panah adalah hypothesis. Saya tidak akan mengklaim nilai pasti naik.
+
+## Pertanyaan yang akan saya ajukan ke target
+
+1. "Kalau kegiatan belajar angkatan berhasil, keadaan apa yang ingin kamu lihat menjelang ujian?"
+2. "Apa yang membuat kegiatan serupa sebelumnya tidak berjalan?"
+3. "Bukti apa yang cukup bagimu untuk bilang pilot ini layak dilanjutkan?"
+4. "Risiko apa yang paling kamu khawatirkan?" (contoh: jadwal bentrok, beban pengajar sebaya)
+
+## Risk, response, dan adaptation (rencana)
+
+| Risk | Response yang disiapkan | Adaptation bila terjadi |
+|---|---|---|
+| Target tidak melihat masalah | Tanyakan pengalaman target sendiri, bukan memaksakan data saya | Turunkan objective menjadi persetujuan survei kebutuhan |
+| Beban pengajar sebaya terlalu besar | Rotasi pemandu; pemandu hanya memfasilitasi | Undang asisten sebagai narasumber sesekali |
+| Jadwal bentrok | Polling dua opsi waktu | Sesi daring singkat sebagai alternatif |
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Draft"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
@@ -21,5 +21,51 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
+Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
+:::
+
+**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+
+## Rencana: persons, characters, objective, dan state
+
+Desain komunikasi berbantuan AI untuk menyiapkan **rekap tertulis sesi belajar bareng** dan **pesan pengingat** kepada peserta.
+
+| Elemen | Rencana |
+|---|---|
+| Persons | Peserta sesi, pemandu, koordinator |
+| Objective | Rekap akurat terbit ≤ 24 jam setelah sesi; pengingat tidak terasa seperti spam |
+| State awal | Rekap ditulis manual dan sering terlambat |
+
+## Peran AI yang direncanakan
+
+| Tugas | Peran AI | Tetap dilakukan manusia |
+|---|---|---|
+| Merapikan catatan sesi menjadi rekap | Menyusun struktur dan bahasa | Memeriksa kebenaran konsep dengan pemandu |
+| Draf pesan pengingat | Memberi 2–3 variasi nada | Memilih dan mengedit sesuai karakter angkatan |
+| Merangkum form feedback | Mengelompokkan tema | Membaca jawaban asli, terutama kritik |
+
+**Prompt awal (draf):**
+
+```text
+Berikut catatan mentah sesi belajar bareng [mata kuliah] hari ini.
+Susun rekap untuk mahasiswa yang tidak hadir: daftar pertanyaan,
+jawaban ringkas, dan bagian yang belum terjawab. Jangan menambahkan
+materi yang tidak ada di catatan. Tandai bagian yang kamu ragukan.
+```
+
+## Privacy, authority, dan risk review
+
+- **Privacy:** nama penanya dihapus sebelum catatan diberikan ke AI.
+- **Accuracy:** AI dapat salah menjelaskan konsep; setiap rekap diperiksa pemandu sebelum dibagikan.
+- **Authority:** rekap bukan materi resmi dosen; diberi label "catatan mahasiswa".
+- **Alasan tidak memakai lebih banyak AI:** jawaban atas pertanyaan teman dan keputusan format sesi harus tetap dari manusia, karena nilai kegiatan ini ada pada interaksi sebaya.
+
+## Bukti penggunaan AI yang sudah ada
+
+Draf rencana Minggu 9–15 ini disusun dengan Claude (Claude Code) atas permintaan saya. Saya perlu memeriksa, menyesuaikan, dan mengganti asumsinya dengan kondisi nyata.
+
+## Evidence pelaksanaan (isi setelah kegiatan nyata)
 
 {{< include ../includes/evidence-template.md >}}

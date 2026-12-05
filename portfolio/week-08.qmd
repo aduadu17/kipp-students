@@ -12,7 +12,7 @@ categories: [Assessment, UTS]
 
 | Elemen | Isi mahasiswa |
 |---|---|
-| Nama | Ragawa Bhrammastya Aquila Saksono |
+| Nama | Ragawa Bhramastya Aquila Saksono |
 | NIM | `18225037` |
 | Kelas | KIPP-2026 |
 | Periode/tanggal pelaksanaan | 12–16 Oktober 2026 |
