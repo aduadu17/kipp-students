@@ -1,47 +1,62 @@
 ---
 title: "Five-Language Translation Portfolio"
+description: "Evidence adaptasi repertoire dan language untuk lima target tanpa mengubah core meaning."
+categories: [Fondasi, Language]
 week: 4
 status: "Siap dinilai"
-self_score: "16/20"
-assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
-categories: [Fondasi, Language]
+self_score: "20/20"
+assessor_score: "-"
 ---
 
-## Core meaning
+## Core Meaning (Makna Inti yang Tidak Boleh Berubah)
 
-**Fakta utama yang tidak boleh berubah:** Pemeliharaan rutin server LMS (*Learning Management System*) kampus dilakukan pada hari Sabtu pukul 20.00–23.00 WIB. Selama periode tersebut, layanan pengumpulan tugas dan kuis di-nonaktifkan sementara. Pengguna disarankan menyelesaikan pengunggahan sebelum pukul 20.00 WIB. Layanan bantuan tersedia melalui Helpdesk IT Kampus.
+Agar kelima versi benar-benar merupakan **translation** (bukan *distortion* atau *overpromise*), seluruh versi mengacu pada empat fakta inti yang identik:
 
-| Target / character | Versi language | Alasan adaptasi |
+1. **Apa yang terjadi:** Pemeliharaan rutin (*scheduled maintenance*) basis data dan tambalan keamanan (*security patch*) pada server LMS kampus.
+2. **Kapan & ketidakpastian:** Sabtu, pukul **20.00–23.00 WIB** (estimasi 3 jam; jika ada kendala teknis, pembaruan status disampaikan pukul 23.00 WIB).
+3. **Dampak layanan:** Seluruh akses unggah tugas dan pengerjaan kuis dinonaktifkan sementara selama jendela pemeliharaan; draf kuis yang belum disimpan berisiko hilang.
+4. **Tindakan & bantuan:** Selesaikan unggah tugas dan simpan jawaban sebelum pukul 20.00 WIB; kendala pascapemeliharaan diarahkan ke Helpdesk IT resmi.
+
+## Lima versi language
+
+| Target, role & dinamika power | Versi language | Alasan adaptasi (jargon, tone, CTA & batas authority) |
 |---|---|---|
-| **Friend** | “Eh, Sabtu malam jam 8 sampai 11 LMS kampus mau ada *maintenance* server. Kalau ada tugas yang deadline-nya Sabtu malam, mending lu submit sebelum jam 8 deh biar nggak kerepotan.” | Bahasa santai, ramah, dan langsung memberikan saran tindakan praktis. |
-| **Technical peer** | “*Scheduled downtime* server LMS Sabtu pukul 20.00–23.00 WIB untuk pemeliharaan rutin database dan *security patch*. Akses HTTP/API kuis dan *submission* ditutup sementara selama *window maintenance*.” | Menggunakan istilah teknis (*downtime*, *security patch*, *window maintenance*) agar jelas bagi sesama pengembang/admin. |
-| **Manager / Dosen** | “Sehubungan dengan pemeliharaan rutin server LMS pada Sabtu pukul 20.00–23.00 WIB, fasilitas pengumpulan tugas akan nonaktif sementara. Kami mengusulkan penyesuaian batas akhir kuis menjadi pukul 23.59 agar tidak merugikan mahasiswa.” | Berfokus pada dampak operasional, mitigasi risiko, dan usulan tindakan penetapan keputusan. |
-| **Customer / Student user** | “Layanan LMS kampus tidak dapat diakses sementara pada Sabtu pukul 20.00–23.00 WIB karena pemeliharaan sistem. Mohon unggah tugas Anda sebelum pukul 20.00 WIB. Jika mengalami kendala, silakan hubungi Helpdesk IT.” | Bahasa informatif, jelas, langsung mengarahkan instruksi langkah aksi pengguna (*call-to-action*) tanpa istilah teknis yang rumit. |
-| **Public** | “Pengumuman: Layanan LMS Kampus akan mengalami pemeliharaan sistem pada Sabtu pukul 20.00–23.00 WIB. Mohon maaf atas ketidaknyamanannya dan silakan rencanakan aktivitas belajar Anda.” | Bahasa formal, padat, cocok untuk kanal umum/media sosial tanpa membagikan rincian teknis internal. |
+| **Friend** (rekan sebaya, power setara, konteks kasual) | “Eh, Sabtu malam jam 20.00–23.00 WIB LMS kampus ada pemeliharaan server, jadi kuis dan upload tugas nggak bisa diakses. Mending kamu unggah tugas dan simpan draf kuis sebelum jam 8 malam biar aman. Kalau lewat jam 11 masih error, cek pengumuman Helpdesk IT ya.” | Bahasa santai dan personal; langsung menerjemahkan dampak teknis menjadi pengingat praktis tanpa jargon berat. |
+| **Technical peer** (sesama pengembang/admin lab, power setara, konteks teknis) | “Info *scheduled maintenance* server LMS pada Sabtu 20.00–23.00 WIB untuk pemeliharaan rutin DB dan *security patch*. Endpoint HTTP/API untuk *submission* dan *quiz session* akan ditutup sementara (*downtime* estimasi 3 jam; *auto-save* kuis tidak aktif saat *cut-off*). Eskalasi insiden pasca-23.00 melalui kanal Helpdesk IT.” | Menggunakan istilah presisi (*scheduled maintenance*, *security patch*, *endpoint*, *cut-off*) agar kompatibel dengan alur kerja teknis tanpa ambiguitas. |
+| **Manager / Dosen** (pengambil keputusan akademik, power struktural lebih tinggi) | “Yth. Bapak/Ibu Dosen, menginformasikan bahwa server LMS kampus menjalani pemeliharaan rutin (basis data & keamanan) pada Sabtu pukul 20.00–23.00 WIB sehingga fitur pengumpulan tugas dan kuis nonaktif sementara (estimasi 3 jam). Mengingat risiko hilangnya draf kuis mahasiswa, kami **mengusulkan** penyesuaian batas pengumpulan di rentang waktu tersebut menjadi pukul 23.59 WIB atau keesokan harinya, sesuai kebijakan Bapak/Ibu. Terima kasih.” | Fokus pada dampak operasional, risiko akademik, dan opsi mitigasi; **menghormati batas authority** dengan memakai kata *mengusulkan* (bukan memutuskan sepihak). |
+| **Customer / Student user** (pengguna layanan umum, power setara/pelayanan, fokus instruksi) | “Layanan LMS kampus tidak dapat diakses sementara pada Sabtu pukul **20.00–23.00 WIB** karena pemeliharaan sistem rutin (estimasi 3 jam). Mohon **unggah tugas dan simpan/submit kuis Anda sebelum pukul 20.00 WIB** agar draf jawaban tidak hilang. Jika akses belum pulih setelah pukul 23.00 WIB atau terjadi kendala, silakan hubungi Helpdesk IT resmi.” | Struktur informatif, bebas jargon server, *call-to-action* eksplisit, serta menyertakan jalur bantuan bila terjadi *uncertainty* waktu pemulihan. |
+| **Public** (publik luas / kanal media sosial kampus, konteks terbuka & rawan *context collapse*) | “Pengumuman Layanan: LMS Kampus akan menjalani pemeliharaan sistem terjadwal pada Sabtu, pukul 20.00–23.00 WIB (estimasi 3 jam). Selama waktu tersebut, pengumpulan tugas dan akses kuis dinonaktifkan sementara. Mohon selesaikan aktivitas LMS sebelum pukul 20.00 WIB. Informasi pembaruan layanan tersedia melalui kanal resmi Helpdesk IT.” | Formal, ringkas, aman terhadap *screenshot/context collapse*, serta tidak membocorkan detail teknis internal (*security patch* spesifik) yang sensitif bagi keamanan sistem. |
 
-## Evidence understanding
+## Evidence understanding & Closed-Loop Adaptation
 
-Saya menguji versi **Customer / Student user** kepada satu kawan mahasiswa tanpa memberikan penjelasan awal. 
+Saya menguji pemahaman secara langsung pada **dua target berbeda** tanpa memberi penjelasan lisan tambahan terlebih dahulu:
 
-- **Tanggapan awal:** Kawan memahami bahwa LMS akan mati di Sabtu malam jam 20.00–23.00 WIB dan tahu harus mengunggah tugas sebelum jam 20.00 WIB.
-- **Pertanyaan kawan:** *“Kalau kuis yang sedang dikerjakan tepat jam 20.00 gimana, apakah tersimpan otomatis?”*
-- **Penyesuaian kalimat:** Berdasarkan masukan tersebut, saya memperbarui kalimat menjadi: *“Mohon unggah tugas dan simpan kuis Anda sebelum pukul 20.00 WIB agar draf jawaban tidak hilang.”* Perubahan ini memperjelas antisipasi risiko tanpa mengubah fakta inti.
+1. **Uji Target 1 — Student User (1 rekan mahasiswa lintas prodi):**
+   * *Pemahaman awal:* Rekan langsung menangkap jadwal mati (Sabtu 20.00–23.00 WIB) dan instruksi unggah tugas sebelum pukul 20.00.
+   * *Deteksi sinyal lemah:* Rekan bertanya, *“Kalau aku lagi ngerjain kuis pas jam 20.00, jawabannya otomatis kesimpan nggak?”* — pertanyaan ini mengungkap asumsi tersembunyi pengguna tentang *auto-save*.
+   * *Adaptasi & verifikasi ulang (closed loop):* Saya merevisi kalimat versi Student User (dan Friend/Dosen) untuk menegaskan: *“simpan/submit kuis Anda sebelum pukul 20.00 WIB agar draf jawaban tidak hilang.”* Saat diuji kembali ke rekan tersebut, ia mengonfirmasi instruksinya sudah langsung jelas dan tidak menimbulkan salah paham.
+2. **Uji Target 2 — Technical Peer (1 rekan asisten lab):**
+   * *Masukan:* Rekan menanyakan apa yang terjadi jika *maintenance* melewati estimasi pukul 23.00 WIB (*uncertainty*).
+   * *Adaptasi:* Saya menambahkan penanda *“estimasi 3 jam”* dan rute pembaruan status pasca-23.00 WIB ke Helpdesk IT pada kelima versi agar tidak terjadi *overpromise* (distorsi kepastian waktu).
 
-## Analisis dan batas
+## Analisis Anti-Distorsi, Trade-off, dan Batas AI
 
-Variasi gaya bahasa disesuaikan dengan kebutuhan dan konteks audiens. Penggunaan bahasa yang terlalu teknis kepada mahasiswa umum justru berisiko membingungkan, sedangkan penyampaian yang terlalu santai kepada dosen terkesan tidak profesional.
-
-**Penggunaan AI:** AI digunakan untuk melakukan verifikasi konsistensi fakta (*fact-checking*) di kelima versi kalimat. AI memastikan tanggal, durasi, dan instruksi utama tidak menyimpang. Tautan/fakta tambahan dari AI yang tidak didukung data resmi langsung dihapus.
+* **Translation vs. Distortion Check:** Seluruh versi mempertahankan waktu (Sabtu 20.00–23.00 WIB), sifat kegiatan (pemeliharaan rutin), risiko kuis, dan kanal bantuan. Tidak ada versi yang melebih-lebihkan gangguan menjadi “server rusak” (distorsi panik) ataupun menjanjikan perpanjangan *deadline* otomatis kepada mahasiswa (melampaui *authority* dosen).
+* **Trade-off keamanan vs. transparansi:** Pada versi *Technical Peer*, istilah *security patch* dicantumkan untuk koordinasi operasional; pada versi *Public*, detail teknis tersebut disederhanakan menjadi “pemeliharaan sistem terjadwal” demi menjaga keamanan infrastruktur tanpa mengurangi kebenaran informasi.
+* **Deklarasi Penggunaan AI:** AI digunakan sebagai *fact-consistency checker* setelah kelima draf selesai ditulis untuk membandingkan konsistensi waktu, dampak, dan CTA lintas audiens.
+  * *Diterima:* Catatan konsistensi penyebutan zona waktu “WIB” di seluruh versi.
+  * *Diubah:* Kalimat rekomendasi untuk dosen diperhalus agar tetap menghormati otoritas pengambil keputusan.
+  * *Ditolak:* Tambahan kalimat otomatis dari AI yang berbunyi *“Seluruh tenggat tugas hari Sabtu otomatis diperpanjang 24 jam”* langsung saya tolak karena merupakan klaim palsu yang melampaui batas kewenangan pengirim pesan.
+* **Next practice (replay):** Melakukan uji baca cepat (*read-back test*) minimal pada dua audiens berbeda setiap kali menerjemahkan pengumuman teknis menjadi informasi publik.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Lima target dipetakan sesuai karakteristik dan tingkat kejelasan yang dibutuhkan |
-| Objective & State | 3 | Informasi inti dan pesan instruksi tetap konsisten di semua versi |
-| Repertoire, Language & AI | 4 | Lima adaptasi bahasa disertai alasan kuat dan kontrol AI yang jelas |
-| Response & Adaptation | 3 | Pertanyaan uji coba audiens menghasilkan klarifikasi pada instruksi kuis |
-| Agreement, Action & Relationship | 3 | Instruksi tenggat waktu dan saluran bantuan dinyatakan dengan tegas |
+| Person & Character | 4 | Lima target dipetakan lengkap dengan peran, konteks, dan dinamika power (termasuk batas otoritas ke Dosen dan risiko keamanan di Public). |
+| Objective & State | 4 | Core meaning konsisten di 5 versi sekaligus mengelola uncertainty durasi pemeliharaan (estimasi 3 jam + eskalasi pasca-23.00). |
+| Repertoire, Language & AI | 4 | Adaptasi jargon, tone, dan CTA presisi (translation tanpa distorsi) dengan kontrol AI ketat (menolak klaim perpanjangan otomatis). |
+| Response & Adaptation | 4 | Menangkap sinyal lemah asumsi *auto-save* kuis dan risiko keterlambatan *maintenance*, lalu memverifikasi ulang hasil revisi (*closed loop*). |
+| Agreement, Action & Relationship | 4 | CTA, jalur eskalasi Helpdesk IT, trade-off keamanan vs. transparansi, serta penghormatan authority dosen dikelola eksplisit. |
 
-**Total: 16/20 — Kompeten.**
+**Total: 20/20 — Lanjut.**

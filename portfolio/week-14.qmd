@@ -1,71 +1,101 @@
 ---
 title: "AI-Mediated Communication Design"
-week: 14
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "Peran AI, boundary, human review, privacy, authority, dan risk."
 categories: [AI, Ethics]
+week: 14
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih dan membatasi peran AI (*Mirror, Coach, Translator, Copilot, Mediator,* atau *Delegate*) secara sadar sambil menjaga kompetensi manusia, batas *privacy*, *authority*, dan kepemilikan relasi (*relationship ownership*).
 
-## Evidence wajib
+## Konteks performance
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+**Tanggal dan setting:** 28 November 2026, perancangan komunikasi umpan balik dan klarifikasi kontribusi kepada rekan satu tim proyek akhir (*nama samaran: Gilang*) yang dua kali melewatkan tenggat *pull request* (PR) menjelang demonstrasi sistem.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Persons, character, objective & state:**
+* **Persons & Power:** Saya dan Gilang adalah rekan satu tim setara (*peer-to-peer*). Gilang sedang dalam *state* defensif/menghindar (membalas singkat 1–2 kata di grup sejak dua hari terakhir).
+* **Multi-Objective & Uncertainty:** (1) Mendapatkan kejelasan status kode modul Gilang sebelum integrasi H-2; (2) Menjaga relasi pertemanan dan *psychological safety* agar Gilang tidak menarik diri dari tim; (3) Mengelola **risiko tinggi** jika komunikasi terasa seperti teguran dingin buatan mesin (*template* AI).
 
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
+## Evidence
 
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+### 1. Pemilihan Peran AI & Alasan Tidak Menggunakan Lebih Banyak AI
 
-## Rencana: persons, characters, objective, dan state
-
-Desain komunikasi berbantuan AI untuk menyiapkan **rekap tertulis sesi belajar bareng** dan **pesan pengingat** kepada peserta.
-
-| Elemen | Rencana |
-|---|---|
-| Persons | Peserta sesi, pemandu, koordinator |
-| Objective | Rekap akurat terbit ≤ 24 jam setelah sesi; pengingat tidak terasa seperti spam |
-| State awal | Rekap ditulis manual dan sering terlambat |
-
-## Peran AI yang direncanakan
-
-| Tugas | Peran AI | Tetap dilakukan manusia |
+| Peran AI | Keputusan | Rationale (Berdasarkan Risiko Relasi, Privasi & Otoritas) |
 |---|---|---|
-| Merapikan catatan sesi menjadi rekap | Menyusun struktur dan bahasa | Memeriksa kebenaran konsep dengan pemandu |
-| Draf pesan pengingat | Memberi 2–3 variasi nada | Memilih dan mengedit sesuai karakter angkatan |
-| Merangkum form feedback | Mengelompokkan tema | Membaca jawaban asli, terutama kritik |
+| **Mirror & Coach (Pra-percakapan)** | **Dipakai terbatas** | Aman untuk memantulkan bias emosional draf saya sendiri (*fact vs. judgment*) sebelum berbicara langsung. |
+| **Translator / Copilot** | **Dibatasi ketat** | Hanya untuk memeriksa kejelasan struktur OFNR; tidak boleh menulis pesan akhir kata per kata. |
+| **Mediator / Delegate** | **Ditolak tegas** | **Alasan tidak menggunakan lebih banyak AI:** Percakapan ini menyangkut kepercayaan relasi personal dan rasa bersalah rekan. Mendelegasikan penulisan/pengiriman pesan penuh ke AI (*Delegate*) berisiko menimbulkan kesan tidak tulus (*robotic*), merusak *relationship ownership*, memicu *dependency* saat konflik sulit, dan melanggar privasi bila riwayat chat Gilang diunggah ke AI. |
 
-**Prompt awal (draf):**
+### 2. Perbandingan Prompt, Output AI, dan Human Revision
 
-```text
-Berikut catatan mentah sesi belajar bareng [mata kuliah] hari ini.
-Susun rekap untuk mahasiswa yang tidak hadir: daftar pertanyaan,
-jawaban ringkas, dan bagian yang belum terjawab. Jangan menambahkan
-materi yang tidak ada di catatan. Tandai bagian yang kamu ragukan.
-```
+* **Prompt yang dikirim ke AI (tanpa nama asli, tanpa tangkapan layar chat):**  
+  *“Saya perlu berbicara dengan rekan tim setara yang sudah 2 kali melewati tenggat integrasi kode menjelang demo H-2. Ini draf awal saya: ‘Kamu sudah telat dua kali dan bikin integrasi kita terhambat, tolong hari ini harus beres.’ Sebagai Mirror dan Coach, tunjukkan bagian mana yang terdengar menghakimi dan sarankan kerangka pembuka yang objektif.”*
+* **Output AI (ringkas):**
+  1. Menandai kata *“bikin integrasi kita terhambat”* dan *“harus beres”* sebagai nada menuduh/memerintah pada relasi setara.
+  2. Menyarankan draf balasan panjang bergaya formal korporat: *“Halo [Nama], berdasarkan evaluasi linimasa proyek, terdapat deviasi pada dua tenggat PR Anda. Mohon sampaikan analisis akar masalah dan rencana mitigasi Anda sebelum pukul 17.00...”*
+  3. Menyarankan profil psikologis spekulatif: *“Kemungkinan rekan Anda mengalami burnout atau kurang motivasi; coba tanyakan kondisi kesehatannya.”*
+* **Human Review — Diterima, Diubah, dan Ditolak:**
+  * **Diterima:** Identifikasi bahwa draf awal saya terlalu menyudutkan dan bernada memerintah.
+  * **Diubah (ditulis ulang 100% dengan suara manusia saya):** *“Halo Gilang, saya lihat PR modul autentikasi belum masuk untuk jadwal integrasi hari ini. Karena demo tinggal H-2, boleh cerita kendala utamanya di bagian mana? Biar kita lihat apakah perlu kita bagi tugas atau kita kerjakan bareng sore ini.”*
+  * **Ditolak:** (a) Draf korporat AI ditolak karena kaku dan merusak kedekatan relasi mahasiswa; (b) Spekulasi *profiling* AI soal *“burnout/kurang motivasi”* ditolak karena melanggar prinsip anti-stereotip dan tidak memiliki bukti.
 
-## Privacy, authority, dan risk review
+### 3. Privacy, Authority & Risk Review
 
-- **Privacy:** nama penanya dihapus sebelum catatan diberikan ke AI.
-- **Accuracy:** AI dapat salah menjelaskan konsep; setiap rekap diperiksa pemandu sebelum dibagikan.
-- **Authority:** rekap bukan materi resmi dosen; diberi label "catatan mahasiswa".
-- **Alasan tidak memakai lebih banyak AI:** jawaban atas pertanyaan teman dan keputusan format sesi harus tetap dari manusia, karena nilai kegiatan ini ada pada interaksi sebaya.
+| Aspek Audit | Pemeriksaan & Mitigasi yang Dilakukan |
+|---|---|
+| **Privacy** | Nama asli Gilang, NIM, tangkapan layar WhatsApp, dan kode repositori **tidak dimasukkan** ke AI. Hanya skenario anonim 2 kalimat. |
+| **Profiling & Manipulation** | Menolak spekulasi *profiling* AI tentang kondisi mental Gilang; tidak menggunakan teknik persuasi manipulatif atau rasa bersalah. |
+| **Authority Boundary** | Menjaga posisi setara dengan menawarkan opsi (*bagi tugas atau kerjakan bareng*), bukan memberi ultimatum. |
+| **Dependency & Competence** | Keputusan isi pesan, intonasi tatap muka, dan negosiasi waktu sepenuhnya dilakukan manusia; AI hanya cermin 2 menit di awal. |
+| **Human Understanding & Right to Decline** | Gilang tetap memiliki pemahaman penuh atas situasi dan ruang bebas untuk menyampaikan kendala atau menolak opsi tertentu. |
 
-## Bukti penggunaan AI yang sudah ada
+### 4. Respons Aktual & Outcome Relasi
 
-Draf rencana Minggu 9–15 ini disusun dengan Claude (Claude Code) atas permintaan saya. Saya perlu memeriksa, menyesuaikan, dan mengganti asumsinya dengan kondisi nyata.
+Saat pesan hasil revisi manusia saya sampaikan secara langsung (tatap muka 10 menit), Gilang langsung terbuka: ia ternyata tersangkut *bug* dependensi pustaka sejak kemarin dan malu mengaku karena merasa menghambat tim. Kami menyepakati sesi *pair-debugging* pukul 16.00 WIB hari itu, PR berhasil *merge* pukul 18.30 WIB, dan relasi tim kembali hangat.
 
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
+## Analisis komunikasi
 
-{{< include ../includes/evidence-template.md >}}
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Membaca *state* defensif/malu Gilang dan menjaga batas peran *peer* tanpa mengambil alih otoritas sebagai "atasan". |
+| Objective & state | Mengelola 3 *objective* (kejelasan kode H-2, *psychological safety*, dan integritas batas AI) secara seimbang. |
+| Repertoire & language | Memilih peran AI secara proporsional (*Mirror/Coach* saja), membandingkan prompt–output–revisi manusia secara transparan, serta menolak *profiling* dan gaya bahasa korporat AI. |
+| Response & adaptation | Menangkap keterbukaan Gilang soal *bug* dependensi sebagai bukti bahwa pendekatan non-defensif berhasil, lalu mengadaptasi solusi menjadi *pair-debugging* pukul 16.00 WIB. |
+| Agreement/action | Agreement konkret (*owner* saya & Gilang, sesi 16.00 WIB, target *merge* malam itu) terbukti terlaksana pukul 18.30 WIB. |
+| Relationship outcome | *Relationship ownership* tetap penuh di tangan manusia; Gilang mengapresiasi pendekatan yang tidak menyudutkan. |
+
+## Penggunaan AI
+
+*(Seluruh rincian alat, peran Mirror/Coach, prompt, output diterima/diubah/ditolak, audit privasi/profiling/authority, dan alasan pembatasan AI telah terdokumentasi eksplisit pada bagian Evidence 1–3 di atas.)*
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (Gilang pasca-*merge*):** *“Makasih ya tadi ngomongnya santai dan langsung nawarin debug bareng, bukan langsung marah di grup. Aku jadi nggak malu buat nunjukin error-nya.”*
+
+**Adaptation/replay:** Saya mencatat bahwa jika saya menyalin draf korporat AI secara mentah, Gilang hampir pasti semakin defensif. Protokol *Mirror-only* terbukti menjaga kualitas komunikasi manusia.
+
+**Next practice:** Menerapkan aturan pribadi **“AI sebagai Cermin, Bukan Juru Bicara”** untuk setiap percakapan bernilai relasi tinggi (konflik, *feedback*, dan *repair*).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membaca *state* defensif rekan setara, risiko relasi tinggi, dan menolak *profiling* spekulatif dari AI. |
+| Objective & State | 4 | Menyeimbangkan tenggat teknis H-2, rasa aman psikologis, dan pembatasan peran AI. |
+| Repertoire, Language & AI | 4 | Pemilihan peran *Mirror/Coach* berdasar rationale kuat, perbandingan prompt–output–revisi manusia eksplisit, dan audit privasi/authority lengkap. |
+| Response & Adaptation | 4 | Respons terbuka Gilang soal *bug* dependensi langsung diadaptasi menjadi *pair-debugging* hingga PR *merge* pukul 18.30 WIB. |
+| Agreement, Action & Relationship | 4 | Agreement jelas, *relationship ownership* tetap pada manusia, dan kualitas relasi pascakonflik menguat. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

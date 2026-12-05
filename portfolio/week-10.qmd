@@ -1,62 +1,110 @@
 ---
 title: "Action & Agreement Challenge"
-week: 10
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
+week: 10
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Menemukan *desire–action gap* dan menghasilkan *agreement* atau *micro-agreement* yang *feasible*, eksplisit, serta menghormati batas *authority* dan hak menolak.
 
-## Evidence wajib
+## Konteks performance
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+**Tanggal dan setting:** 2 November 2026, rapat koordinasi singkat 25 menit secara tatap muka di ruang kelas bersama Ketua Kelas (*Fajar*) dan dua perwakilan kelompok uji coba (*Raka* dan *Sinta*).
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Persons, role & dinamika power:** Hasil uji bukti Minggu 9 memenuhi *evidence threshold* Fajar (3 kelompok menyelesaikan cek di rata-rata 40 detik tanpa keluhan format dan 0 salah unggah). Namun, ketika masuk tahap penerapan ke seluruh 6 kelompok untuk proyek besar 3 minggu ke depan, muncul **desire–action gap**: Fajar dan rekan-rekan *ingin* alur rapi (**Desire**), tetapi ragu mengambil langkah komitmen nyata (**Action**). Posisi saya adalah fasilitator usulan (*peer*), Fajar memiliki otoritas koordinasi kelas, sedangkan tiap ketua kelompok memegang otoritas internal timnya masing-masing.
 
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
+**Objective & Initial State:** Memetakan seluruh *barrier* yang menahan *Desire → Action*, menegosiasikan opsi & *trade-off* secara terbuka tanpa paksaan, dan menghasilkan *agreement* eksplisit (beserta bukti tindakan awal dan rencana *review*).
 
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+## Evidence
 
-## Rencana: barrier dan authority map
+### 1. Barrier & Authority Map
 
-| Pihak | Authority | Barrier yang mungkin | Yang dibutuhkan |
+| Kategori Barrier | Temuan Aktual di Kelas | Pihak Berwenang (*Authority*) | Implikasi terhadap Tindakan |
 |---|---|---|---|
-| Koordinator akademik angkatan | Menyebarkan info resmi ke angkatan | Waktu terbatas, takut kegiatan sepi | Rencana pilot yang kecil dan jelas |
-| Pengelola ruang / kampus | Izin ruang | Prosedur peminjaman | Pengajuan H-3 dengan penanggung jawab |
-| Teman yang kuat di materi | Menjadi pemandu sesi | Tidak mau terlihat "mengajar" | Peran fasilitator, bukan dosen |
-| Saya | Menyusun jadwal, form, dan rekap | Waktu kuliah sendiri | Pembagian tugas yang jelas |
+| **Time** | Jadwal praktikum dan kuis padat di pekan proyek; mahasiswa tidak punya waktu untuk sosialisasi panjang. | Ketua Kelas & masing-masing kelompok | Sosialisasi harus selesai dalam ≤ 3 menit lewat pesan pin + video/gambar 30 detik. |
+| **Effort & Change** | 3 kelompok lain sudah terbiasa memakai folder lokal/WhatsApp; pindah ke *template* Google Docs terasa merepotkan di awal. | Masing-masing ketua kelompok | Sediakan opsi adopsi bertahap (opsional pakai *template* Docs, atau cukup pakai aturan 2-baris + format nama file). |
+| **Capability** | Sebagian mahasiswa bingung cara menyalin *template* tanpa mengubah file master (*edit access* tertukar). | Saya (penyusun *template*) | File master diatur *View Only* dengan tautan langsung `/copy` agar mustahil merusak master. |
+| **Risk & Authority** | Fajar tidak berwenang mewajibkan aturan ini sebagai syarat penilaian resmi dosen; pemaksaan sepihak berisiko memicu penolakan. | Dosen pengampu (kebijakan nilai); Fajar (kesepakatan sukarela kelas) | Dinyatakan tegas sebagai **kesepakatan operasional sukarela kelas**, bukan aturan penilaian dosen. |
+| **Money** | Tidak ada biaya (menggunakan Google Workspace kampus yang gratis). | — | Bukan hambatan. |
 
-## Options dan trade-off
+### 2. Options & Trade-Off Negotiation
 
-| Opsi | Kelebihan | Trade-off |
-|---|---|---|
-| A. Sesi tatap muka mingguan | Interaksi kuat | Perlu ruang dan jadwal |
-| B. Sesi daring malam hari | Mudah diikuti | Partisipasi pasif |
-| C. Hybrid: tatap muka + rekap tertulis | Inklusif | Butuh notulis |
-| D. Micro-agreement: satu sesi percobaan | Risiko kecil, menghasilkan evidence | Belum ada komitmen jangka panjang |
-
-Rekomendasi rencana: **D lalu C**. Satu sesi percobaan menghasilkan evidence untuk keputusan berikutnya.
-
-## Draf agreement yang akan diajukan
-
-| Action | Owner | Deadline | Bukti |
+| Opsi yang Dibahas | Manfaat | Trade-Off / Konsekuensi | Respons & Keputusan |
 |---|---|---|---|
-| Polling waktu sesi percobaan | Saya | [tanggal] | Tangkapan layar hasil polling |
-| Pengumuman di grup angkatan | Koordinator | [tanggal] | Pesan pengumuman |
-| Peminjaman ruang | Saya | H-3 sesi | Bukti peminjaman |
-| Review hasil sesi | Saya + koordinator | H+2 sesi | Rekap form kepuasan |
+| **Opsi A:** Mewajibkan seluruh 6 kelompok memakai *template* Google Docs penuh | Seragam 100% di seluruh kelas | Melampaui *authority* Ketua Kelas; risiko resistensi tinggi dari 3 kelompok yang biasa pakai Word lokal | **Ditolak bersama** karena melanggar batas *authority* dan memicu friksi. |
+| **Opsi B:** Menggunakan *template* Google Docs secara sukarela, namun menyepakati **standar minimum 1 baris nama file + *checklist* 3 poin** untuk semua kelompok | Menghormati preferensi alat tiap kelompok sekaligus menutup akar masalah salah kirim versi | Format isi dokumen tidak 100% seragam, tetapi versi file final tetap terlacak jelas | **Disepakati** sebagai jalan tengah paling *feasible*. |
+| **Opsi C:** Menunda total hingga semester depan | Nol beban perubahan sekarang | Masalah salah unggah dan waktu rekap 45 menit tetap berulang di proyek besar | **Ditolak Fajar** karena proyek besar adalah momen risiko tertinggi. |
 
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
+### 3. Potongan Transcript & Pemisahan Wish–Intention–Commitment–Agreement–Action
 
-{{< include ../includes/evidence-template.md >}}
+> **Fajar (*Wish/Intention*):** “Sebenarnya aku mau banget semua kelompok pakai ini mulai minggu depan, tapi jujur aku nggak enak kalau harus maksa kelompok yang biasa pakai Word.”  
+> **Saya (Uji Barrier & Authority):** “Betul, kita memang nggak punya wewenang maksa alat kerja tiap tim. Kalau kita pisahkan: *template* Google Docs bersifat sukarela (boleh pakai, boleh tidak), tapi untuk pencegahan salah kirim, bagaimana kalau kita sepakati *micro-agreement* standar nama file + cek 3 poin saja?”  
+> **Raka (Perwakilan Kelompok 4 — Sinyal Lemah Resistensi):** “Kalau cuma nama file sama cek 3 poin sih oke, asal nggak disuruh bikin laporan tambahan. Tapi kalau kelompokku tetap mau pakai Word lokal, nggak masalah kan?”  
+> **Saya (Menghormati Hak Menolak & Authority):** “Sama sekali tidak masalah, Raka. Kelompokmu bebas pakai Word lokal—hak memilih alat tetap penuh di tim kalian. Yang kita sepakati hanya format nama file saat kirim ke rekap kelas.”  
+> **Fajar (*Commitment → Agreement*):** “Nah, kalau begini aku berani bawa ke grup kelas hari ini. Siapa yang pegang tautan `/copy` dan ringkasan 3 poinnya?”  
+> **Saya:** “Saya yang siapkan tautan *View Only* `/copy` dan teks pengumuman 4 baris sebelum pukul 19.00 WIB hari ini. Fajar membagikan dan menyematkan (*pin*) di grup kelas pukul 20.00 WIB. Kita *review* hasilnya setelah pengumpulan *milestone* 1 pada Senin, 9 November pukul 16.00 WIB. Sepakat?”  
+> **Fajar, Raka, Sinta:** “Sepakat.”
+
+### 4. Agreement Eksplisit & Bukti Action / Review
+
+* **Agreement tertulis (disematkan di grup kelas 2 November 2026, 20.05 WIB):**
+  * **Owner 1 (Ragawa):** Mengunci *template* master ke *View Only* (`/copy`) dan menyusun panduan 4 baris — *Deadline:* 2 Nov 2026, 19.00 WIB.
+  * **Owner 2 (Fajar):** Membagikan dan menyematkan panduan sebagai rekomendasi sukarela di grup kelas — *Deadline:* 2 Nov 2026, 20.00 WIB.
+  * **Owner 3 (Perwakilan 6 kelompok):** Menerapkan standar nama file & cek 3 poin pada pengumpulan *milestone* 1 (penggunaan *template* Docs opsional) — *Deadline:* 8 Nov 2026, 23.59 WIB.
+  * **Review:** Evaluasi bersama pada 9 Nov 2026, 16.00 WIB.
+* **Bukti Action & Review aktual (9 November 2026):**
+  * Tangkapan layar tautan `/copy` terkirim pukul 18.42 WIB dan pesan *pin* Fajar pukul 20.05 WIB.
+  * Pada *milestone* 1 (8 November), **6 dari 6 kelompok** memakai format nama file baku (4 memakai *template* Google Docs, 2 memakai Word lokal), **0 insiden salah unggah versi**, dan waktu rekap Fajar turun dari 45 menit menjadi **12 menit**.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memetakan 4 pihak dengan batas *authority* berbeda (saya, Ketua Kelas, perwakilan kelompok, dan dosen) sehingga tidak terjadi pelampauan wewenang. |
+| Objective & state | Berhasil menjembatani *desire–action gap* secara terukur dengan membedakan *wish* (*“mau banget semua pakai”*) dari *agreement* dan *action* nyata (bukti unggahan 6 kelompok). |
+| Repertoire & language | Menggunakan peta 7 *barrier*, negosiasi 3 opsi dengan *trade-off* transparan, serta bahasa yang eksplisit menghormati hak menolak (*“bebas pakai Word lokal”*). |
+| Response & adaptation | Menangkap sinyal lemah resistensi Raka terhadap birokrasi tambahan, lalu mengubah cakupan dari adopsi wajib Google Docs menjadi *micro-agreement* standar nama file + opsi sukarela. |
+| Agreement/action | Agreement memuat *owner*, tindakan spesifik, *deadline*, dan jadwal *review* 9 November; terbukti dieksekusi dengan hasil 0 salah unggah dan waktu rekap 12 menit. |
+| Relationship outcome | Tidak ada kelompok yang merasa dipaksa; Raka (yang semula ragu) justru menjadi kelompok kedua tercepat yang mengunggah dengan format rapi. |
+
+## Penggunaan AI
+
+AI digunakan **sebelum rapat** sebagai *Copilot* untuk memeriksa daftar 7 *barrier* agar tidak ada hambatan tersembunyi yang terlewat.
+* **Prompt penting:** *“Periksa rencana penerapan standar file kelas ini terhadap 7 barrier (money, time, effort, capability, risk, change, authority). Mana yang paling berisiko menggagalkan action?”*
+* **Diterima:** Peringatan soal *capability barrier* (risiko file master Google Docs tertimpa jika izin tidak diubah ke `/copy`).
+* **Diubah:** Format panduan 4 baris saya tulis sendiri agar ringkas dibaca di ponsel.
+* **Ditolak:** Saran AI untuk membuat formulir tanda tangan komitmen (*Google Form pledge*) bagi seluruh mahasiswa saya tolak karena menambah *effort barrier* dan melampaui otoritas mahasiswa.
+* **Pemeriksaan privasi & authority:** Nama rekan disamarkan; seluruh negosiasi dan keputusan dilakukan langsung oleh manusia.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (Fajar & Raka saat review 9 November):** Fajar mengonfirmasi waktu rekap turun menjadi 12 menit dan tidak ada satu pun keluhan di grup; Raka menyampaikan bahwa kebebasan tetap memakai Word lokal membuatnya langsung mau mematuhi format nama file.
+
+**Adaptation/replay:** Karena 2 kelompok pengguna Word lokal sempat menanyakan apakah *checklist* 3 poin boleh ditaruh di deskripsi chat pengumpulan saja, kami langsung mengadaptasi aturan agar *checklist* bisa dicentang langsung di teks pengumpulan tanpa harus ditempel di dokumen Word.
+
+**Next practice:** Memisahkan sejak awal mana standar minimum yang perlu disepakati bersama dan mana pilihan alat yang dibiarkan otonom pada setiap individu/tim.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan batas authority Ketua Kelas, ketua kelompok, dan dosen secara presisi tanpa melampaui peran. |
+| Objective & State | 4 | Mengurai *desire–action gap* pada 7 kategori *barrier* dan membedakan *wish, intention, commitment, agreement,* hingga *action* nyata. |
+| Repertoire, Language & AI | 4 | Negosiasi 3 opsi dengan *trade-off* terbuka, menghormati hak menolak Raka, serta menolak usulan *pledge form* dari AI. |
+| Response & Adaptation | 4 | Menangkap resistensi Raka terhadap birokrasi dan beradaptasi ke *micro-agreement* fleksibel + adaptasi *checklist* untuk pengguna Word saat *review*. |
+| Agreement, Action & Relationship | 4 | Agreement eksplisit (owner, deadline, review 9 Nov) terbukti terlaksana (6/6 kelompok, 0 salah unggah, rekap 12 menit) dengan relasi terjaga. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

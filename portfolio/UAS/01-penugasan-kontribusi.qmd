@@ -4,11 +4,14 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 04 · Tema `K-C04` (*Verifikasi Klaim, Sitasi, dan Komunikasi Akademik Berbantuan AI*) · Periode November–Desember 2026 · Repo resmi: `https://github.com/kipp-triune/academic-commons` (Portfolio: `https://github.com/aduadu17/kipp-students`).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| `K-C04` — Alur Kerja *AI for Academic Work*: Panduan Verifikasi Klaim & Sitasi 3-Langkah + Template Log Audit AI | **Temuan *discovery* dari 4 calon pengguna** (2 mahasiswa tingkat 1, 1 mahasiswa tingkat 2, 1 asisten praktikum; identitas disamarkan `U1–U4`): (1) 3 dari 4 responden pernah menerima referensi/DOI fiktif dari AI tetapi bingung cara mengeceknya cepat; (2) 4 dari 4 responden membutuhkan *checklist* ringkas ≤ 1 halaman yang bisa langsung dipakai saat menulis makalah, bukan teori panjang; (3) Asisten praktikum (`U4`) menekankan perlunya format deklarasi penggunaan AI yang membedakan output diterima, diubah, dan ditolak. | **Ragawa Bhramastya Aquila Saksono (`18225037`):** Melakukan wawancara *discovery* (`U1–U3`), menyusun kerangka *Shared Problem Statement*, menulis draf utama modul *Checklist Verifikasi 3-Langkah* & *Template Log Audit AI*, serta memimpin revisi pasca-review.<br>**Rekan Tim B (`18225039`):** Menyusun 2 studi kasus contoh (*halusinasi DOI* vs. *parafrase akurat*) dan memformat tampilan Quarto.<br>**Rekan Tim C (`18225041`):** Mewawancarai `U4`, memverifikasi 6 referensi akses terbuka (DOI/URL aktif), dan mengelola *peer review* lintas tim. | Issue `#42` (Usulan Modul `K-C04` & Hasil Discovery)<br>PR `#58` (Draf Awal Modul `K-C04`)<br>PR `#67` (Revisi Pasca-Review Lintas Tim & Uji Pengguna) | **Merged / Selesai** (Validasi build Quarto lolos, tautan aktif, tanpa konflik). Kendala awal berupa perbedaan format YAML lintas tim telah diselesaikan pada commit revisi di PR `#67`. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+### Rincian Kontribusi Individual (`18225037` — Ragawa Bhramastya Aquila Saksono)
+
+1. **Discovery & Perumusan Masalah:** Merancang 5 pertanyaan *discovery* terbuka, mewawancarai 3 calon pengguna (`U1–U3`), dan memetakan kebutuhan inti bahwa mahasiswa tidak butuh larangan AI, melainkan protokol verifikasi cepat ≤ 5 menit per makalah.
+2. **Keputusan Desain Artefak:** Memutuskan memangkas panduan dari 5 halaman narasi menjadi **1 halaman *Quick-Check Card*** + **tabel Log Audit AI** agar langsung bisa disalin ke tugas kuliah nyata.
+3. **Kontribusi Teknis & Revisi:** Menulis bagian *Alur Verifikasi 3-Langkah (Sumber Primer → Kutipan Langsung → Deklarasi)* pada PR `#58` serta mengeksekusi seluruh perbaikan struktur berdasarkan masukan *reviewer* lintas tim dan hasil uji pengguna pada PR `#67`.

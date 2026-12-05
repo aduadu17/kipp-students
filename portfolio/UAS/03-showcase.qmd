@@ -4,7 +4,30 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:** Modul `K-C04` pada katalog Triune (`https://github.com/kipp-triune/academic-commons` — PR `#67`) · Slide & skrip demo showcase 5 menit tersimpan pada repositori tim & portfolio (`portfolio/UAS/bukti/`).
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+## Struktur Penyajian Showcase (Berbasis TAIDA)
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+| Tahap TAIDA | Penyajian dalam Showcase (5 Menit) | Peran Pembawa |
+|---|---|---|
+| **Target** | Mahasiswa lintas prodi dan tim lain yang sedang menyusun karya ilmiah berbantuan AI. | Ragawa (`18225037`) |
+| **Attention** | Menampilkan 1 contoh nyata paragraf esai rapi yang ternyata memuat **DOI fiktif** (berdasarkan temuan *discovery* bahwa 3 dari 4 mahasiswa pernah terjebak referensi halusinasi AI). | Ragawa (`18225037`) |
+| **Interest** | Mendemonstrasikan langsung *Quick-Check Card* 3-Langkah (*Cek Sumber Primer → Cek Kutipan → Catat di Log Audit*) secara *live* selama 90 detik pada paragraf tersebut. | Rekan B (`18225039`) |
+| **Desire** | Memperlihatkan hasil uji pengguna (`T1–T3`): 3 dari 3 pengguna menemukan sitasi fiktif dalam rata-rata 6 menit 20 detik, serta menunjukkan revisi penambahan *baris contoh terisi* dan blok *Zona Larangan Unggah* hasil *peer review* Tim 07. | Ragawa (`18225037`) |
+| **Action** | Membagikan tautan langsung halaman katalog `K-C04` agar audiens dapat langsung menyalin tabel Log Audit AI untuk tugas akhir semester ini, sambil menyatakan batas modul secara jujur. | Rekan C (`18225041`) |
+
+## Peran Triune (II, CI, dan AI) dalam Proyek
+
+* **Individual Intelligence (II):** Keputusan desain memangkas panduan menjadi 1 halaman *Quick-Check Card*, pemetaan batas privasi/otoritas, dan verifikasi langsung setiap DOI/sumber primer dilakukan secara sadar oleh masing-masing anggota.
+* **Collective Intelligence (CI):** Kualitas modul melonjak bukan dari kerja satu orang, melainkan dari sintesis 4 wawancara *discovery*, kritik tajam *peer review* Tim 07 (yang memunculkan blok *Zona Larangan Unggah*), dan temuan nyata uji pengguna `T3` (yang memunculkan baris contoh terisi).
+* **Artificial Intelligence (AI):** Dibatasi secara proporsional sebagai generator bahan uji *dummy* dan pemeriksa ejaan—bukan penentu kebenaran sitasi atau penulis utama modul.
+
+## Dampak, Keterbatasan, dan Catatan Tanya Jawab Showcase
+
+* **Dampak teramati:** 2 tim lain menyatakan langsung mengadopsi format *Log Audit AI* (kolom Diterima/Diubah/Ditolak) dari modul `K-C04` untuk melengkapi deklarasi AI pada artefak mereka sendiri.
+* **Keterbatasan yang diakui:** Modul baru diuji pada 3 mahasiswa rumpun TI/STI dengan teks pendek; efektivitasnya pada naskah panjang (> 20 halaman) atau bidang non-teknis (hukum/kedokteran) belum teruji dan memerlukan adaptasi kriteria sumber.
+* **Pertanyaan & saran audiens saat Showcase:**
+  1. *Pertanyaan (Tim 05):* “Apakah 6 menit per paragraf tidak terlalu lama kalau mahasiswa harus mengecek makalah 10 halaman?”  
+     *Jawaban & tindak lanjut:* Saya menjelaskan bahwa waktu 6 menit tersebut adalah waktu *pertama kali* pengguna baru belajar memakai *checklist* sekaligus menemukan sitasi fiktif; pada praktiknya, verifikasi difokuskan pada **daftar pustaka & klaim angka kunci** (bukan setiap kalimat deskriptif). Sebagai tindak lanjut, kami menambahkan 1 tips *“Prioritaskan cek DOI & klaim angka dulu”* pada bagian akhir modul.
+  2. *Saran (Tim 07):* “Sebaiknya sediakan versi Markdown siap salin (*code block*) untuk tabel Log Audit AI agar mahasiswa tidak perlu mengetik ulang tabelnya.”  
+     *Tindak lanjut:* Ditambahkan blok kode Markdown siap salin pada pembaruan minor pasca-*showcase*.

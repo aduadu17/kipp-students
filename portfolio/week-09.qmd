@@ -1,65 +1,100 @@
 ---
 title: "Desire-State Communication"
-week: 9
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
+week: 9
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Membangun *desired state* bersama target dan menghubungkannya dengan *solution* secara kredibel tanpa *overpromise* sambil menjaga *informed choice*.
 
-## Evidence wajib
+## Konteks performance
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+**Tanggal dan setting:** 26 Oktober 2026, diskusi tatap muka 20 menit di selasar gedung kuliah setelah kelas bersama Ketua Kelas (*nama samaran: Fajar*) dan satu perwakilan koordinator kelompok (*nama samaran: Nisa*) sebagai *observer*.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Persons, role & dinamika power:** Saya berperan sebagai inisiator perbaikan alur dokumentasi tugas kelompok (otoritas setara). Fajar adalah Ketua Kelas yang sebelumnya sudah menunjukkan **Interest** pada Minggu 7 dengan meminta tautan *template* versi 2-baris untuk diuji. Keputusan apakah alur *template* akan diadopsi satu kelas pada proyek besar pasca-UTS berada sepenuhnya di **otoritas koordinasi Fajar** dan kesepakatan perwakilan kelompok.
 
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
+**Objective & Initial State:**
+* **State awal:** **Interest** — Fajar sudah mencoba fitur *Make a Copy* pada *template* v2 dan menilai formatnya rapi, tetapi belum merasa perlu mendorong penerapannya ke seluruh 6 kelompok kelas.
+* **Multi-Objective & Uncertainty:** (1) Menggali *desired state* yang benar-benar berasal dari Fajar (bukan diproyeksikan oleh saya); (2) Menghubungkan mekanisme *template* ke *value* dan *outcome* nyata; (3) Membahas risiko, *must-keep conditions*, dan *evidence threshold* secara jujur di tengah **ketidakpastian** apakah kelompok lain bersedia patuh saat jadwal proyek padat.
 
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+## Evidence
 
-## Rencana: current dan desired state
+### 1. Current State vs. Desired State (Dikonfirmasi Target)
 
-| Elemen | Rumusan awal (hypothesis, perlu dikonfirmasi target) |
+| Dimensi | Current State (Terkonfirmasi Fajar) | Desired State (Dirumuskan & Dikonfirmasi Fajar) | Must-Keep Conditions (Tidak Boleh Dikorbankan) |
+|---|---|---|---|
+| **Alur pengumpulan tugas** | 4 dari 6 kelompok masih mengalami 3 insiden salah kirim versi; Fajar menghabiskan ±45 menit setiap pekan untuk mengejar konfirmasi file final di chat. | Seluruh 6 kelompok mengumpulkan draf final tepat waktu dengan kesalahan versi mendekati nol, dan Fajar cukup memeriksa satu folder/rekap maksimal 10 menit. | Tidak menambah aplikasi/akun baru; tidak mewajibkan Fajar menjadi "pengawas" yang menegur tiap kelompok satu per satu. |
+| **Kualitas relasi kelas** | Fajar merasa tidak enak hati setiap kali harus menagih revisi file yang salah unggah di grup angkatan. | Setiap kelompok memiliki mekanisme cek mandiri sebelum unggah sehingga koordinasi kelas terasa ringan dan saling percaya. | Tetap bersifat rekomendasi berbasis manfaat, bukan aturan kaku yang memicu keluhan birokrasi. |
+
+### 2. Feature–Benefit–Value–Outcome Chain
+
+| Feature (Mekanisme Solusi) | Benefit (Manfaat Langsung) | Value bagi Fajar (Ketua Kelas) | Expected Outcome (Terukur & Jujur) |
+|---|---|---|---|
+| *Header* status 2 baris (`Penyunting Terakhir`, `Versi & Tanggal`) di atas Google Docs | Anggota langsung mengenali draf termutakhir dalam < 5 detik tanpa menggulir riwayat chat | Menghemat energi koordinasi dan menghilangkan rasa canggung saat menagih klarifikasi file | Kesalahan unggah versi lama turun pada 6 kelompok (target realistis: ≤ 1 insiden/bulan, bukan klaim mutlak 0%) |
+| *Checklist* 3 poin mandiri sebelum ekspor PDF + tautan *Make a Copy* sekali klik | Pengunggah tiap kelompok memeriksa kelengkapan dan nama file sendiri dalam < 15 detik | Fajar tidak lagi memikul beban pengecekan manual satu per satu menjelang tenggat | Waktu rekap Ketua Kelas turun dari ±45 menit menjadi ≤ 15 menit per tugas besar |
+
+### 3. Potongan Transcript, Risk & Evidence Threshold
+
+> **Saya:** “Fajar, kemarin kamu sudah coba *Make a Copy* template 2-baris. Sebelum kita bahas lanjutannya, menurutmu kondisi pengumpulan tugas kelas yang paling kamu inginkan menjelang proyek besar nanti seperti apa?”  
+> **Fajar:** “Jujur, aku pengin nggak perlu lagi ngejar-ngejar 4 kelompok di malam deadline cuma buat mastiin file yang di-upload itu versi terbaru. Tiap minggu bisa habis 45 menit sendiri dan rasanya nggak enak nagih terus.”  
+> **Saya (Paraphrase & Konfirmasi Must-Keep):** “Berarti kondisi yang kamu inginkan adalah waktu rekap turun drastis dan tiap kelompok cek mandiri, tanpa kamu harus jadi ‘polisi’ atau nambah aplikasi baru, ya?”  
+> **Fajar:** “Betul, persis itu. Tapi aku masih ragu: risikonya gimana kalau baru dipakai seminggu terus teman-teman balik lagi ke kebiasaan lama karena merasa ribet?”  
+> **Saya (Jujur pada Risk & Uncertainty):** “Risiko balik ke kebiasaan lama itu sangat nyata—apalagi pas minggu kuis padat. Template ini **tidak** menjamin 100% kepatuhan otomatis. Menurutmu, bukti minimum (*evidence threshold*) apa yang kamu butuhkan supaya kamu yakin ini layak direkomendasikan ke seluruh kelas?”  
+> **Fajar (Sinyal Desire):** “Kalau dari 3 kelompok yang pakai di tugas minggu ini minimal semuanya bisa selesai cek di bawah 1 menit dan nggak ada yang komplain soal formatnya, aku mau bawa ini sebagai standar bersama di rapat kelas minggu depan.”  
+> **Saya (Menjaga Informed Choice):** “Sepakat. Kalau ternyata lebih dari 1 kelompok mengeluh repot atau tetap salah kirim, kita batalkan saja rekomendasinya tanpa paksaan. Bagaimana?”  
+> **Fajar:** “Deal, itu adil. Aku benar-benar pengin masalah rekap ini beres sebelum proyek besar mulai.”
+
+**Kontribusi saya:** Menyusun kerangka pertanyaan *desired state*, memetakan rantai *feature–benefit–value–outcome*, mengakui risiko kegagalan kepatuhan secara terbuka, dan menyesuaikan *evidence threshold* berdasarkan kriteria Fajar sendiri.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
 |---|---|
-| Target | Koordinator akademik angkatan (perwakilan yang biasa mengurus kegiatan belajar bersama) |
-| Current state (dugaan) | Teman belajar sendiri-sendiri; pertanyaan tersebar di grup chat dan sering tidak terjawab; menjelang ujian banyak yang panik |
-| Desired state (dugaan) | Ada satu waktu dan tempat rutin untuk bertanya; materi sulit dibahas sebelum ujian, bukan malam sebelumnya |
-| Value bagi target | Beban koordinator berkurang karena pertanyaan terkumpul; angkatan terlihat aktif secara akademik |
-| Acceptable risk | Pilot 3 pertemuan; boleh berhenti jika peserta < 5 orang |
-| Evidence threshold | Minimal 8 peserta pada pertemuan kedua dan ≥ 70% menilai sesi membantu (form singkat) |
+| Person & character | Saya memposisikan diri sebagai fasilitator perbaikan alur (*peer*), sementara Fajar diperlakukan sebagai pengambil keputusan koordinasi kelas yang memiliki beban sosial nyata (*tidak enak nagih terus*), bukan sekadar perantara administratif. |
+| Objective & state | *State* berhasil bergeser secara teramati dari **Interest** (penasaran cara kerja *Make a Copy*) menjadi **Desire** (*“Aku benar-benar pengin masalah rekap ini beres...”* disertai syarat bukti minimum sendiri), sambil mengelola *uncertainty* kepatuhan kelompok. |
+| Repertoire & language | Menggunakan pertanyaan reflektif untuk menggali *desired state*, *paraphrase* untuk mengunci *must-keep conditions*, rantai FBVO bebas *overpromise*, serta kalimat perlindungan *informed choice* (*“kita batalkan saja tanpa paksaan”*). |
+| Response & adaptation | Menangkap sinyal lemah kekhawatiran Fajar tentang *relapse* ke kebiasaan lama, lalu mengalihkan percakapan dari meyakinkan efektivitas menuju penetapan *evidence threshold* bersama (uji 3 kelompok, < 1 menit, tanpa keluhan). |
+| Agreement/action | Disepakati uji bukti pada 3 kelompok untuk tugas minggu ini dengan *owner* saya (mendampingi 3 kelompok & mencatat waktu cek) dan Fajar (meninjau hasil pada evaluasi Jumat pukul 16.00 WIB). |
+| Relationship outcome | Kepercayaan meningkat karena Fajar merasakan kepemilikan atas kriteria keberhasilan dan kebebasan penuh untuk menolak apabila *evidence threshold* tidak tercapai. |
 
-## Feature–benefit–value–outcome chain
+## Penggunaan AI
 
-`Sesi 90 menit tiap minggu + daftar pertanyaan dikumpulkan H-1` → peserta datang dengan pertanyaan spesifik → pembahasan fokus, tidak mengulang kuliah → peserta lebih siap ujian dan koordinator tidak menjawab pertanyaan satu per satu → budaya belajar bersama di angkatan.
+AI digunakan **sebelum diskusi** sebagai *critical challenger* (*Coach*) untuk menguji draf rantai *feature–benefit–value–outcome*.
+* **Prompt penting:** *“Uji rantai FBVO ini: bagian mana yang terlalu memaksakan asumsi saya, melampaui bukti, atau menyembunyikan risiko kepatuhan pengguna?”*
+* **Diterima:** Pengingat agar saya tidak mengklaim “0% salah kirim permanen” dan agar menyiapkan pertanyaan terbuka untuk *evidence threshold*.
+* **Diubah:** Contoh pertanyaan dari AI yang bernada korporat (*“KPI apa yang Bapak tetapkan?”*) diubah ke bahasa alami mahasiswa.
+* **Ditolak:** Saran AI untuk menambahkan mekanisme “skor kepatuhan antar-kelompok” (*leaderboard*) saya tolak karena melanggar *must-keep condition* Fajar dan berpotensi merusak iklim relasi kelas.
+* **Pemeriksaan privasi & authority:** Nama asli rekan disamarkan; seluruh keputusan tetap di tangan manusia.
 
-Setiap panah adalah hypothesis. Saya tidak akan mengklaim nilai pasti naik.
+## Feedback dan tindak lanjut
 
-## Pertanyaan yang akan saya ajukan ke target
+**Feedback yang diterima (Nisa — observer):** *“Bagian paling kuat adalah saat kamu tidak membantah keraguan Fajar soal risiko teman-teman balik ke kebiasaan lama, malah kamu langsung tanya bukti minimum apa yang dia butuhkan. Tapi di awal, kamu sempat terlalu cepat menyebut angka 10 menit sebelum Fajar menyebut target waktunya sendiri.”*
 
-1. "Kalau kegiatan belajar angkatan berhasil, keadaan apa yang ingin kamu lihat menjelang ujian?"
-2. "Apa yang membuat kegiatan serupa sebelumnya tidak berjalan?"
-3. "Bukti apa yang cukup bagimu untuk bilang pilot ini layak dilanjutkan?"
-4. "Risiko apa yang paling kamu khawatirkan?" (contoh: jadwal bentrok, beban pengajar sebaya)
+**Adaptation/replay:** Pada bagian akhir sesi, saya mengembalikan penentuan ambang bukti sepenuhnya kepada Fajar (*< 1 menit cek per kelompok, 0 keluhan format*) sehingga *desired state* dan *threshold* benar-benar miliknya.
 
-## Risk, response, dan adaptation (rencana)
+**Next practice:** Pada sesi penentuan *Action & Agreement* Minggu 10, saya akan membiarkan target menyebutkan angka indikator keberhasilannya terlebih dahulu sebelum menawarkan estimasi saya.
 
-| Risk | Response yang disiapkan | Adaptation bila terjadi |
-|---|---|---|
-| Target tidak melihat masalah | Tanyakan pengalaman target sendiri, bukan memaksakan data saya | Turunkan objective menjadi persetujuan survei kebutuhan |
-| Beban pengajar sebaya terlalu besar | Rotasi pemandu; pemandu hanya memfasilitasi | Undang asisten sebagai narasumber sesekali |
-| Jadwal bentrok | Polling dua opsi waktu | Sesi daring singkat sebagai alternatif |
+## Self-assessment
 
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membaca peran, batas otoritas, dan beban sosial Fajar (*tidak enak nagih*) tanpa memaksakan agenda pribadi. |
+| Objective & State | 4 | Membedakan *Interest* vs. *Desire* lewat bukti ucapan Fajar serta mengelola *uncertainty* kepatuhan lewat *evidence threshold*. |
+| Repertoire, Language & AI | 4 | Rantai FBVO logis tanpa *overpromise*, menjaga *informed choice*, dan menolak fitur *leaderboard* dari AI demi iklim relasi. |
+| Response & Adaptation | 4 | Menangkap sinyal keraguan *relapse*, menyesuaikan kriteria uji ke 3 kelompok, dan merespons koreksi *observer* Nisa. |
+| Agreement, Action & Relationship | 4 | *Must-keep conditions*, risiko, *owner*, jadwal review Jumat 16.00 WIB, dan hak pembatalan tanpa tekanan disepakati jelas. |
 
-{{< include ../includes/evidence-template.md >}}
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

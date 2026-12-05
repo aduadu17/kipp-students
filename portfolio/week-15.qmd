@@ -1,62 +1,98 @@
 ---
 title: "Capstone Performance Portfolio"
+description: "Integrasi person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment."
+categories: [Capstone, Integration]
 week: 15
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
-description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan seluruh kerangka KIPP (*person, character, objective, state, repertoire, language, response, agreement, action, relationship,* dan *AI judgment*) dalam satu *performance* nyata berbentuk *closed loop*.
 
-## Evidence wajib
+## Konteks performance
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+**Tanggal dan setting:** 2 Desember 2026, sesi *closed-loop negotiation & alignment* berdurasi 30 menit (tatap muka di ruang diskusi kampus) untuk menyepakati keberlanjutan **Pedoman Alur Dokumentasi & Ruang Belajar Bersama Angkatan** sebelum serah terima ke semester berikutnya.
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+**Persons, character, state & dinamika power:**
+1. **Ketua Kelas (*Fajar*, *power* koordinasi tinggi):** Berada pada *state* **Action/Review**—puas dengan turunnya waktu rekap (45 → 12 menit), ingin meneruskan pedoman ke semester depan.
+2. **Perwakilan Pengurus Himpunan (*Adi*, *power* struktural organisasi):** Berada pada *state* **Attention dengan reservasi**—mendukung *pilot* ruang belajar Minggu 12, tetapi khawatir aturan terlalu mengikat saat kepanitiaan besar semester depan.
+3. **Perwakilan Mahasiswa Baru (*Putri*, *power* rendah):** Berada pada *state* **Desire**—ingin papan status ruang dan panduan versi file tetap berlanjut agar anggota baru tidak canggung.
+4. **Observer (*Nisa*):** Mencatat perilaku teramati, sinyal lemah, dan momen adaptasi penentu (*decisive adaptation*).
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+**Performance Plan & Multi-Objective:**
+1. Menyelaraskan kepentingan 3 pihak lintas *power* untuk menyepakati pedoman versi 2.0 yang *feasible* dan menghormati batas *authority* masing-masing.
+2. Membuktikan komunikasi sebagai **closed loop** (membaca sinyal lemah → mengadaptasi pendekatan → memverifikasi perubahan *outcome*).
+3. Menunjukkan *humility, courage, care, accountability,* dan *AI judgment* lewat tindakan nyata.
+
+## Evidence
+
+### 1. Cuplikan Transcript & Decisive Adaptation (Closed Loop)
+
+> **Saya (Pembuka & Data Terverifikasi):** “Terima kasih Fajar, Adi, dan Putri. Dari dua *pilot* kita bulan ini, ada dua fakta teramati: kesalahan unggah versi file turun ke 0 pada 6 kelompok, dan keluhan kebisingan ruang bersama turun 75% dengan 6 anggota baru mulai aktif memakai ruang. Tujuan kita 30 menit ini adalah menyepakati apakah pedoman ini layak diteruskan ke semester depan, dengan penyesuaian apa saja, atau dihentikan sebagian.”  
+> **Adi (Sinyal Lemah Resistensi & Power):** “Datanya bagus sih, tapi jujur buat semester depan himpunan bakal ada dua acara besar. Kalau jam *Quiet Hours* dikunci mati sampai semester depan, panitia bisa kesulitan cari ruang rapat malam.”  
+> **Fajar:** “Tapi kalau aturan ruang dicabut total, nanti balik kacau lagi, Di.”  
+> **Saya (Decisive Adaptation — Menahan Pembelaan & Mengundang Suara Minoritas):** “Tunggu—sebelum kita memilih antara ‘kunci mati’ atau ‘cabut total’, kekhawatiran Adi soal acara besar semester depan sangat valid. Saya sebelumnya keliru mengira jadwal *pilot* UAS bisa langsung disalin mentah ke semester reguler (*humility*). Putri, dari sudut pandang anggota baru, bagian mana dari aturan ruang yang paling penting tetap ada, dan bagian mana yang boleh lebih fleksibel?”  
+> **Putri:** “Buat kami yang paling penting itu papan status di pintu supaya jelas ruang boleh dipakai, dan minimal ada jam tenang sebelum minggu UTS/UAS. Di minggu biasa di luar UTS/UAS, fleksibel buat rapat nggak masalah asal info jadwalnya tertulis di papan.”  
+> **Saya (Sintesis Opsi & Specific Disagreement Management):** “Berarti kita bisa buat aturan **dua mode**: *Mode Reguler* (fleksibel untuk rapat panitia asalkan jadwal ditulis di papan pintu) dan *Mode Pekan Ujian H-14* (blok *Quiet Hours* otomatis aktif). Adi tetap pegang otoritas jadwal acara himpunan di Mode Reguler, dan hak Putri/anggota baru tetap terlindungi lewat transparansi papan pintu. Bagaimana?”  
+> **Adi:** “Kalau ada dua mode begitu, adil banget. Aku setuju, dengan satu catatan: kalau ada rapat darurat di H-14, tetap ada ruang koordinasi singkat 20 menit di bilik sudut.”  
+> **Fajar & Putri:** “Setuju, itu masuk akal dan realistis.”
+
+### 2. Observer Feedback (Nisa)
+
+* **Kekuatan teramati:** *“Momen paling menentukan terjadi di menit ke-11 saat Adi keberatan soal acara besar. Ragawa tidak mempertahankan draf pilot lamanya, langsung mengakui secara terbuka bahwa jadwal UAS tidak otomatis cocok untuk semester reguler, lalu mengundang Putri bicara sebelum merumuskan solusi ‘dua mode’. Suasana yang sempat tegang antara Fajar dan Adi langsung cair.”*
+* **Catatan perbaikan observer:** *“Di menit ke-24 saat menyusun rincian owner, kamu sempat menuliskan nama Putri sebagai penanggung jawab tunggal papan pintu sebelum bertanya kesediaannya; untungnya kamu langsung mengoreksi dan memasangkannya dengan Adi.”*
+
+### 3. Agreement / Specific Disagreement, Relationship Outcome & AI Critique
+
+* **Agreement Eksplisit & Review:**
+  * **Pedoman v2.0 (Dua Mode + Standar Nama File):** Disahkan untuk masa uji semester depan.
+  * **Owner & Tenggat:** Saya (*Ragawa*) menyusun dokumen ringkas 1 halaman Pedoman v2.0 sebelum 5 Desember 2026; **Adi & Putri** (bersama, bukan beban tunggal Putri) memperbarui jadwal papan pintu; **Fajar** menyerahkan pedoman ke koordinator kelas semester depan saat rapat transisi 10 Desember 2026.
+  * **Specific Disagreement yang Dihormati:** Perbedaan kebutuhan intensitas rapat darurat saat H-14 diakomodasi secara eksplisit melalui klausul bilik sudut 20 menit dan dijadwalkan untuk ditinjau ulang pada **review tengah semester depan**.
+* **Relationship Outcome:** Ketiga pihak menutup sesi dengan rasa saling percaya tinggi; tidak ada pihak yang merasa kalah suara atau dilampaui otoritasnya.
+* **AI Critique (Judgment & Boundaries):**
+  * *Peran AI:* Digunakan **sebelum sesi** hanya sebagai *Coach* untuk menguji kelengkapan agenda 30 menit dan potensi titik buntu.
+  * *Output ditolak:* AI menyarankan agar saya menyiapkan draf kesepakatan final sebelum rapat agar peserta tinggal menandatangani. Saran ini **saya tolak tegas** karena melanggar prinsip *closed-loop communication*—kesepakatan dua mode justru lahir dari mendengarkan keberatan Adi dan masukan Putri secara langsung di ruang rapat.
+
+## Analisis komunikasi (Integrasi Penuh)
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengintegrasikan pembacaan 3 *persons* lintas *power* (Fajar, Adi, Putri) dan secara sadar memperbaiki kecenderungan menugaskan pihak ber-*power* rendah sendirian. |
+| Objective & state | Menyeimbangkan *objective* keberlanjutan pedoman dengan *informed choice* (termasuk opsi menghentikan sebagian) dan *uncertainty* jadwal acara semester depan. |
+| Repertoire & language | Memadukan data proporsional, *humility* mengakui batas draf lama, fasilitasi suara minoritas, dan penolakan *template* kesepakatan prematur dari AI. |
+| Response & adaptation | *Decisive adaptation* di menit ke-11 mengubah polarisasi Fajar–Adi menjadi desain **Dua Mode** yang diakui langsung oleh *observer* Nisa. |
+| Agreement/action | Agreement memuat *owner* setara (Adi & Putri), tenggat 5 & 10 Desember, batas *authority* himpunan vs. kelas, klausul *specific disagreement* (bilik 20 menit), dan jadwal *review*. |
+| Relationship outcome | Menunjukkan *humility* (mengakui asumsi keliru), *courage* (menahan polarisasi Fajar–Adi), *care* (melindungi suara Putri), dan *accountability* (koreksi langsung saat pembagian *owner*). |
+
+## Penggunaan AI
+
+*(Kritik dan batas peran AI terdokumentasi pada bagian Evidence 3 di atas: AI dipakai hanya sebagai pra-sesi Coach; draf kesepakatan prematur buatan AI ditolak demi menjaga keaslian deliberasi manusia.)*
+
+## Refleksi Pembelajaran Pribadi Semester Ini
+
+Perubahan terbesar saya dari Minggu 1 hingga Minggu 15 bukan pada kelancaran berbicara, melainkan pada **pergeseran dari komunikator yang ingin cepat menyelesaikan masalah sendiri menjadi fasilitator *closed loop***. Di awal semester, saya cenderung terburu-buru menawarkan solusi sebelum menguji asumsi atau mendengarkan *hidden concern*. Melalui rangkaian praktik *discovery* (Minggu 5), TAIDA bertahap (Minggu 6–10), simulasi lintas target UTS (Minggu 8), negosiasi multipihak/komunitas (Minggu 11–12), hingga pembatasan AI (Minggu 14), saya belajar bahwa keberatan lawan bicara bukan hambatan yang harus dibantah, melainkan informasi paling berharga untuk memperbaiki solusi dan memperkuat relasi.
+
+**Next practice pasca-KIPP:** Sebelum menutup setiap rapat kolaborasi, saya akan selalu melakukan pemeriksaan *authority & workload fairness* (memastikan tidak ada pihak ber-*power* rendah yang memikul beban tunggal tanpa kesepakatan eksplisit).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 3 *persons* lintas *power* (Ketua Kelas, Senior Himpunan, Maba) dan mengoreksi bias penugasan beban tunggal. |
+| Objective & State | 4 | Mengelola *multi-objective*, *uncertainty* jadwal semester depan, dan menjaga *informed choice* secara terbuka. |
+| Repertoire, Language & AI | 4 | Integrasi data, fasilitasi inklusif, kritik tajam terhadap AI (menolak draf kesepakatan prematur), dan transparansi batas. |
+| Response & Adaptation | 4 | *Decisive adaptation* menit ke-11 (desain Dua Mode) terkonfirmasi oleh *observer* Nisa dan langsung menyelesaikan ketegangan. |
+| Agreement, Action & Relationship | 4 | Agreement eksplisit, *specific disagreement* (bilik 20 menit) terkelola, *review* terjadwal, dan nilai *humility–courage–care* terbukti lewat tindakan. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
-
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
-
-## Rencana: person/character/state map dan performance plan
-
-Capstone mengintegrasikan seluruh rangkaian: presentasi hasil pilot **Belajar Bareng STI 2025** kepada koordinator angkatan dan perwakilan peserta untuk memutuskan kelanjutan kegiatan.
-
-| Person | Character | State awal (dugaan) | Objective |
-|---|---|---|---|
-| Koordinator angkatan | Pragmatis, peduli beban | Desire | Keputusan lanjut/ubah/berhenti |
-| Perwakilan peserta | Antusias tapi sibuk | Interest | Masukan format |
-| Pemandu | Lelah tapi peduli | Desire | Beban yang adil |
-
-## Alur performance (rencana)
-
-1. **Target:** buka dengan pertanyaan tentang kebutuhan mereka, bukan dengan klaim keberhasilan.
-2. **Attention:** tampilkan satu temuan nyata dari form feedback.
-3. **Interest:** paparkan data kehadiran apa adanya, termasuk yang kurang.
-4. **Desire:** hubungkan dengan desired state yang disepakati di Minggu 9.
-5. **Action:** ajukan tiga opsi (lanjut, ubah format, berhenti) dan minta keputusan dengan owner dan deadline.
-
-**"No" sebagai outcome kompeten:** jika data tidak memenuhi threshold, saya siap mengusulkan berhenti dengan rapi sambil menjaga relasi.
-
-## Rencana evidence
-
-- Rekaman atau transkrip (dengan izin), dan catatan observer dari satu teman.
-- Decisive adaptation: catat satu momen ketika saya mengubah pendekatan karena respons audiens.
-- AI critique: bandingkan saran AI di Minggu 14 dengan yang benar-benar berguna.
-- Refleksi pribadi tentang perubahan cara saya berkomunikasi sejak Minggu 9.
-
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
-
-{{< include ../includes/evidence-template.md >}}

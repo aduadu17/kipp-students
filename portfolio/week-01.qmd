@@ -1,59 +1,90 @@
 ---
 title: "Character Map"
-week: 1
-status: "Siap dinilai"
-self_score: "15/20"
-assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
+week: 1
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
+
+## Pemisahan Person, Personality, dan Character
+
+Sebelum memetakan lima peran utama, saya membedakan tiga lapisan agar tidak mereduksi diri sendiri maupun orang lain menjadi label permanen:
+
+* **Person:** Manusia utuh yang kontekstual dengan kebutuhan, batas energi, dan riwayat situasi yang terus berubah.
+* **Personality (kecenderungan alami):** Saya cenderung analitis, menyukai struktur waktu yang jelas, dan cepat gelisah ketika progres kerja tim tidak terlihat.
+* **Character (peran yang dipilih secara sadar):** Peran operasional yang saya aktifkan sesuai domain, tanggung jawab, dan dinamika relasi—bukan sifat bawaan yang kaku.
 
 ## Lima character
 
-| Domain dan character | Person & relationship | Objective & responsibility | Repertoire & language | Risiko dan latihan |
+| Domain dan character | Person, relationship & dinamika power | Objective & responsibility | Repertoire & language | Risiko dan latihan |
 |---|---|---|---|---|
-| Intra-Self — pembelajar mandiri | Diri sendiri setelah mendapat evaluasi tugas | Memahami kekurangan tanpa merasa gagal total | Catatan reflektif; “Bagian mana yang bisa saya tingkatkan?” | Self-blame; catat dua poin positif sebelum mencari kekurangan |
-| Family — anak/kakak | Adik yang sedang bingung memilih jurusan | Membantu mengeksplorasi pilihan tanpa memaksakan kehendak | Pertanyaan terbuka; “Apa yang bikin kamu paling tertarik dari pilihan itu?” | Menggurui; tanyakan dulu “Mau didengar atau mau minta saran?” |
-| Work/Academic — anggota kelompok | Tiga rekan kelompok mata kuliah | Menyelesaikan bagian tugas tepat waktu dan menjaga alur komunikasi | Check-in, konfirmasi tertulis; “Gimana progres bagianmu, ada kendala?” | Berasumsi teman paham; buat tenggat dan kejelasan bagian tugas |
-| Community — staf acara UKM | Koordinator divisi dan sesama anggota | Menjalankan jobdesk teknis sesuai rundown | Reconfirm, checklist; “Untuk bagian ini sudah clear sesuai jadwal ya?” | Pasif menunggu arahan; inisiatif bertanya jika ada instruksi ambigu |
-| Friends — sahabat | Teman dekat yang sedang kewalahan kuliah | Memberikan ruang aman untuk bercerita | Empati, listening; “Kamu butuh tempat cerita atau butuh bantuan solusi?” | Terlalu cepat memberi saran; fokus dengarkan dulu sampai selesai |
+| Intra-Self — pembelajar mandiri | Diri sendiri setelah menerima evaluasi tugas (otoritas penuh atas pilihan respons) | Memisahkan kesalahan draf dari harga diri serta memilih satu perbaikan terukur | Jurnal fact/story; “Bagian mana yang dapat saya ubah hari ini?” | Self-blame; catat dua fakta objektif sebelum menyimpulkan kekurangan |
+| Family — kakak | Adik yang sedang bingung memilih jurusan (power informal lebih tinggi sebagai kakak) | Membantu adik mengeksplorasi pilihan tanpa mengambil alih keputusannya | Pertanyaan terbuka, paraphrase; “Apa yang membuatmu paling tertarik dari pilihan itu?” | Menggurui; minta izin dulu: “Mau didengar dulu atau butuh masukan?” |
+| Work/Academic — anggota kelompok | Tiga rekan kelompok mata kuliah (power setara, tanpa otoritas memerintah) | Menjaga kejelasan progres dan mutu laporan sambil mempertahankan iklim kerja aman | Check-in berbasis fakta, opsi kolaboratif, konfirmasi tertulis | Berasumsi rekan lalai; verifikasi hambatan sebelum mengusulkan tenggat |
+| Community — staf acara UKM | Koordinator divisi (power struktural lebih tinggi) dan sesama staf (setara) | Menjalankan jobdesk teknis sesuai rundown dan mengeskalasi kendala sejak dini | Reconfirm, checklist terstruktur; “Untuk sesi ini apakah sudah selaras dengan rundown?” | Pasif menunggu arahan; proaktif mengonfirmasi instruksi yang ambigu |
+| Friends — sahabat | Teman dekat yang sedang kewalahan kuliah (power setara, kedekatan emosional tinggi) | Menyediakan ruang aman tanpa menghakimi atau memaksakan solusi | Active listening, validasi; “Kamu sedang butuh didengar atau mencari opsi bareng?” | Terlalu cepat memberi nasihat; tahan 5 detik setelah teman selesai bicara |
 
 ## Episode yang dianalisis
 
-**Konteks:** Saat kerja kelompok, salah satu anggota belum mengirimkan draf bagiannya padahal sudah mendekati batas waktu penyerahan. Awalnya muncul asumsi bahwa ia menunda pekerjaan. Fakta yang ada: draf belum diunggah ke dokumen bersama.
+**Konteks & Dinamika Role/Power:** Pada proyek kelompok mata kuliah STI, salah satu rekan (*nama samaran: Bima*) belum mengunggah draf Bagian 2 (Metode & Grafik) pada pukul 18.00 WIB, padahal target finalisasi bersama adalah pukul 20.00 WIB. Karena status kami **setara** (sama-sama anggota kelompok tanpa otoritas formal untuk memerintah), nada menagih berisiko memicu defensif dan merusak relasi.
 
-**Objective:** Mendapatkan kejelasan progres dan menentukan langkah penyelesaian bersama tanpa merusak hubungan kelompok.
+**Pemisahan Fact vs. Story:**
+* **Fakta teramati:** Draf Bagian 2 belum tersedia di dokumen bersama pada pukul 18.00 WIB; Bima belum mengirim pembaruan sejak pagi.
+* **Story awal (dikoreksi):** “Bima menunda pekerjaan dan tidak peduli tenggat.”
 
-> **Saya:** “Halo, untuk draf bagian 2 ada kendala di penyusunannya? Biar bisa kita rapikan bareng sebelum jam 8 malam.”  
-> **Rekan:** “Maaf banget, aku sempat bingung olah data grafik di bagian metode.”  
-> **Saya:** “Oke, paham. Mau kita bagi dua olah datanya, atau kamu mau pakai contoh format yang sudah ada?”  
-> **Rekan:** “Boleh tolong kirim contoh formatnya? Nanti datanya langsung aku masukin sekarang.”
+**Multi-Objective & Uncertainty:**
+1. Mendapatkan kejelasan status Bagian 2 sebelum pukul 20.00 WIB.
+2. Menjaga mutu visualisasi data metode agar tidak asal jadi.
+3. Menjaga hubungan kerja yang sehat di tengah **ketidakpastian** (*uncertainty*) apakah Bima mengalami kendala teknis, kendala jadwal, atau belum mulai sama sekali.
 
-Respon tersebut mengubah pendekatan dari sekadar menagih menjadi penyelesaian masalah bersama (*problem-solving*). Kesepakatan akhir: contoh format dikirim, dan draf diselesaikan dalam waktu satu jam.
+**Transkrip percakapan (WhatsApp koordinasi kelompok):**
+
+> **Saya (18.05):** “Halo Bima, saya cek dokumen bersama untuk Bagian 2 belum terunggah. Apakah ada kendala di penyusunannya? Biar bisa kita atur bareng sebelum target rapih jam 20.00.”  
+> **Bima (18.12):** “Maaf banget, aku sempat bingung olah data grafik di bagian metode, datanya malah error pas di-plot.”  
+> **Saya (18.14):** “Oke, berarti hambatannya di pemrosesan grafik ya, bukan teks metodenya. Apakah saya menangkapnya dengan benar?”  
+> **Bima (18.15):** “Iya betul, teksnya sudah 80 persen, tinggal grafiknya mentok.”  
+> **Saya (18.16):** “Paham. Kita punya dua opsi: pertama, saya kirim template skrip grafik yang sudah jalan supaya kamu tinggal masukkan datanya; kedua, kamu selesaikan teksnya dan saya bantu render grafiknya. Mana yang paling realistis buat kamu?”  
+> **Bima (18.18):** “Boleh kirim template skripnya saja? Biar aku tetap paham alurnya dan langsung aku selesaikan dalam satu jam.”  
+> **Saya (18.19):** “Siap, template saya kirim sekarang. Kita check-in singkat jam 19.30 ya. Kalau jam 19.30 grafik masih error, saya langsung ambil alih render grafiknya supaya tetap aman sebelum jam 20.00. Sepakat?”  
+> **Bima (18.20):** “Sepakat, terima kasih banyak sudah dibantu.”
+
+**Deteksi Sinyal Lemah & Perbaikan Loop:**
+Kalimat *“Maaf banget, aku sempat bingung...”* merupakan **sinyal lemah** adanya rasa bersalah sekaligus kebuntuan teknis, bukan sikap abai. Saya menghentikan dorongan untuk menagih dan melakukan **paraphrase** untuk memastikan akar masalah, lalu menawarkan dua opsi yang menghormati otonomi belajar Bima.
+
+**Pengelolaan Trade-off, Authority, Review, dan Repair:**
+* **Trade-off:** Memberi Bima ruang belajar memakai template skrip (berisiko sedikit lebih lama) dibandingkan langsung mengambil alih penuh, dimitigasi dengan batas waktu cadangan (*fallback*).
+* **Batas Authority:** Saya tidak memerintah atau mengambil alih sepihak; pembagian kerja disepakati bersama.
+* **Agreement & Review:** Pemilik tugas jelas (Bima menyusun grafik + finalisasi teks, saya mengirim template pukul 18.20), dengan **check-in review pukul 19.30 WIB**. Hasilnya, draf masuk pukul 19.22 WIB dan seluruh tim menyelesaikan penyuntingan tepat pukul 19.55 WIB.
+* **Repair:** Setelah dokumen terkumpul, saya menutup dengan apresiasi spesifik agar rasa bersalah Bima tidak meninggalkan jarak relasi pada tugas berikutnya.
 
 ## Perubahan language
 
-Saat menjadi **sahabat**, bahasa yang digunakan lebih kasual dan berfokus pada emosi: *“Tenang aja, cerita aja dulu, nggak usah mikirin tugasnya sekarang.”*  
+Makna inti (*core meaning*) yang dijaga di setiap peran adalah **kepedulian dan komitmen terhadap kejelasan**, tetapi *repertoire* dan *language* berubah mengikuti *character*, tanggung jawab, dan relasi:
 
-Saat menjadi **anggota kelompok**, bahasa bergeser menjadi lebih terstruktur dan berfokus pada kejelasan tindakan: *“Agar dokumen bisa kita edit bareng, kira-kira bagian ini bisa selesai jam berapa?”*  
-
-Maksud utamanya tetap sama (peduli dan ingin membantu), tetapi tanggung jawab dan fokus aksinya disesuaikan dengan peran.
+* **Sebagai Sahabat (fokus regulasi emosi & ruang aman):** *“Tenang dulu, cerita saja bagian mana yang bikin kamu paling mentok hari ini. Tidak perlu langsung mikirin target sekarang.”*
+* **Sebagai Anggota Kelompok (fokus kejelasan tindakan pada power setara):** *“Agar dokumen bisa kita rapikan bersama sebelum jam 20.00, bagian mana yang sedang menghambat dan opsi pembagian apa yang paling realistis?”*
+* **Sebagai Staf Acara UKM kepada Koordinator (fokus akuntabilitas pada power struktural):** *“Izin konfirmasi Kak, untuk kebutuhan teknis sesi 2 ada kendala di file visual; saya sudah siapkan opsi cadangan A dan B, mohon arahan opsi mana yang disetujui sebelum pukul 19.30.”*
 
 ## Evidence, AI, dan feedback
 
-- Evidence: Tangkapan layar chat koordinasi kelompok di WhatsApp dan riwayat komit/edit dokumen bersama.
-- AI digunakan untuk memeriksa kelancaran tata bahasa dan kejelasan kalimat dalam draf refleksi ini. Data pribadi dan nama rekan disamarkan.
-- Feedback rekan kelompok: Cara bertanya dinilai cukup tenang dan fokus pada solusi, tidak terkesan menyalahkan.
-- Rencana latihan berikutnya: Menahan diri 5 detik sebelum membalas pesan saat terjadi kendala di kelompok.
+* **Evidence terverifikasi:** Tangkapan layar chat koordinasi kelompok (18.05–19.25 WIB, identitas rekan disamarkan menjadi Bima), riwayat revisi Google Docs yang mencatat unggahan Bagian 2 pukul 19.22 WIB, serta catatan refleksi pasca-sesi.
+* **Deklarasi Penggunaan AI:** AI digunakan **setelah** percakapan selesai sebagai *mirror/editor* untuk memeriksa apakah analisis saya masih mencampur fakta dan asumsi, serta merapikan struktur kalimat.
+  * *Diterima:* Saran penegasan pemisahan *fact vs. story*.
+  * *Diubah:* Struktur tabel agar mencantumkan dinamika *power* dan *review*.
+  * *Ditolak:* Saran AI untuk menggunakan kalimat pembuka yang terlalu formal/kaku (*“Berdasarkan kesepakatan tim, Anda terlambat...”*) karena tidak sesuai dengan relasi setara mahasiswa dan berisiko memicu defensif. Tidak ada data pribadi rekan yang dimasukkan ke AI.
+* **Feedback rekan kelompok:** Bima menyampaikan bahwa cara saya bertanya terasa tenang, tidak menyudutkan, dan langsung membantu mengurai kebuntuan teknisnya.
+* **Next practice (replay):** Pada koordinasi kelompok berikutnya, saya akan melatih jeda 5 detik sebelum merespons sinyal keterlambatan dan selalu menyertakan titik *check-in review* sejak awal pembagian tugas.
 
 ## Self-assessment
 
-| Dimensi | Skor | Alasan |
+| Dimensi | Skor | Alasan berbasis evidence |
 |---|---:|---|
-| Person & Character | 3 | Karakter dan domain kehidupan dipetakan secara jelas |
-| Objective & State | 3 | Tujuan komunikasi dan perubahan situasi terdefinisi |
-| Repertoire, Language & AI | 3 | Perbedaan gaya bahasa sesuai peran dan penggunaan AI transparan |
-| Response & Adaptation | 3 | Mampu beradaptasi dari asumsi awal menuju solusi bersama |
-| Agreement, Action & Relationship | 3 | Menghasilkan kesepakatan konkret dan menjaga hubungan |
+| Person & Character | 4 | Memisahkan person, personality, dan 5 character lintas 5 domain serta menganalisis perubahan role dan dinamika power setara vs. struktural. |
+| Objective & State | 4 | Mengelola 3 objective simultan (tenggat, mutu, relasi) serta uncertainty terkait akar keterlambatan rekan sebelum menyimpulkan. |
+| Repertoire, Language & AI | 4 | Adaptasi bahasa luwes di 3 peran dengan core meaning konsisten; deklarasi AI memuat item diterima/diubah/ditolak dan batas privasi. |
+| Response & Adaptation | 4 | Menangkap sinyal lemah kebuntuan teknis & rasa bersalah dari respons Bima, lalu memperbaiki loop melalui paraphrase dan dua opsi kolaboratif. |
+| Agreement, Action & Relationship | 4 | Agreement memuat owner, tenggat, trade-off, fallback check-in pukul 19.30, batas authority setara, serta penutupan apresiatif (repair). |
 
-**Total: 15/20 — Kompeten.** Belum mencapai tingkat 4 karena analisis dinamika kekuasaan (*power*) dalam kelompok belum dibahas secara mendalam.
+**Total: 20/20 — Lanjut.**

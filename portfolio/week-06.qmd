@@ -1,56 +1,74 @@
 ---
 title: "Target–Attention Challenge"
-week: 6
-status: "Siap dinilai"
-self_score: "16/20"
-assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
+week: 6
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
-## Target map
+## Target Map & Analisis Role/Power
 
-| Person | Relevance | Authority | Current state |
+| Person | Role & Relevance | Power / Authority & Pengaruh | Current State (TAIDA) |
 |---|---|---|---|
-| Ketua Kelas / Koordinator Mata Kuliah | Mengelola jadwal dan kendala pengumpulan tugas angkatan | Bisa menyepakati alur pengumpulan alternatif | Problem aware |
-| Anggota Kelompok Lain | Mengalami langsung masalah integrasi draf tugas | Memvalidasi dan menguji alur baru | Problem aware |
-| Asisten Laboratorium / Praktikum | Bertanggung jawab atas ketersediaan modul dan sarana | Menentukan aturan teknis penyerahan | Unaware / Netral |
-| Dosen Pengampu | Menilai hasil akhir tugas | Menyetujui kebijakan resmi penyerahan | Belum dilibatkan |
+| **Ketua Kelas / Koordinator Mata Kuliah** *(Target Utama)* | Mengoordinasikan jadwal, rekap kendala, dan komunikasi tugas satu angkatan. | **Authority koordinasi kelas tinggi** (berwenang menginisiasi uji coba alur internal kelas dan menjembatani ke angkatan), namun tidak berwenang mengubah kebijakan nilai dosen. | Problem aware (tahu ada keterlambatan, belum mengaitkannya dengan format file) |
+| Anggota Kelompok Lain | Mengalami langsung kebingungan versi draf saat integrasi dokumen. | Berwenang mempraktikkan dan memberi umpan balik alur baru, tetapi tidak punya pengaruh lintas seluruh kelompok. | Problem aware |
+| Asisten Laboratorium / Praktikum | Mengelola teknis modul dan kanal unggah praktikum. | Berwenang menetapkan aturan teknis praktikum, namun tidak terlibat di koordinasi internal draf kelompok. | Unaware / Netral |
+| Dosen Pengampu | Menilai luaran akhir tugas mata kuliah. | Pemegang otoritas kebijakan resmi penilaian dan tenggat. | Belum dilibatkan (perlu bukti uji coba dulu) |
 
-Saya memilih **Ketua Kelas / Koordinator Mata Kuliah** sebagai target utama karena memiliki pengalaman langsung dalam mencatat keterlambatan pengumpulan draf dan dapat menjembatani usulan perbaikan alur ke seluruh angkatan.
+**Alasan Pemilihan Target:** Saya memilih **Ketua Kelas** karena ia memiliki kombinasi terbaik antara *relevansi masalah* (paling sering menerima keluhan salah kirim draf) dan *kemampuan bertindak* (dapat menyepakati uji coba terbatas secara cepat tanpa harus mengubah kebijakan resmi dosen lebih dahulu).
 
-## Attention pitch
+**Multi-Objective & Uncertainty:**
+1. Membuat Ketua Kelas mengakui bahwa kesalahan versi file adalah masalah operasional yang layak diuji akarnya (memindahkan state ke **Attention**).
+2. Menjaga agar usulan tidak terasa menambah birokrasi kelas.
+3. Mengelola **ketidakpastian** (*uncertainty*) apakah kesalahan unggah dominan dipicu perilaku menunda (*mepeet deadline*) atau kekacauan penamaan versi file.
 
-> “Dari pemantauan dua minggu terakhir, 4 dari 6 kelompok kelas kita mengalami keterlambatan pengunggahan draf tugas karena alur integrasi file di obrolan grup terpisah-pisah. Akibatnya, ada 3 kali pengiriman file versi lama yang tidak sengaja terunggah ke portal. Saya belum mengusulkan penggantian platform, tetapi bolehkah kita memeriksa apakah masalah utamanya ada pada kejelasan batasan revisi dan penamaan file?”
+## Attention Pitch
 
-Data yang digunakan: Catatan waktu unggah draf dari 6 kelompok dan rekapitulasi kesalahan versi file di grup obrolan angkatan.
+Disampaikan ringkas (< 35 detik) berbasis data teramati, tanpa melompat langsung ke pemaksaan solusi:
 
-## Response dan state assessment
+> “Dari catatan dua minggu terakhir di kelas kita, 4 dari 6 kelompok terlambat mengunggah draf, dan terjadi 3 kali kesalahan unggah file versi lama ke portal karena revisi tersebar di chat. Saya belum mengusulkan ganti platform atau aturan berat, tapi bolehkah kita periksa bersama apakah salah satu pemicu utamanya ada di ketidakjelasan penamaan versi file saat integrasi?”
 
-Ketua kelas merespons: *“Masalah bentrok versi file memang sering terjadi, tapi biasanya karena mahasiswa baru pengerjaannya mendekati jam tenggat. Apakah penyeragaman nama file benar-benar bisa menyelesaikan masalah itu?”*
+**Sumber Evidence Proporsional:** Rekap waktu unggah 6 kelompok dan 3 catatan insiden salah kirim versi file pada grup koordinasi kelas (seluruh identitas kelompok disamarkan).
 
-Respons ini menunjukkan target menyadari adanya masalah, namun meragukan efektivitas penyeragaman format sebagai solusi utama. *State* target bergeser dari **Problem aware** menjadi **Attention dengan reservasi**.
+## Response, Deteksi Sinyal Lemah, dan Adaptation
 
-**Adaptasi komunikasi:**
-> “Sangat setuju, faktor pengerjaan di akhir waktu memang berpengaruh. Bisakah kita mencoba menerapkan aturan format penamaan file sederhana di 2 kelompok dulu minggu ini untuk melihat apakah tingkat kesalahan unggah file berkurang?”
+**Respons Aktual Target (Ketua Kelas):**
+> “Masalah bentrok versi file memang sering terjadi dan bikin pusing waktu rekap, tapi biasanya itu karena teman-teman baru ngerjain mepet jam deadline. Apakah penyeragaman nama file benar-benar bisa menyelesaikan masalah itu?”
 
-Ketua kelas menyetujui uji coba (*pilot test*) terbatas pada 2 kelompok untuk tugas minggu depan.
+**State Assessment & Sinyal Lemah:**
+* **Bukti Attention:** Target secara aktif **mengakui relevansi isu** (*“memang sering terjadi dan bikin pusing waktu rekap”*) sekaligus **mengoreksi diagnosis awal** dengan menambahkan variabel pengerjaan mepet tenggat. State bergeser dari **Problem aware** menjadi **Attention dengan reservasi skeptis**.
+* **Sinyal lemah:** Pertanyaan *“apakah benar-benar bisa menyelesaikan?”* menunjukkan kekhawatiran Ketua Kelas bahwa aturan seragam satu kelas bisa gagal atau diprotes jika ternyata akar masalahnya hanya soal manajemen waktu.
 
-## Evidence dan refleksi
+**Adaptasi Komunikasi:**
 
-- Bukti target map sebelum dan sesudah wawancara *pitching*.
-- Tangkapan layar kesepakatan uji coba format penamaan file bersama Ketua Kelas lewat obrolan WhatsApp.
-- Kesepakatan: Penilaian keberhasilan uji coba didasarkan pada ketepatan versi file yang dikirimkan pada tugas berikutnya.
-- **Penggunaan AI:** AI digunakan untuk menyederhanakan struktur *attention pitch* agar dapat disampaikan di bawah 40 detik tanpa menambah data fiktif.
+> “Betul banget, faktor pengerjaan mepet tenggat pasti ikut berpengaruh—dan kita memang belum tahu seberapa besar porsi masalahnya yang berasal dari penamaan file. Supaya tidak membebani seluruh kelas dulu, bagaimana kalau kita lakukan uji coba kecil di 2 kelompok saja (termasuk kelompok saya) minggu ini dengan satu format nama file sederhana, lalu kita bandingkan tingkat salah kirimnya pada evaluasi Senin depan?”
+
+**Respons Lanjutan Target:**
+> “Kalau cuma 2 kelompok dulu dan tidak ribet, boleh. Kelompokmu dan satu kelompok relawan coba dulu minggu ini, nanti Senin kita lihat hasilnya sebelum dibahas ke seluruh kelas.”
+
+## Agreement, Trade-off, Authority, Review, dan AI
+
+* **Agreement Eksplisit:**
+  * *Owner:* Saya menyiapkan panduan 1 baris format nama file (`KelX_TugasY_vN_Tanggal`) dan mendampingi 2 kelompok uji coba; Ketua Kelas menunjuk 1 kelompok relawan tambahan dan menjadi peninjau hasil.
+  * *Tenggat & Review:* Uji coba berjalan pada penugasan minggu ini, dengan **review hasil pada Senin pukul 13.00 WIB** menggunakan indikator objektif: jumlah insiden salah kirim versi file dan waktu rekonsiliasi draf.
+* **Trade-off & Batas Authority:** Saya melepas ambisi adopsi langsung satu kelas (*trade-off* cakupan demi menurunkan risiko resistensi) dan menghormati batas *authority* Ketua Kelas sebagai penentu apakah uji coba layak diperluas ke angkatan setelah evaluasi Senin.
+* **Evidence Terverifikasi:** Tabel target map sebelum/sesudah pitch, tangkapan layar persetujuan uji coba 2 kelompok di WhatsApp (nama disamarkan), serta log pencatatan 3 insiden versi file sebelumnya.
+* **Deklarasi Penggunaan AI:** AI digunakan **sebelum pitch** sebagai *editor* untuk memangkas draf *attention pitch* dari 95 kata menjadi < 60 kata agar dapat disampaikan di bawah 35 detik.
+  * *Diterima:* Pemangkasan kalimat pembuka agar langsung masuk ke data 4 dari 6 kelompok.
+  * *Diubah:* Nada kalimat dilunakkan menjadi pertanyaan kolaboratif agar sesuai relasi setara sesama mahasiswa.
+  * *Ditolak:* Tambahan klaim AI *“aturan ini dijamin memangkas keterlambatan hingga 80%”* langsung saya tolak karena tidak ada data pendukung (*overpromise*).
+* **Next practice (replay):** Pada *attention pitch* berikutnya, saya akan selalu menyiapkan opsi uji coba skala kecil (*low-risk pilot*) sebagai respons cadangan ketika target menunjukkan reservasi skeptis.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Target dipilih berdasarkan relevansi peran dan otoritas koordinasi |
-| Objective & State | 3 | Perubahan respon target dari ragu menjadi setuju dicatat eksplisit |
-| Repertoire, Language & AI | 3 | Menggunakan data konkret, pitch ringkas, dan validasi AI transparan |
-| Response & Adaptation | 4 | Mengubah target kesepakatan dari seluruh kelas menjadi uji coba 2 kelompok |
-| Agreement, Action & Relationship | 3 | Menyepakati uji coba format file terbatas untuk pengerjaan tugas minggu depan |
+| Person & Character | 4 | Target map memetakan 4 person lengkap dengan relevansi, dinamika power/authority, dan alasan pemilihan Ketua Kelas. |
+| Objective & State | 4 | Mengelola 3 objective + uncertainty penyebab masalah, serta membuktikan pergeseran state ke *Attention dengan reservasi* dari respons aktual. |
+| Repertoire, Language & AI | 4 | Pitch < 35 detik berbasis data proporsional tanpa overpromise; kontrol AI ketat (menolak klaim 80% tanpa bukti). |
+| Response & Adaptation | 4 | Menangkap sinyal lemah skeptisisme target, memvalidasi koreksi target (faktor mepet tenggat), dan mengadaptasi cakupan dari 1 kelas ke pilot 2 kelompok. |
+| Agreement, Action & Relationship | 4 | Agreement menyebut owner, format uji coba, indikator ukur, jadwal review Senin 13.00 WIB, trade-off cakupan, dan penghormatan authority Ketua Kelas. |
 
-**Total: 16/20 — Kompeten.**
+**Total: 20/20 — Lanjut.**

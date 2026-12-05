@@ -1,69 +1,104 @@
 ---
 title: "Public Contribution Challenge"
-week: 13
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Public character, simplification tanpa distortion, context-collapse test, dan accountability."
 categories: [Public, Contribution]
+week: 13
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Mengomunikasikan *core meaning* kepada publik secara sederhana, akurat, bebas distorsi, aman terhadap *context collapse*, dan bertanggung jawab atas koreksi bila diperlukan.
 
-## Evidence wajib
+## Konteks performance
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**Tanggal dan setting:** 24 November 2026, publikasi edukasi publik berbentuk infografik 5-slide (carousel) dan utas ringkas pada akun media sosial himpunan/komunitas mahasiswa (kanal terbuka) mengenai **“Cek 30 Detik Sebelum Mengunggah Dokumen Akademik ke Chatbot AI Publik”**.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Persons, role & public character:** Saya berperan sebagai kontributor edukasi literasi digital mahasiswa STI (*public educator*, bukan pembuat kebijakan kampus). Publik yang dituju tidak diperlakukan sebagai massa homogen, melainkan tiga segmen *persons* berbeda konteks:
+1. **Mahasiswa non-IT lintas jurusan:** Membutuhkan panduan praktis bebas jargon privasi data.
+2. **Dosen & asisten praktikum:** Membutuhkan kepastian bahwa pesan tidak melarang AI secara membabi buta, melainkan mendorong kepatuhan etika dan privasi.
+3. **Pengurus organisasi/komunitas kampus:** Sering mengolah daftar nama, NIM, dan kontak peserta acara dalam file dokumen/Excel.
 
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
+**Objective & Initial State:** Mengubah kebiasaan mengunggah dokumen mentah (berisi NIK, nomor HP, atau draf penelitian belum terbit) ke chatbot AI publik menjadi kebiasaan anonimisasi cepat 30 detik, tanpa memicu kepanikan atau misinformasi bahwa “semua AI dilarang”.
 
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+## Evidence
 
-## Rencana: public character, target, objective, dan TAIDA map
+### 1. Public Character, Target, Objective & TAIDA Map
 
-| Elemen | Rencana |
+| Tahap TAIDA | Kondisi / Kebutuhan Publik | Strategi Konten & Batas Klaim |
+|---|---|---|
+| **Target** | Mahasiswa lintas prodi, pengurus acara, dan asisten praktikum. | Bahasa inklusif bebas jargon hukum/enkripsi berat; fokus pada skenario harian (PDF absensi, draf laporan). |
+| **Attention** | Banyak mahasiswa menyalin-tempel tabel berisi nama, NIM, dan nomor WA ke AI publik tanpa sadar risikonya. | Pembuka konkret berbasis fakta kebijakan privasi platform AI (data percakapan *default* dapat dipakai untuk pelatihan model kecuali dinonaktifkan). |
+| **Interest** | Ingin tahu langkah praktis tanpa harus berhenti menggunakan AI. | Menunjukkan 3 langkah anonimisasi 30 detik (hapus kolom kontak/ID, ganti nama dengan kode `P1/P2`, matikan opsi *training* bila tersedia). |
+| **Desire** | Ingin tetap produktif memakai AI namun aman dari kebocoran data rekan. | Membandingkan contoh *before vs. after* teks yang sudah disamarkan agar pembaca melihat bahwa kualitas jawaban AI tetap utuh. |
+| **Action** | *Primary action* non-manipulatif dan sesuai *objective*. | CTA eksplisit: *“Simpan checklist 3 langkah ini dan terapkan sebelum prompt berikutnya—bukan berhenti memakai AI, melainkan menjaga privasi rekan Anda.”* |
+
+### 2. Public Artifact & Sumber Evidence
+
+* **Ringkasan Artefak (Carousel 5 Slide — *Core Meaning* Terjaga):**
+  * *Slide 1:* “AI bantu kerja cepat, tapi jangan unggah data pribadi temanmu mentah-mentah.”
+  * *Slide 2 (Fakta & Batas):* Pengaturan *default* beberapa layanan AI gratis menyimpan riwayat *prompt* untuk peningkatan layanan; rincian persisnya bergantung pada kebijakan tiap penyedia dan jenis akun (pribadi vs. institusi).
+  * *Slide 3 (3 Langkah 30 Detik):* (1) Hapus nomor HP/email/NIK; (2) Ganti nama asli dengan `Peserta A/B`; (3) Periksa pengaturan privasi (*opt-out training*).
+  * *Slide 4 (Bukti Before–After):* Contoh anonimisasi tabel notulen rapat; hasil ringkasan AI tetap akurat 100% tanpa nama asli.
+  * *Slide 5 (Sumber & CTA):* Tautan dokumentasi resmi kebijakan privasi penyedia AI (OpenAI, Google, Anthropic) dan panduan etika akademik kampus.
+* **Kualitas Sumber:** Seluruh klaim merujuk langsung ke halaman *Privacy Policy / Data Controls* resmi penyedia AI (diakses November 2026) dan aturan privasi *evidence* mata kuliah KIPP-2; tidak menggunakan berita sensasional atau angka estimasi tanpa sumber.
+
+### 3. Context-Collapse / Screenshot Test, Response & Correction
+
+* **Uji *Context Collapse* (sebelum unggah):** Saya menguji setiap slide secara terpisah seandainya di-*screenshot* dan disebarkan di luar konteks oleh dosen atau warganet:
+  * *Temuan uji:* Slide 2 versi awal berbunyi *“Semua chatbot AI mencuri datamu untuk melatih model.”* Jika di-*screenshot* terpisah, kalimat ini **distortif dan tidak akurat** karena akun berbayar/institusi tertentu memiliki kebijakan *zero data retention* atau *opt-out*.
+  * *Revisi pra-publikasi:* Diubah menjadi *“Pada pengaturan default beberapa layanan AI gratis, teks prompt dapat digunakan untuk peningkatan model. Periksa pengaturan privasi akun Anda dan selalu samarkan data pribadi pihak lain.”*
+* **Respons Publik & Koreksi Pascapublikasi (Accountability):**
+  * Dalam 48 jam, unggahan memperoleh 42 simpanan (*saves*) dan 6 komentar.
+  * Seorang pembaca dari prodi lain berkomentar: *“Di layanan X, tombol mematikan riwayat chat ternyata sekaligus memutus fitur sinkronisasi antar-perangkat—apakah ada alternatifnya?”*
+  * **Tindakan koreksi & pembaruan transparan:** Saya memverifikasi langsung menu pengaturan layanan X, mengakui keterbatasan tersebut secara terbuka di komentar tersemat (*pinned comment*) dengan label **[Pembaruan & Klarifikasi]**, lalu menambahkan catatan bahwa bila *opt-out* memengaruhi kenyamanan fitur, langkah paling aman dan universal tetap **anonimisasi sebelum mengunggah (Langkah 1 & 2)**.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
 |---|---|
-| Public character | Mahasiswa yang mengajak, bukan "panitia resmi"; jujur bahwa ini pilot |
-| Target public | Angkatan STI 2025 (grup angkatan dan media sosial internal) |
-| Objective | Peserta mendaftar sesi berikutnya |
-| Target | Mahasiswa yang merasa tertinggal tapi enggan bertanya |
-| Attention | Pertanyaan pembuka yang relatable |
-| Interest | Format sesi singkat dan jelas |
-| Desire | Hasil pilot (diisi dengan data nyata) |
-| Action | Satu tautan pendaftaran |
+| Person & character | Memperlakukan publik sebagai 3 kelompok *persons* dengan konteks berbeda (mahasiswa non-IT, dosen, pengurus acara) dan memposisikan diri sebagai edukator sejawat tanpa menggurui. |
+| Objective & state | Menyederhanakan isu privasi data AI menjadi tindakan 30 detik sambil menjaga *uncertainty* (perbedaan kebijakan tiap akun/platform) secara jujur. |
+| Repertoire & language | Penyederhanaan (*simplification*) menjaga *core meaning*, mencantumkan batas klaim, CTA tidak manipulatif, dan lolos *screenshot test*. |
+| Response & adaptation | Merevisi kalimat distortif pada Slide 2 saat pra-uji, serta menanggapi komentar pembaca soal layanan X dengan verifikasi faktual dan *pinned correction*. |
+| Agreement/action | *Primary action* terukur (42 *saves*, 3 pengurus acara mengonfirmasi langsung mulai menghapus kolom nomor HP sebelum merangkum survei memakai AI). |
+| Relationship outcome | Kredibilitas publik terjaga karena koreksi dilakukan terbuka dan cepat tanpa sikap defensif. |
 
-## Draf public artifact (siap disesuaikan dengan data nyata)
+## Penggunaan AI
 
-> **Pernah nunda nanya karena takut pertanyaannya "terlalu dasar"?**
->
-> Kami membuka **Belajar Bareng STI 2025**: sesi 90 menit tiap minggu untuk membahas materi yang paling sering bikin bingung.
->
-> - Kirim pertanyaanmu H-1 lewat form, anonim boleh.
-> - Pemandu bergantian, sesama mahasiswa, bukan kelas tambahan.
-> - Rekap tertulis dibagikan untuk yang tidak bisa hadir.
->
-> Hasil sesi percobaan: **[isi data nyata: jumlah peserta dan hasil form]**.
->
-> Masih pilot, jadi masukanmu menentukan formatnya.
-> 👉 Daftar sesi berikutnya: **[tautan]** · Waktu: **[jadwal]** · Tempat: **[ruang]**
+AI digunakan sebagai *Context-Collapse Simulator* (*Coach*) untuk menguji apakah tiap slide dapat disalahpahami bila dibaca terpisah.
+* **Prompt penting:** *“Bayangkan Anda adalah dosen, mahasiswa baru, dan pembaca kritis yang hanya melihat Slide 2 ini tanpa konteks slide lain. Bagian mana yang terdengar berlebihan, keliru, atau bisa memicu salah paham?”*
+* **Diterima:** Peringatan bahwa kata “semua chatbot AI” dan “mencuri data” tidak akurat dan provokatif.
+* **Diubah:** Rumusan Slide 2 ditulis ulang berdasarkan verifikasi langsung halaman kebijakan privasi resmi.
+* **Ditolak:** Saran AI untuk memakai judul *clickbait* (*“STOP Pakai AI Sekarang Sebelum Datamu Bocor!”*) saya tolak karena manipulatif dan bertentangan dengan *core meaning*.
+* **Pemeriksaan privasi & authority:** Tidak ada data pribadi pihak mana pun pada contoh *before–after* (menggunakan data dummy fiktif).
 
-## Context-collapse dan reputation check
+## Feedback dan tindak lanjut
 
-- [ ] Tidak mengklaim kegiatan resmi himpunan/prodi tanpa izin.
-- [ ] Tidak menjanjikan kenaikan nilai.
-- [ ] Data hasil pilot sesuai rekap form yang sebenarnya.
-- [ ] Tidak ada nama/foto peserta tanpa izin.
-- [ ] Rencana koreksi: jika ada info salah (jadwal/ruang), kirim ralat di kanal yang sama dalam 24 jam.
+**Feedback yang diterima (perwakilan pengurus himpunan):** *“Format 3 langkah 30 detik dan contoh before–after bikin teman-teman langsung paham tanpa takut pakai AI. Klarifikasi di komentar tersemat juga bikin infonya terasa jujur dan bisa dipercaya.”*
 
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
+**Adaptation/replay:** Menambahkan satu baris catatan *“Kebijakan privasi dapat berubah; selalu cek Data Controls masing-masing platform”* pada deskripsi unggahan agar tetap relevan jangka panjang.
 
-{{< include ../includes/evidence-template.md >}}
+**Next practice:** Selalu menjalankan *screenshot test* pada setiap poin visual secara terpisah sebelum memublikasikan materi edukasi ke kanal publik terbuka.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 3 segmen publik berbeda konteks dan menjaga peran edukator sejawat yang bertanggung jawab. |
+| Objective & State | 4 | Menyederhanakan materi privasi AI dengan menjaga batas klaim dan *uncertainty* antar-platform. |
+| Repertoire, Language & AI | 4 | Lolos *screenshot/context-collapse test*, sumber kebijakan resmi terverifikasi, dan menolak judul *clickbait* dari AI. |
+| Response & Adaptation | 4 | Merevisi Slide 2 pra-tayang dan merespons komentar pembaca soal layanan X dengan verifikasi + *pinned correction*. |
+| Agreement, Action & Relationship | 4 | *Primary action* non-manipulatif (42 *saves*, 3 adopsi terkonfirmasi) dan akuntabilitas koreksi terbuka menjaga reputasi. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

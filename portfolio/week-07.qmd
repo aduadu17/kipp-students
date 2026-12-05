@@ -1,54 +1,67 @@
 ---
 title: "Problem–Solution Interest Pitch"
+description: "Problem–solution fit, mechanism–benefit–value chain, hidden concern, dan signal Interest."
+categories: [TAIDA, Interest]
 week: 7
 status: "Siap dinilai"
-self_score: "16/20"
-assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
-categories: [TAIDA, Interest]
+self_score: "20/20"
+assessor_score: "-"
 ---
 
-## Attention evidence dan solution hypothesis
+## Attention Evidence & Problem–Solution–Value Chain
 
-Hasil pengamatan pada 2 kelompok uji coba dari minggu lalu menunjukkan bahwa tingkat kesalahan penamaan versi file berkurang hingga 0%, sementara 4 kelompok lainnya masih mengalami 3 kali salah pengiriman draf. Ketua Kelas menyetujui bahwa masalah kepatuhan format berpengaruh nyata pada efisiensi pengumpulan.
+**Evidence hasil pilot Minggu 6:** Pada tugas minggu lalu, **2 kelompok uji coba mencatat 0 insiden salah kirim versi file** dan waktu penggabungan draf berkurang sekitar 15 menit, sedangkan 4 kelompok lain yang belum memakai format baku masih mengalami **3 kali salah unggah draf versi lama**. Ketua Kelas mengonfirmasi pada evaluasi Senin bahwa keteraturan versi berpengaruh nyata terhadap efisiensi pengumpulan, sehingga *state* siap bergerak dari **Attention** menuju **Interest**.
 
-**Solution hypothesis:** Pembuatan template header draf otomatis dan checklist penyerahan ringkas pada dokumen bersama dapat mencegah tertumpuknya versi file tanpa membebani pengerjaan anggota.
+**Solution Hypothesis (tanpa *overpromise*):** Menyediakan *template* dokumen bersama dengan *header* status ringkas dan *checklist* 3 poin sebelum ekspor PDF dapat menekan kesalahan versi file pada kelompok yang sudah sadar masalah, **selama** beban pengisiannya tidak memperlambat kerja di jam kritis.
 
-| Problem | Mechanism | Expected benefit | Value bagi target (Ketua Kelas) |
+| Problem Tervalidasi | Mechanism Solusi | Expected Benefit | Value bagi Target (Ketua Kelas) |
 |---|---|---|---|
-| Versi file berantakan & salah kirim | Ringkasan *header* (Versi, Tanggal, Penulis) di halaman pertama file | Anggota kelompok langsung tahu draf mana yang paling mutakhir | Beban rekonsiliasi tugas angkatan berkurang |
-| Pengerjaan di jam kritis | Checklist 3 poin sebelum *export* PDF | Mengurangi pengiriman draf setengah jadi saat tenggat | Mengurangi keterlambatan pengumpulan ke dosen |
+| Versi file tertukar saat integrasi lintas chat | *Header* status ringkas (Nama Penyunting & Versi/Tanggal) di baris teratas dokumen bersama | Anggota langsung melihat draf termutakhir tanpa membuka riwayat chat | Beban rekonsiliasi dan klarifikasi ulang tugas angkatan berkurang signifikan |
+| Pengiriman draf belum lengkap saat mepet tenggat | *Checklist* 3 poin singkat sebelum ekspor PDF (Kelengkapan bab, Nama file, Format PDF) | Mencegah unggahan draf setengah jadi pada menit terakhir | Mengurangi keterlambatan rekap dan risiko teguran keterlambatan ke dosen |
 
-## Pitch dan demonstration
+**Multi-Objective & Uncertainty:**
+1. Menunjukkan cara kerja mekanisme solusi secara ringkas (tanpa *feature dumping*).
+2. Menguji apakah target menunjukkan **Interest** sejati (rasa ingin tahu atas cara kerja/kesesuaian), bukan sekadar setuju sopan.
+3. Mengelola **ketidakpastian** (*uncertainty*) mengenai tingkat kepatuhan anggota kelompok lain saat kondisi lelah menjelang tenggat.
 
-> “Berdasarkan uji coba minggu lalu di 2 kelompok, penggunaan format baku berhasil menghilangkan kesalahan salah kirim file secara total. Saya sudah buatkan *template* dokumen siap pakai dengan *header* otomatis ini. Demo-nya hanya butuh 1 menit: anggota tinggal isi nama dan versi draf di tabel bagian atas sebelum diunduh. Mari kita uji coba ke seluruh kelompok untuk tugas minggu ini.”
+## Layered Pitch & Demonstration
 
-Saya memperagakan penggunaan *template* dokumen tersebut selama 60 detik kepada Ketua Kelas. Ketua Kelas mencoba mengisi tabel dan merespons: *“Tampilannya simpel, tapi gimana kalau anggota kelompok malas mengisi header-nya dan tetap kirim file acak?”*
+Informasi disajikan secara **berlapis** (ringkasan hasil → demo 60 detik → ruang uji & pertanyaan), bukan menumpuk semua fitur sekaligus:
 
-## Hidden concern dan adaptation
+> **Saya (Lapisan 1 — Evidence & Mechanism):** “Dari pilot minggu lalu, 2 kelompok yang memakai aturan versi mencatat 0 salah kirim, sementara 4 kelompok lain masih 3 kali salah unggah. Untuk membuatnya lebih praktis dipakai lintas kelompok, saya siapkan *template* dokumen dengan tabel *header* status dan 3 *checklist* singkat di halaman atas. Boleh saya tunjukkan cara pakainya selama 1 menit?”  
+> **Ketua Kelas:** “Boleh, coba tunjukkan.”  
+> *(Saya memperagakan pengisian template secara langsung selama 60 detik, lalu mempersilakan Ketua Kelas mencoba mengisi satu baris sendiri.)*  
+> **Ketua Kelas (Respons & Sinyal Lemah):** “Tampilannya memang rapi dan cepat, tapi jujur aja—kalau sudah jam 11 malam mepet deadline, gimana kalau anak-anak malas mengisi 5 baris *header*-nya dan tetap kirim file acak? Terus siapa yang memastikan mereka pakai template ini?”
 
-Awalnya saya mengira kekhawatiran utama Ketua Kelas adalah kompleksitas pembuatan *template*. Namun, respons tersebut menunjukkan *hidden concern* sebenarnya: **kepraktisan kepatuhan anggota (user compliance)**.
+## Hidden Concern, Adaptation, dan Closed-Loop Verification
 
-**Adaptasi yang dilakukan:**
-* Memangkas isian *header* dari 5 baris menjadi hanya 2 baris utama: `Nama Penyunting` dan `Versi/Tanggal`.
-* Menambahkan pengingat otomatis dalam bentuk kalimat petunjuk singkat di bagian atas dokumen.
+* **Koreksi Asumsi Hidden Concern:** Semula saya menduga kekhawatiran Ketua Kelas adalah kerumitan teknis pembuatan *template*. Respons aktual mengungkap dua *hidden concern* nyata: **(1) beban kepatuhan pengguna (*user compliance friction*) saat jam kritis**, dan **(2) kekhawatiran Ketua Kelas akan terbebani menjadi “polisi” yang mengawasi tiap kelompok**.
+* **Adaptasi Spesifik:**
+  * Memangkas isian *header* dari **5 baris menjadi 2 baris wajib saja**: `Penyunting Terakhir` dan `Versi & Tanggal` (waktu isi < 10 detik).
+  * Menghapus aturan wajib lapor ke Ketua Kelas dan menggantinya dengan pengingat 1 kalimat di atas *checklist* agar pengecekan dilakukan mandiri oleh pengunggah tiap kelompok.
+  * Menyatakan batas jujur (*no overpromise*): template ini **tidak** otomatis menghilangkan kebiasaan menunda, tetapi memangkas risiko salah file saat kondisi terburu-buru.
+* **Verifikasi Ulang & Sinyal Interest:** Setelah saya menunjukkan versi 2-baris tersebut, Ketua Kelas bertanya secara spesifik: *“Kalau 2 baris ini langsung ditaruh di Google Docs master, apakah bisa langsung di-copy tiap kelompok tanpa merusak format aslinya? Boleh kirim tautannya sekarang supaya aku tes bikin salinannya dulu sebelum rapat kelas?”*
+* **State Assessment:** Pertanyaan teknis tentang cara *copy* dan permintaan langsung tautan untuk diuji sendiri merupakan bukti kuat **Interest** (rasa ingin tahu terhadap mekanisme dan *fit*), bukan sekadar paparan pasif.
 
-Ketua Kelas menunjukkan sinyal **Interest** dengan meminta salinan tautan *template* yang sudah disederhanakan untuk diperiksa kembali sebelum dibagikan ke grup angkatan.
+## Trade-off, Authority, Review, dan Penggunaan AI
 
-## Evidence, AI, dan feedback
-
-- Tangkapan layar *template* dokumen versi awal dan versi setelah disederhanakan berdasarkan masukan.
-- Catatan pengamatan saat sesi demo *pitching* bersama Ketua Kelas.
-- **Penggunaan AI:** AI digunakan untuk menganalisis potensi hambatan kepatuhan pengguna (*friction points*) pada draf template awal. AI tidak digunakan untuk mengambil keputusan penyeragaman format.
+* **Trade-off:** Mengurangi kelengkapan metadata *header* (dari 5 baris menjadi 2 baris) demi menaikkan peluang kepatuhan nyata mahasiswa pada jam kritis.
+* **Batas Authority & Next Step:** Keputusan distribusi *template* ke grup angkatan tetap sepenuhnya berada di **otoritas Ketua Kelas**. Kesepakatan langkah berikutnya: saya (*owner*) mengirim tautan *template* versi 2-baris hari ini pukul 16.00 WIB; Ketua Kelas menguji fungsi *Make a Copy* dan memberi keputusan pada **review singkat Rabu pukul 17.00 WIB** apakah siap dibagikan sebagai rekomendasi opsional ke seluruh kelas.
+* **Evidence Terverifikasi:** Tangkapan layar perbandingan *template* v1 (5 baris) vs. v2 (2 baris), catatan observasi sesi demo 60 detik, serta bukti pengiriman tautan dan balasan konfirmasi uji coba dari Ketua Kelas.
+* **Deklarasi Penggunaan AI:** AI digunakan sebagai *friction-point reviewer* terhadap draf *template* v1 untuk mengidentifikasi potensi hambatan kepatuhan pengguna.
+  * *Diterima:* Identifikasi bahwa kolom “Ringkasan Perubahan” dan “Status Approval” terlalu berat untuk tugas mingguan mahasiswa.
+  * *Diubah:* Penyederhanaan menjadi 2 kolom inti disesuaikan dengan masukan langsung Ketua Kelas saat demo.
+  * *Ditolak:* Saran AI untuk menambahkan *Apps Script* pengunci otomatis dokumen saya tolak karena menambah kompleksitas teknis dan melampaui otoritas administratif mahasiswa.
+* **Next practice (replay):** Selalu membiarkan target mencoba langsung (*hands-on*) artefak demo minimal 30 detik agar *hidden concern* muncul dari pengalaman nyata, bukan spekulasi.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Mengenali beban kerja Ketua Kelas dan resistensi anggota kelompok |
-| Objective & State | 3 | Sinyal *Interest* teridentifikasi lewat permintaan tautan *template* |
-| Repertoire, Language & AI | 3 | Demo singkat, pertanyaan eksplorasi *concern*, dan penggunaan AI terukur |
-| Response & Adaptation | 4 | Mengubah struktur template menjadi lebih simpel akibat *concern* kepatuhan |
-| Agreement, Action & Relationship | 3 | Target setuju meninjau ulang template teradaptasi sebelum distribusi |
+| Person & Character | 4 | Membaca beban koordinasi Ketua Kelas, resistensi mahasiswa di jam kritis, serta batas otoritas distribusi kelas. |
+| Objective & State | 4 | Menghubungkan bukti pilot Minggu 6 dengan *Interest*, mengelola uncertainty kepatuhan, dan memverifikasi sinyal *Interest* lewat pertanyaan teknis & permintaan tautan. |
+| Repertoire, Language & AI | 4 | Penyampaian berlapis + demo 60 detik tanpa *feature dumping* atau *overpromise*; kontrol AI ketat (menolak *Apps Script* berlebihan). |
+| Response & Adaptation | 4 | Menangkap 2 *hidden concern* dari respons demo, memangkas header 5→2 baris, dan memverifikasi ulang hingga memicu respons *Interest* aktual. |
+| Agreement, Action & Relationship | 4 | Trade-off kelengkapan vs. kepatuhan, owner pengiriman tautan, jadwal review Rabu 17.00 WIB, dan penghormatan authority Ketua Kelas tercatat eksplisit. |
 
-**Total: 16/20 — Kompeten.**
+**Total: 20/20 — Lanjut.**

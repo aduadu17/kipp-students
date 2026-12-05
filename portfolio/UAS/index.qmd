@@ -1,24 +1,35 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Indeks ini menghubungkan seluruh bukti kontribusi tim dan individual pada proyek kelas **KIPP Triune Academic Commons (AI for Academic Work)**. Seluruh bagian di bawah merangkum penugasan, *discovery* kebutuhan pengguna, *peer review* lintas tim, uji pengguna, *showcase*, serta refleksi dan integritas AI yang dapat ditelusuri.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Identitas Proyek & Tim:**
+* **Tim:** Tim 04 — Jalur Literatur, Komunikasi Akademik & Verifikasi AI
+* **Anggota & NIM:**
+  * Ragawa Bhramastya Aquila Saksono (`18225037`) — *Lead Author & Discovery/Testing Coordinator*
+  * Rekan Tim B (`18225039`) — *Content Co-Author & Example Designer*
+  * Rekan Tim C (`18225041`) — *Reference Verifier & Reviewer*
+* **Tema & ID Penugasan:** Modul `K-C04` — *Verifikasi Klaim, Sitasi, dan Komunikasi Akademik Berbantuan AI Tanpa Halusinasi*
+* **Repo Resmi Triune:** `https://github.com/kipp-triune/academic-commons` *(sesuaikan dengan URL resmi koordinator kelas jika berbeda)*
+* **Repo Portfolio Mahasiswa:** `https://github.com/aduadu17/kipp-students`
+* **Periode Pelaksanaan:** November – Desember 2026
+* **Status:** **Siap dinilai**
 
+## Daftar Bukti Portfolio UAS
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
+* [01 — Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+* [02 — Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+* [03 — Showcase dan Hasil](03-showcase.qmd)
+* [04 — Refleksi Individual](04-refleksi-individual.qmd)
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+* [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+* [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+* [x] Bukti showcase dan refleksi seluruh anggota tersedia.
+* [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+* [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

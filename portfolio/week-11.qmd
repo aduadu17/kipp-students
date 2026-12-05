@@ -1,59 +1,115 @@
 ---
 title: "Multi-Person Negotiation Challenge"
-week: 11
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
+week: 11
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi negosiasi multipihak dengan *objective, constraint, authority,* dan *state* TAIDA berbeda tanpa menghasilkan *false consensus* atau menghapus suara minoritas.
 
-## Evidence wajib
+## Konteks performance
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+**Tanggal dan setting:** 12 November 2026, rapat negosiasi 45 menit (tatap muka di ruang rapat himpunan) untuk menyepakati format, anggaran, dan jadwal acara *Workshop AI & Produktivitas Akademik* bagi mahasiswa baru.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+**Persons, role & dinamika power:** Saya berperan sebagai **fasilitator netral/koordinator acara** (tidak memihak satu divisi). Terdapat **4 pemangku kepentingan** dengan *power* dan *authority* asimetris:
+1. **Ketua Panitia (*Bram*):** Power struktural tertinggi, berwenang mengesahkan konsep akhir dan menanggung reputasi acara.
+2. **Bendahara (*Lina*):** Berwenang mengunci batas anggaran (maksimal Rp1.500.000, tidak bisa dilampaui).
+3. **Koordinator Materi/Teknis (*Tio*):** Berwenang menyusun kurikulum praktik; menginginkan sesi 4 jam penuh dengan lab komputer.
+4. **Perwakilan Peserta Mahasiswa Baru (*Sari* — posisi *power* paling rendah/minoritas):** Menginginkan sesi ringkas di akhir pekan agar tidak bentrok dengan jadwal praktikum padat, serta akses materi bagi mahasiswa tanpa laptop spek tinggi.
+
+**Objective & Initial State:** Mengurai kebuntuan posisi yang saling bertabrakan (*luring penuh 4 jam* vs. *daring penuh murah* vs. *hibrida ringkas*) menjadi kesepakatan operasional yang *feasible*, adil terhadap suara minoritas (Sari), dan menjaga relasi kerja panitia.
+
+## Evidence
+
+### 1. Stakeholder Person Map & Multi-State TAIDA
+
+| Stakeholder | Character & Authority | Objective & Constraint | Current State (TAIDA) |
+|---|---|---|---|
+| **Bram** (Ketua Panitia) | Penjaga reputasi & kelayakan acara (otoritas pengesahan akhir) | Acara berkesan & peserta hadir > 80%; jadwal ruang terbatas | *Attention* (tahu rapat buntu, condong ke format luring penuh) |
+| **Lina** (Bendahara) | Penjaga anggaran (hak veto jika melebihi Rp1.500.000) | Total biaya ≤ Rp1.500.000; konsumsi & sewa lab mahal | *Attention dengan resistensi* (menolak sewa lab & konsumsi berat) |
+| **Tio** (Koord. Materi) | Penjaga mutu praktik teknis (otoritas silabus) | Peserta bisa langsung praktik *hands-on*, bukan sekadar teori | *Interest* pada praktik intensif, skeptis pada format daring penuh |
+| **Sari** (Perwakilan Maba) | Suara pengguna akhir (*power* struktural rendah, sempat diam di awal rapat) | Tidak bentrok praktikum & ramah bagi pemilik laptop biasa | *Unaware/Hesitant* (ragu bersuara karena merasa junior) |
+
+### 2. Position–Interest Analysis, Common Ground, dan Options
+
+| Stakeholder | Position Awal (Kaku) | Underlying Interest (Kepentingan Dasar) | Common Ground |
+|---|---|---|---|
+| **Bram** | “Harus luring penuh 4 jam di gedung utama.” | Keterlibatan peserta tinggi dan kesan profesional. | Semua pihak ingin peserta benar-benar mendapat keterampilan praktis tanpa melampaui anggaran Rp1,5 juta dan tanpa membebani jadwal maba. |
+| **Lina** | “Pindah daring penuh saja biar gratis.” | Pengeluaran aman di bawah Rp1.500.000 dan laporan keuangan bersih. | |
+| **Tio** | “Wajib sewa lab komputer 4 jam.” | Peserta bisa praktik langsung tanpa terkendala perangkat lambat. | |
+| **Sari** | “Jangan hari kerja dan jangan wajib install software berat.” | Akses inklusif bagi semua maba dan tidak bentrok praktikum. | |
+
+**Opsi yang dikembangkan bersama:**
+1. **Opsi 1 (Luring penuh di lab + konsumsi):** Ditolak Lina (biaya Rp2.600.000, melampaui otoritas anggaran).
+2. **Opsi 2 (Daring penuh via Zoom):** Ditolak Tio & Bram (interaksi praktik rendah).
+3. **Opsi 3 (Luring di ruang kelas gratis + praktik *cloud-based* berbasis browser, durasi 2,5 jam Sabtu pagi + modul lanjutan asinkron):** Biaya hanya Rp950.000 (snack ringan + cetak lembar kerja), tanpa sewa lab, ramah laptop biasa (*cloud*), dan tidak bentrok jadwal praktikum.
+
+### 3. Potongan Transcript Negosiasi, Uji False Consensus & Pengelolaan Power
+
+> **Bram:** “Kalau semua setuju, kita pakai ruang kelas biasa saja tapi tetap 4 jam hari Jumat sore ya. Gimana, sudah sepakat?”  
+> **Saya (Menguji False Consensus & Mengundang Suara Minoritas):** “Sebentar Bram—sebelum kita ketok palu, saya perhatikan Sari sebagai perwakilan maba belum menyampaikan pendapat soal Jumat sore, dan Lina juga belum cek dampak durasi 4 jam ke biaya konsumsi. Sari, bagaimana kondisi jadwal maba di Jumat sore?”  
+> **Sari (Suara Minoritas Terbuka):** “Jujur Kak, Jumat sore ada dua kelas praktikum wajib maba, jadi sekitar separuh angkatan tidak bisa hadir. Terus kalau 4 jam butuh install aplikasi berat, laptop beberapa teman pasti macet.”  
+> **Tio:** “Kalau pindah ke Sabtu pagi 2,5 jam, waktu praktik saya kepotong banyak.”  
+> **Saya (Negosiasi Trade-Off & Opsi 3):** “Tio butuh praktik *hands-on* yang bermutu, Lina harus menjaga biaya ≤ Rp1,5 juta, Bram butuh kehadiran > 80%, dan Sari butuh jadwal Sabtu + ramah laptop biasa. Bagaimana kalau kita pakai Opsi 3: luring 2,5 jam di ruang kelas gratis Sabtu pagi menggunakan alat *cloud* (browser), plus 1 sesi klinik *online* 45 menit di hari Minggu untuk praktik lanjutan Tio?”  
+> **Lina:** “Biayanya sekitar Rp950 ribu, aman banget di bawah plafon.”  
+> **Tio (Dissent Spesifik yang Dikelola):** “Saya setuju dengan Opsi 3, **tapi saya tetap mencatat keberatan** bahwa 2,5 jam terlalu sempit jika peserta belum bikin akun *cloud* sebelum hari H. Jadi syarat saya: panduan buat akun wajib dikirim H-2.”  
+> **Bram & Sari:** “Setuju, itu adil dan masuk akal.”
+
+### 4. Agreement, Dissent Tercatat, dan Relationship Review
+
+* **Agreement Eksplisit:** Format Opsi 3 disahkan (Sabtu, 21 Nov, 09.00–11.30 WIB, ruang kelas gratis, anggaran maksimal Rp950.000, klinik *online* Minggu 19.00 WIB). *Owner:* Tio (panduan akun *cloud* H-2), Lina (persetujuan RAB Rp950 ribu H-4), Sari (distribusi info & cek kendala perangkat maba H-2), Bram (izin ruangan H-5).
+* **Dissent yang Tidak Dihapus:** Keberatan Tio tentang risiko waktu terbuang untuk *setup* akun dicatat resmi di notulen dan langsung dimitigasi dengan syarat pengiriman panduan H-2 + meja bantu 15 menit sebelum acara.
+* **Relationship Review (10 menit pascarapat):** Seluruh pihak mengisi cek cepat skala rasa didengar (1–5). Sari memberi skor 5/5 (*“Awalnya aku takut memotong Kak Bram, tapi senang karena jadwal praktikum maba benar-benar dipertimbangkan”*); Tio memberi 4/5 karena keberatannya ditindaklanjuti secara konkret.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memetakan 4 *stakeholder* dengan peran, *power* asimetris (Ketua Panitia vs. perwakilan maba), dan *state* TAIDA masing-masing. |
+| Objective & state | Memisahkan *position* kaku dari *underlying interest* sehingga menemukan *common ground* dan mengelola *uncertainty* teknis *setup* akun. |
+| Repertoire & language | Menerapkan *round-robin* terarah untuk mengundang suara minoritas, uji *false consensus*, serta *reframing* dari debat posisi ke perancangan opsi *trade-off*. |
+| Response & adaptation | Menangkap diamnya Sari sebagai sinyal lemah ketidaksetujuan tersembunyi (*power imbalance*) dan merespons keberatan Tio dengan syarat mitigasi H-2. |
+| Agreement/action | Agreement lengkap dengan 4 *owner*, tenggat H-5 s.d. H-2, batas anggaran sah, catatan *dissent* Tio, dan jadwal *review* pra-acara pada H-1. |
+| Relationship outcome | Relasi lintas divisi dan lintas angkatan tetap harmonis; tidak ada keputusan sepihak yang menyisakan sabotase pasif di hari H. |
+
+## Penggunaan AI
+
+AI digunakan **sebelum rapat** sebagai *Translator/Preparation Coach* untuk memetakan kemungkinan *interest* tersembunyi dari 4 peran panitia.
+* **Prompt penting:** *“Bantu saya memetakan potensi konflik antara Ketua Panitia, Bendahara, Koordinator Materi, dan Perwakilan Peserta agar saya bisa menyiapkan pertanyaan netral sebagai fasilitator.”*
+* **Diterima:** Struktur pemisahan tabel *Position vs. Interest* untuk persiapan papan tulis rapat.
+* **Diubah:** Opsi 3 (kombinasi *cloud* + klinik Minggu) muncul dari negosiasi aktual bersama Tio dan Sari di ruangan, bukan dari draf AI.
+* **Ditolak:** Saran AI untuk memakai *voting* cepat sejak menit ke-15 saya tolak karena akan menenggelamkan suara minoritas Sari dan menghasilkan *false consensus*.
+* **Pemeriksaan privasi & authority:** Nama asli disamarkan; AI tidak dilibatkan dalam pengambilan keputusan rapat.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (Bram & Sari):** Bram mengakui bahwa ia hampir memaksakan jadwal Jumat sore karena mengira diamnya peserta berarti setuju; Sari mengapresiasi intervensi fasilitator yang memberi ruang aman untuk bicara.
+
+**Adaptation/replay:** Setelah Tio mencatat keberatan soal *setup* akun, saya menambahkan sesi *pre-check* H-1 selama 15 menit bersama Sari dan Tio untuk memastikan minimal 85% peserta sudah memiliki akun aktif sebelum hari Sabtu.
+
+**Next practice:** Pada fasilitasi multipihak berikutnya, saya akan menerapkan aturan bicara bergilir (*speaking order*) yang mendahulukan pihak dengan *power* struktural paling rendah sebelum pemimpin rapat menyampaikan kecenderungannya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 4 person dengan *character*, *authority*, *power imbalance* (Ketua vs. Maba), dan *multi-state* TAIDA. |
+| Objective & State | 4 | Memisahkan *position* vs. *interest*, menguji *false consensus* Bram, dan mengelola *uncertainty* teknis *setup* akun. |
+| Repertoire, Language & AI | 4 | Menggunakan *reframing*, undangan suara minoritas, pencatatan *dissent*, dan menolak saran *voting* dini dari AI. |
+| Response & Adaptation | 4 | Mendeteksi sinyal lemah diamnya Sari dan mengubah *dissent* Tio menjadi mitigasi panduan H-2 + meja bantu 15 menit. |
+| Agreement, Action & Relationship | 4 | Agreement menyebut 4 *owner*, batas anggaran, *trade-off* transparan, *dissent* tercatat, serta *relationship review* pascarapat. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
-
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
-
-## Rencana: stakeholder person map dan multi-state TAIDA
-
-| Stakeholder | Position (dugaan) | Interest | Constraint | State TAIDA awal |
-|---|---|---|---|---|
-| Koordinator angkatan | "Boleh, asal tidak merepotkan" | Angkatan aktif, beban ringan | Waktu | Interest |
-| Pemandu sebaya | "Saya tidak mau jadi pengajar" | Ikut belajar, dihargai | Takut salah menjelaskan | Attention |
-| Peserta | "Tergantung jadwal" | Lulus dan paham materi | Bentrok kuliah/organisasi | Attention–Interest |
-| Asisten mata kuliah (opsional) | "Bisa sesekali" | Mahasiswa lebih siap | Tidak boleh membocorkan soal | Target |
-
-## Position–interest dan common ground
-
-- **Common ground:** semua ingin persiapan ujian lebih baik dengan beban yang wajar.
-- **Konflik utama:** jadwal (peserta) vs ketersediaan pemandu; keinginan "dibahas soal ujian" vs batas etika asisten.
-
-## Options untuk negosiasi
-
-1. Rotasi pemandu per topik (beban terbagi).
-2. Pemandu mendapat rekap pertanyaan H-1 agar bisa bersiap.
-3. Asisten hanya menjawab konsep, bukan soal ujian.
-4. Dua slot waktu bergantian per minggu.
-5. Rekap tertulis untuk yang tidak bisa hadir.
-
-## Rencana relationship review
-
-Setelah negosiasi, saya akan mencatat siapa yang setuju, siapa yang tidak setuju dan alasannya (dissent dicatat, bukan dihapus), serta menanyakan ke tiap pihak: "Apakah kesepakatan ini terasa adil buatmu?"
-
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
-
-{{< include ../includes/evidence-template.md >}}

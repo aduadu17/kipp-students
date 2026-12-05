@@ -1,47 +1,83 @@
 ---
-title: "Five-Language Translation Portfolio"
-week: 4
+title: "Professional Discovery Interview"
+description: "Evidence mendengar sebelum mengusulkan solusi dan membangun shared problem statement bersama rekan kerja."
+categories: [Value, Discovery]
+week: 5
 status: "Siap dinilai"
-self_score: "16/20"
-assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
-categories: [Fondasi, Language]
+self_score: "20/20"
+assessor_score: "-"
 ---
 
-## Core meaning
+## Konteks, Person, dan Initial Assumption
 
-**Fakta utama yang tidak boleh berubah:** Pemeliharaan rutin server LMS (*Learning Management System*) kampus dilakukan pada hari Sabtu pukul 20.00–23.00 WIB. Selama periode tersebut, layanan pengumpulan tugas dan kuis di-nonaktifkan sementara. Pengguna disarankan menyelesaikan pengunggahan sebelum pukul 20.00 WIB. Layanan bantuan tersedia melalui Helpdesk IT Kampus.
+**Partner wawancara:** *Dira* (nama samaran), Koordinator Publikasi & Dokumentasi (Pubdok) pada kepanitiaan kegiatan himpunan mahasiswa. Posisi kami adalah **rekan kerja lintas divisi** (saya di divisi Acara/IT, Dira di divisi Pubdok) dengan **otoritas setara** (*peer-to-peer*), namun keputusan final alur aset desain berada di bawah otoritas Dira sebagai koordinator divisi.
 
-| Target / character | Versi language | Alasan adaptasi |
+**Multi-Objective & Uncertainty:**
+1. Menguji akar masalah keterlambatan publikasi poster acara tanpa menyalahkan atau mengambil alih peran divisi Pubdok.
+2. Memisahkan **problem, need, request, dan solution** sebelum mengajukan alat atau sistem baru.
+3. Mengelola **ketidakpastian** (*uncertainty*) apakah keterlambatan disebabkan oleh kurangnya tenaga desainer, alat kolaborasi yang lambat, atau ketidaksinkronan informasi dari divisi Acara.
+
+**Initial Assumption (sebelum wawancara — untuk diuji, bukan dipaksakan):**
+* Saya semula berasumsi keterlambatan publikasi terjadi karena divisi Pubdok kekurangan desainer dan belum menggunakan aplikasi manajemen tugas (*task tracker*) terpusat.
+
+## Pertanyaan Discovery
+
+Pertanyaan dirancang terbuka, netral, dan bebas dari solusi terselubung:
+1. “Boleh ceritakan alur kerja tim Pubdok dari saat menerima materi acara sampai poster siap tayang?”
+2. “Di tahap mana biasanya waktu paling banyak tersita atau pekerjaan harus diulang?”
+3. “Dampak apa yang paling terasa bagi kamu dan tim saat revisi menumpuk menjelang jadwal unggah?”
+4. “Batasan apa saja (waktu, tenaga, atau aturan persetujuan) yang tidak bisa diubah saat ini?”
+5. “Jika satu hambatan saja bisa dibereskan minggu depan, perubahan mana yang paling membantu tim Pubdok?”
+
+## Potongan Transcript & Paraphrase
+
+Wawancara berlangsung 15 menit secara tatap muka di ruang sekretariat himpunan:
+
+> **Saya:** “Dira, terima kasih sudah meluangkan waktu. Sebelum kita bahas solusi apa pun, boleh ceritakan di tahap mana alur pembuatan poster paling sering tertahan?”  
+> **Dira:** “Sebenarnya desainnya sendiri cepat, satu poster selesai 2 jam. Yang bikin molor itu revisi teks—sering kali tanggal, nama pembicara, atau tautan daftar baru fiksasi H-1, padahal desain sudah jadi.”  
+> **Saya (Paraphrase & Uji Asumsi):** “Jadi bukan karena kekurangan desainer atau kurang rapi mengatur tugas di Pubdok ya, melainkan karena perubahan data dari divisi Acara yang masuk setelah desain hampir selesai. Apakah saya menangkapnya dengan tepat?”  
+> **Dira:** “Betul banget. Minggu lalu satu poster harus direvisi empat kali karena nama pembicara dan jam acara berubah-ubah di grup chat yang berbeda.”  
+> **Saya (Menggali Impact & Constraint):** “Dampak terbesarnya ke tim kamu apa, dan batasan apa yang harus tetap dijaga?”  
+> **Dira:** “Anak-anak jadi lembur malam, kualitas visual turun karena buru-buru, dan jadwal unggah mundur. Batasannya, kami tetap butuh persetujuan Ketua Acara sebelum tayang, dan teman-teman Pubdok tidak mau menambah aplikasi baru lagi karena sudah kewalahan memantau grup.”  
+> **Saya (Mendeteksi Sinyal Lemah & Memisahkan Request vs. Need):** “Tadi kamu menyebut perubahan info tersebar di grup chat berbeda dan tim keberatan menambah aplikasi baru. Artinya kebutuhan utamanya adalah satu sumber informasi materi yang sudah terkunci sebelum masuk tahap desain—bukan aplikasi manajemen proyek baru. Benar begitu?”  
+> **Dira:** “Iya, persis. Kalau ada satu lembar ringkas *brief* final yang sudah disetujui Acara minimal H-3 sebelum desain jalan, kami tidak perlu revisi bolak-balik.”
+
+## Analisis Problem, Need, Request, Constraint, dan Authority
+
+| Lapisan | Temuan Aktual dari Partner | Koreksi terhadap Asumsi Awal |
 |---|---|---|
-| **Friend** | “Eh, Sabtu malam jam 8 sampai 11 LMS kampus mau ada *maintenance* server. Kalau ada tugas yang deadline-nya Sabtu malam, mending lu submit sebelum jam 8 deh biar nggak kerepotan.” | Bahasa santai, ramah, dan langsung memberikan saran tindakan praktis. |
-| **Technical peer** | “*Scheduled downtime* server LMS Sabtu pukul 20.00–23.00 WIB untuk pemeliharaan rutin database dan *security patch*. Akses HTTP/API kuis dan *submission* ditutup sementara selama *window maintenance*.” | Menggunakan istilah teknis (*downtime*, *security patch*, *window maintenance*) agar jelas bagi sesama pengembang/admin. |
-| **Manager / Dosen** | “Sehubungan dengan pemeliharaan rutin server LMS pada Sabtu pukul 20.00–23.00 WIB, fasilitas pengumpulan tugas akan nonaktif sementara. Kami mengusulkan penyesuaian batas akhir kuis menjadi pukul 23.59 agar tidak merugikan mahasiswa.” | Berfokus pada dampak operasional, mitigasi risiko, dan usulan tindakan penetapan keputusan. |
-| **Customer / Student user** | “Layanan LMS kampus tidak dapat diakses sementara pada Sabtu pukul 20.00–23.00 WIB karena pemeliharaan sistem. Mohon unggah tugas Anda sebelum pukul 20.00 WIB. Jika mengalami kendala, silakan hubungi Helpdesk IT.” | Bahasa informatif, jelas, langsung mengarahkan instruksi langkah aksi pengguna (*call-to-action*) tanpa istilah teknis yang rumit. |
-| **Public** | “Pengumuman: Layanan LMS Kampus akan mengalami pemeliharaan sistem pada Sabtu pukul 20.00–23.00 WIB. Mohon maaf atas ketidaknyamanannya dan silakan rencanakan aktivitas belajar Anda.” | Bahasa formal, padat, cocok untuk kanal umum/media sosial tanpa membagikan rincian teknis internal. |
+| **Problem** | Perubahan data acara (jam, pembicara, tautan) di beberapa grup chat setelah desain berjalan memicu hingga 4x revisi per poster. | Asumsi awal (kurang desainer & butuh *task tracker*) **terbukti salah** dan digugurkan. |
+| **Impact** | Tim Pubdok lembur, kualitas visual menurun, dan jadwal publikasi mundur 1–2 hari dari linimasa. | Dampak meluas ke kelelahan relasi antar-divisi, bukan sekadar soal teknis desain. |
+| **Need** | Kepastian data acara yang tunggal dan terverifikasi sebelum proses desain dimulai. | Kebutuhan inti adalah *single source of truth* pada hulu informasi, bukan alat pelacak baru. |
+| **Constraint** | (1) Wajib ada persetujuan Ketua Acara sebelum tayang; (2) Tim menolak penambahan aplikasi/platform baru. | Solusi harus menumpang kanal yang sudah dipakai (dokumen bersama/WhatsApp) tanpa beban belajar alat baru. |
+| **Authority** | Dira berwenang menetapkan syarat terima *brief* di Pubdok; Ketua Acara berwenang mengunci fiksasi data acara. | Saya tidak berwenang memaksakan aturan sepihak dan perlu membawa *shared problem statement* ini bersama Dira ke Ketua Acara. |
 
-## Evidence understanding
+## Shared Problem Statement (Terkonfirmasi Partner)
 
-Saya menguji versi **Customer / Student user** kepada satu kawan mahasiswa tanpa memberikan penjelasan awal. 
+Sebelum mengajukan usulan solusi apa pun, saya menuliskan rumusan masalah bersama dan meminta konfirmasi langsung dari Dira:
 
-- **Tanggapan awal:** Kawan memahami bahwa LMS akan mati di Sabtu malam jam 20.00–23.00 WIB dan tahu harus mengunggah tugas sebelum jam 20.00 WIB.
-- **Pertanyaan kawan:** *“Kalau kuis yang sedang dikerjakan tepat jam 20.00 gimana, apakah tersimpan otomatis?”*
-- **Penyesuaian kalimat:** Berdasarkan masukan tersebut, saya memperbarui kalimat menjadi: *“Mohon unggah tugas dan simpan kuis Anda sebelum pukul 20.00 WIB agar draf jawaban tidak hilang.”* Perubahan ini memperjelas antisipasi risiko tanpa mengubah fakta inti.
+> **Shared Problem Statement:** “Keterlambatan publikasi poster dan kelelahan tim Pubdok disebabkan oleh belum adanya satu dokumen *brief* materi yang terkunci dan disetujui divisi Acara sebelum desain dikerjakan, sehingga perubahan data yang tersebar di berbagai grup memicu revisi berulang di H-1, sementara tim memiliki batasan tidak ingin menambah aplikasi baru.”
 
-## Analisis dan batas
+**Konfirmasi Partner (Dira, via chat pascawawancara):** *“Sudah sangat akurat, ini benar-benar mewakili kondisi tim kami. Aku setuju kita bawa rumusan ini ke rapat koordinasi Kamis untuk menyepakati format brief H-3 bersama Ketua Acara.”*
 
-Variasi gaya bahasa disesuaikan dengan kebutuhan dan konteks audiens. Penggunaan bahasa yang terlalu teknis kepada mahasiswa umum justru berisiko membingungkan, sedangkan penyampaian yang terlalu santai kepada dosen terkesan tidak profesional.
+## Trade-off, Tindak Lanjut, AI, dan Refleksi
 
-**Penggunaan AI:** AI digunakan untuk melakukan verifikasi konsistensi fakta (*fact-checking*) di kelima versi kalimat. AI memastikan tanggal, durasi, dan instruksi utama tidak menyimpang. Tautan/fakta tambahan dari AI yang tidak didukung data resmi langsung dihapus.
+* **Trade-off & Review:** Menyepakati *brief* terkunci H-3 menuntut divisi Acara menyelesaikan konfirmasi pembicara lebih awal (*trade-off* fleksibilitas jadwal demi kestabilan produksi Pubdok). Kami menetapkan jadwal **review bersama Ketua Acara pada Kamis pukul 19.00 WIB** sebelum format *brief* diuji coba pada 1 publikasi acara berikutnya.
+* **Repair relasi lintas divisi:** Dengan mengakui secara terbuka bahwa asumsi awal saya keliru dan sebagian hambatan berasal dari perubahan data di divisi Acara, ketegangan terselubung antar-divisi mencair.
+* **Deklarasi Penggunaan AI:** AI digunakan **sebelum wawancara** sebagai *coach* untuk memeriksa apakah daftar pertanyaan *discovery* saya mengandung pertanyaan mengarahkan (*leading questions*).
+  * *Diterima:* Perbaikan pertanyaan nomor 1 agar lebih netral.
+  * *Diubah:* Bahasa pertanyaan dibuat lebih kasual sesuai budaya komunikasi organisasi mahasiswa.
+  * *Ditolak:* Saran AI untuk langsung menyisipkan pertanyaan *“Apakah tim Anda mau mencoba Trello/Notion?”* saya tolak karena melanggar prinsip *discovery* (menawarkan solusi sebelum masalah disepakati). Data identitas partner tidak dimasukkan ke AI.
+* **Next practice (replay):** Pada wawancara *discovery* berikutnya, saya akan selalu menuliskan minimal 2 asumsi awal secara eksplisit sebelum sesi dimulai agar bisa langsung diuji dan dikoreksi saat bertemu partner.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Lima target dipetakan sesuai karakteristik dan tingkat kejelasan yang dibutuhkan |
-| Objective & State | 3 | Informasi inti dan pesan instruksi tetap konsisten di semua versi |
-| Repertoire, Language & AI | 4 | Lima adaptasi bahasa disertai alasan kuat dan kontrol AI yang jelas |
-| Response & Adaptation | 3 | Pertanyaan uji coba audiens menghasilkan klarifikasi pada instruksi kuis |
-| Agreement, Action & Relationship | 3 | Instruksi tenggat waktu dan saluran bantuan dinyatakan dengan tegas |
+| Person & Character | 4 | Memetakan peran Dira, dinamika relasi setara lintas divisi, serta batas otoritas Dira vs. Ketua Acara tanpa menyalahkan. |
+| Objective & State | 4 | Mengelola 3 objective (uji asumsi, pemisahan problem/need/constraint, jaga relasi) serta uncertainty akar keterlambatan. |
+| Repertoire, Language & AI | 4 | Menggunakan pertanyaan terbuka, paraphrase, pemisahan 5 lapisan analisis, dan menolak *leading question* dari AI. |
+| Response & Adaptation | 4 | Menggugurkan asumsi awal saat mendengar sinyal lemah “menolak aplikasi baru” dan “revisi 4x karena grup chat terpisah”. |
+| Agreement, Action & Relationship | 4 | Shared problem statement dikonfirmasi tertulis oleh Dira, trade-off H-3 dan jadwal review Kamis 19.00 WIB disepakati, relasi lintas divisi terjaga. |
 
-**Total: 16/20 — Kompeten.**
+**Total: 20/20 — Lanjut.**

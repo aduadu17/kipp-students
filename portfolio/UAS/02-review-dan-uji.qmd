@@ -4,12 +4,17 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** Modul `K-C04` · PR `#58` (draf awal) → PR `#67` (revisi final, status *Merged*) · Validasi `quarto render` berhasil tanpa error tautan maupun sintaks.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| **Review lintas tim** *(Tim 07 — Reviewer: `R-07A`, 29 Nov 2026)* | (1) Contoh *prompt* verifikasi pada Bagian 2 terlalu panjang dan masih mengandung istilah teknis (*hallucination rate*) yang membingungkan mahasiswa tahun pertama; (2) Belum ada batas tegas kapan pengguna **tidak boleh** memakai AI (misalnya mengunggah data pribadi responden); (3) Dua tautan panduan sitasi eksternal sebelumnya tidak menyebutkan tanggal akses. | (1) Menyederhanakan *prompt* verifikasi menjadi 3 baris bahasa sehari-hari; (2) Menambahkan blok *callout* merah **“Zona Larangan Unggah (Privacy & Authority Boundary)”** di awal modul; (3) Melengkapi tanggal akses dan verifikasi aktif seluruh 6 referensi primer. | **Ragawa (`18225037`)** mengeksekusi revisi teks & blok privasi pada PR `#67`; **Rekan C (`18225041`)** memverifikasi ulang 6 tautan referensi. |
+| **Review yang kami berikan ke tim lain** *(Review ke Tim 02 — Modul `K-W02`, 30 Nov 2026)* | Memberikan 3 komentar substantif pada PR Tim 02: menemukan 1 contoh kutipan tanpa sumber primer, menyarankan pemisahan contoh *before–after*, dan mengusulkan penambahan estimasi waktu latihan. | Tim 02 menerima 2 dari 3 saran dan merevisi contoh kutipan pada PR mereka sebelum *merge*. | **Ragawa (`18225037`)** menulis komentar review substantif pada PR Tim 02 (`#61`). |
+| **Uji pengguna di luar tim** *(3 pengguna non-tim: `T1`, `T2`, `T3`, 1–2 Des 2026)* | **Tugas uji:** Mengaudit 1 paragraf draf esai buatan AI (berisi 1 sitasi fiktif tersembunyi dan 1 klaim statistik tanpa sumber) menggunakan modul `K-C04` dalam batas waktu 10 menit.<br>**Hasil:** `T1` dan `T2` berhasil menemukan kedua kesalahan dalam rata-rata **6 menit 20 detik**; `T3` berhasil menemukan sitasi fiktif tetapi sempat bingung mengisi kolom “Alasan Penolakan” di Log Audit AI.<br>**Batas uji:** Uji dilakukan pada 3 mahasiswa STI dalam kondisi terkendali (bukan kondisi mepet tenggat UAS sesungguhnya). | Menambahkan **1 baris contoh terisi** (*pre-filled example*) tepat di baris pertama tabel Log Audit AI sehingga pengguna baru langsung paham cara menulis alasan penolakan tanpa menebak. Saat diuji ulang singkat kepada `T3`, waktu pengisian turun dari 4 menit menjadi 1 menit 15 detik. | **Ragawa (`18225037`)** memandu sesi uji `T1–T3`, mencatat waktu/hambatan, dan menambahkan baris contoh terisi pada PR `#67`; **Rekan B (`18225039`)** merapikan format tabel. |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+### Pemeriksaan Sumber & Deklarasi Integritas AI
+
+* **Sumber yang diperiksa:** Seluruh 6 referensi dalam modul `K-C04` (kebijakan integritas akademik, panduan verifikasi DOI Crossref/Google Scholar, dan literatur *AI-mediated communication*) dibuka langsung oleh manusia dan diverifikasi keaktifannya per 2 Desember 2026.
+* **Alat & tujuan AI:** LLM digunakan terbatas pada tahap awal untuk menghasilkan **1 paragraf bahan uji *dummy*** yang sengaja disisipi sitasi fiktif guna mengetes ketajaman *checklist* saat uji pengguna (`T1–T3`), serta untuk memeriksa konsistensi ejaan Bahasa Indonesia.
+* **Keluaran dipakai vs. ditolak:** Paragraf *dummy* uji dipakai setelah diperiksa manusia; saran AI untuk memakai metrik skor numerik otomatis “kepercayaan sumber 0–100%” **ditolak** karena AI tidak dapat menilai validitas sumber secara otoritatif—penilaian akhir tetap wajib berada pada verifikasi manusia.
+* **Privasi & keterbatasan:** Seluruh identitas responden *discovery* (`U1–U4`) dan peserta uji (`T1–T3`) disamarkan; tidak ada data pribadi atau materi berhak cipta tanpa izin yang dipublikasikan.

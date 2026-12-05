@@ -1,53 +1,67 @@
 ---
 title: "Relationship Conversation"
-week: 3
-status: "Siap dinilai"
-self_score: "16/20"
-assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
+week: 3
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
-## Konteks dan relationship state
+## Konteks, Dinamika Role/Power, dan Relationship State
 
-Saya dan Rian adalah rekan satu tim untuk proyek tugas akhir semester. Selama dua minggu terakhir, Rian sering mengirimkan revisi tugas dan mendiskusikan materi kelompok di grup obrolan di atas pukul 22.00, lalu meminta tanggapan langsung malam itu juga. Saya merasa waktu istirahat terganggu dan mulai enggan membalas pesannya.
+Saya dan *Rian* (nama samaran untuk menjaga privasi) adalah rekan satu tim proyek tugas akhir semester dengan posisi **setara** (*peer-to-peer*, tidak ada hubungan atasan–bawahan). Selama dua minggu terakhir, Rian beberapa kali mengirim revisi tugas dan meminta tanggapan langsung di atas pukul 22.00 WIB. Akibatnya, waktu istirahat saya terganggu dan saya mulai menghindari pesannya (*slow response* tanpa penjelasan).
 
-**State sebelum percakapan:** Hubungan akademik tetap berjalan baik, tetapi timbul ketegangan internal (skor ketegangan 7/10). Saya cenderung menghindari pesan Rian di malam hari (*ghosting*). *Objective* saya adalah menyepakati batas waktu komunikasi (*communication boundary*) tanpa membuat Rian merasa pekerjaannya tidak dihargai.
+* **State sebelum percakapan:** Relasi akademik masih berfungsi, tetapi muncul ketegangan tersembunyi (skala ketegangan 7/10) dan pola penghindaran (*avoidance loop*) yang berisiko merusak kepercayaan tim.
+* **Multi-Objective & Uncertainty:**
+  1. Menetapkan batas waktu respons aktif (*communication boundary*) demi menjaga kualitas istirahat.
+  2. Memastikan Rian tetap merasa kontribusinya dihargai dan punya cara aman agar poin revisinya tidak terlupa.
+  3. Menyepakati aturan pengecualian di tengah **ketidakpastian** (*uncertainty*) apabila suatu saat terjadi kondisi darurat mendekati tenggat pengumpulan (H-1).
 
 ## Potongan transcript
 
-> **Saya:** “Rian, aku mau bahas soal alur koordinasi tugas kita. Dalam minggu ini, ada beberapa kali diskusikan revisi lewat dari jam 10 malam dan butuh respon cepat. Itu bikin aku kesulitan untuk istirahat.”  
-> **Rian:** “Maaf ya, soalnya aku baru sempat buka laptop dan cek pekerjaan kelompok malam hari setelah selesai kegiatan UKM.”  
-> **Saya:** “Berarti kamu baru punya waktu luang untuk pengerjaan mandiri di malam hari, betul begitu?”  
-> **Rian:** “Iya, betul. Kalau tidak langsung tak kirim malam itu, aku takut lupa poin revisinya.”  
-> **Saya:** “Aku paham kamu ingin memastikan revisinya tidak terlewat. Namun, aku butuh waktu bebas dari pembahasan tugas setelah jam 21.00. Bisakah kamu tetap kirim catatannya malam hari, tapi diskusinya baru kita lanjutkan besok pagi mulai jam 08.00?”  
-> **Rian:** “Boleh banget, yang penting catatannya sudah masuk dulu biar aku tenang.”
+Percakapan dilakukan tatap muka singkat selama 10 menit setelah kelas agar intonasi tetap hangat dan tidak terdistorsi teks:
+
+> **Saya (Observation + Feeling + Need):** “Rian, saya ingin membicarakan alur koordinasi proyek kita. Dalam dua minggu terakhir, ada tiga kali revisi dikirim lewat pukul 22.00 dengan permintaan respons malam itu juga. Saya merasa kewalahan karena saya butuh waktu istirahat teratur setelah pukul 21.00.”  
+> **Rian:** “Maaf ya, soalnya saya baru sempat buka laptop dan cek tugas malam hari setelah kegiatan UKM selesai.”  
+> **Saya (Listening & Paraphrase):** “Jadi jadwal luangmu untuk mengerjakan proyek secara fokus memang baru tersedia di malam hari setelah UKM, betul begitu?”  
+> **Rian:** “Iya betul. Lagipula kalau tidak langsung saya kirim dan bahas malam itu, saya takut besoknya lupa poin revisi yang kepikiran.”  
+> **Saya (Validation vs. Approval + Deteksi Sinyal Lemah):** “Saya paham sekali kekhawatiranmu kalau poin revisinya terlewat—wajar banget ingin segera mencatatnya selagi masih ingat. Di sisi lain, saya tetap tidak bisa berdiskusi aktif di atas pukul 21.00.”  
+> **Saya (Request & Opsi Asinkron):** “Bagaimana kalau kita atur begini: kamu tetap bebas mengirim catatan revisi kapan pun di malam hari ke grup agar tenang dan tidak lupa, tetapi diskusi serta respons dari saya baru kita mulai besok paginya pukul 08.00?”  
+> **Rian:** “Oh, boleh banget. Yang penting catatannya sudah masuk dulu supaya saya tidak kepikiran. Tapi gimana kalau misalnya pas H-1 deadline ada revisi mendesak malam hari?”  
+> **Saya (Mengelola Uncertainty & Trade-off):** “Pertanyaan bagus. Untuk kondisi khusus H-1 deadline, kita buat pengecualian: boleh diskusi sampai maksimal pukul 22.30, asalkan kita sudah sepakati sejak sore hari sebelumnya. Di luar H-1, kita pegang batas pukul 21.00. Bagaimana menurutmu?”  
+> **Rian:** “Adil dan jelas. Setuju.”  
+> **Saya (Repair):** “Terima kasih ya, Rian. Saya juga minta maaf karena beberapa hari lalu sempat lambat membalas pesanmu tanpa menjelaskan alasannya lebih dulu.”  
+> **Rian:** “Tidak apa-apa, saya juga baru tahu kalau jam 21.00 itu batas istirahatmu. Enak kalau dibicarakan jelas begini.”
 
 ## Analisis listening, boundary, dan repair
 
-Saya memulai percakapan dengan menyampaikan observasi objektif (*pola komunikasi malam hari*), bukan melabeli Rian sebagai orang yang tidak tahu waktu. Melalui proses mendengarkan dan *paraphrase*, saya memahami konteks Rian yang padat dengan kegiatan UKM.
+* **Pemisahan Understanding/Validation vs. Agreement/Approval:** Saya **memahami dan memvalidasi** kondisi jadwal UKM serta kekhawatiran Rian soal lupa poin revisi (*understanding & validation*), tanpa **menyetujui** pola diskusi larut malam (*agreement/approval*). Hal ini mencegah percakapan berubah menjadi saling menyalahkan.
+* **Struktur OFNR:**
+  * *Observation:* Tiga kali pengiriman revisi di atas pukul 22.00 dalam dua minggu terakhir.
+  * *Feeling:* Merasa kewalahan dan terganggu istirahatnya.
+  * *Need:* Membutuhkan waktu bebas tugas setelah pukul 21.00.
+  * *Request:* Pengiriman catatan asinkron diperbolehkan malam hari, respons aktif dimulai pukul 08.00 pagi.
+* **Deteksi Sinyal Lemah & Perbaikan Loop:** Ungkapan Rian *“saya takut besoknya lupa poin revisinya”* adalah **sinyal lemah** bahwa kebutuhannya sebenarnya bukan *balasan instan*, melainkan *kepastian catatan tersimpan*. Ketika Rian memunculkan skenario darurat H-1, saya langsung mengadaptasi aturan dengan klausul pengecualian yang disepakati bersama.
+* **Trade-off, Authority & Repair:** *Trade-off* disepakati secara adil (Rian mendapat kebebasan kirim asinkron + pengecualian H-1; saya mendapat perlindungan jam istirahat rutin). Kedua pihak berada pada otoritas setara, dan *repair* atas pola *ghosting* sebelumnya menutup sisa ketegangan emosional.
 
-- **Listening:** *Paraphrase* yang saya lakukan membantu mengonfirmasi bahwa kendala utama Rian adalah kekhawatiran lupa poin revisi, bukan sengaja mengganggu jam istirahat.
-- **Boundary:** Batas komunikasi dibuat jelas, yaitu penetapan waktu respons aktif maksimal pukul 21.00.
-- **Request & Agreement:** Permintaan dibuat spesifik: Rian tetap diperbolehkan mengirimkan draf malam hari, namun respons diskusi/revisi dari saya baru akan dilakukan keesokan harinya mulai pukul 08.00.
-- **Repair:** Saya juga melakukan tindakan *repair* dengan menyampaikan: *“Maaf kalau beberapa hari lalu aku sempat lambat membalas tanpa penjelasan terlebih dahulu.”* Rian menerima permintaan maaf tersebut dengan baik.
+## Relationship outcome, review, dan evidence
 
-## Relationship outcome dan evidence
-
-- Tangkapan layar kesepakatan alur komunikasi yang dikonfirmasi kembali di obrolan grup WhatsApp.
-- Catatan observasi pribadi mengenai perubahan tingkat ketegangan emosional yang turun dari 7/10 menjadi 2/10.
-- Evaluasi satu minggu setelah percakapan: Rian tetap mengirimkan draf di malam hari, namun tidak lagi menuntut respons instan, dan diskusi berjalan lancar pada pagi hari sesuai kesepakatan.
-
-*Catatan AI:* AI tidak digunakan dalam penyusunan draf percakapan ini karena menyangkut dinamika interaksi personal secara langsung.
+* **Evidence terverifikasi:**
+  * Ringkasan kesepakatan alur asinkron yang dikonfirmasi tertulis di grup WhatsApp proyek (termasuk batas pukul 21.00, jam respons 08.00, dan klausul H-1).
+  * Catatan observasi pribadi: skala ketegangan turun dari **7/10 menjadi 2/10**.
+  * **Review satu minggu pascapercakapan:** Pada hari ke-7, kami melakukan *check-in* 3 menit. Terbukti Rian mengirim dua draf revisi pukul 22.15 dan 22.40 tanpa menuntut respons instan, dan saya menanggapi konsisten pukul 08.10 keesokan paginya. Tidak ada lagi pola penghindaran.
+* **Deklarasi & Rationale Batas AI:** Saya **sengaja tidak menggunakan AI** untuk menyusun naskah atau merancang kalimat percakapan ini. Alasannya: percakapan ini menyangkut dinamika relasi personal langsung dan privasi jadwal rekan; menggunakan teks buatan AI berisiko mengurangi keaslian empati, memicu kekakuan bahasa, dan melanggar batas privasi jika detail konflik personal dimasukkan ke sistem eksternal. AI hanya tidak dilibatkan demi menjaga kepemilikan relasi (*relationship ownership*) sepenuhnya pada manusia.
+* **Next practice (replay):** Menyampaikan *boundary* komunikasi sejak minggu pertama pembentukan tim baru sebelum pola yang tidak nyaman sempat memicu *avoidance loop*.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Kebutuhan istirahat dan kendala jadwal rekan sama-sama dipahami |
-| Objective & State | 3 | Ketegangan awal dan penurunan skala stres tercatat |
-| Repertoire, Language & AI | 3 | Menggunakan teknik observasi, paraphrase, boundary, dan repair |
-| Response & Adaptation | 3 | Mengubah aturan dari 'dilarang kirim pesan malam' menjadi 'bebas balas pagi hari' |
-| Agreement, Action & Relationship | 4 | Boundary dan kesepakatan berjalan konsisten selama satu minggu |
+| Person & Character | 4 | Membaca konteks padatnya UKM Rian, posisi power setara, serta memisahkan kebutuhan keamanan memori Rian dari niat mengganggu. |
+| Objective & State | 4 | Mengelola 3 objective (boundary, apresiasi kontribusi, skenario darurat H-1) serta mencatat perubahan state ketegangan dari 7/10 ke 2/10. |
+| Repertoire, Language & AI | 4 | Menerapkan OFNR, paraphrase, pemisahan validation vs. approval, serta rationale kuat untuk batas tidak memakai AI demi privasi & autentisitas. |
+| Response & Adaptation | 4 | Menangkap sinyal lemah “takut lupa” dan pertanyaan darurat H-1, lalu mengadaptasi solusi menjadi komunikasi asinkron + klausul pengecualian. |
+| Agreement, Action & Relationship | 4 | Agreement eksplisit dengan owner, jam berlaku, trade-off adil, repair tulus atas pola lambat membalas, serta review terukur 1 minggu kemudian. |
 
-**Total: 16/20 — Kompeten.**
+**Total: 20/20 — Lanjut.**

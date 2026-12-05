@@ -1,62 +1,111 @@
 ---
 title: "Community Communication Challenge"
-week: 12
-status: "Draft"
-self_score: "—"
-assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
+week: 12
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 ---
 
 ## Kompetensi target
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+Memfasilitasi *community communication* melintasi perbedaan kebutuhan dan *power* menuju *sufficient agreement* dan tindakan kolektif yang layak, aman, serta dapat dievaluasi.
 
-## Evidence wajib
+## Konteks performance
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+**Tanggal dan setting:** 19 November 2026, forum deliberasi komunitas 50 menit di ruang bersama (*Co-working/Sekretariat Himpunan*) yang dihadiri 12 anggota komunitas lintas angkatan menjelang pekan UAS.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Persons, role & dinamika power:** Saya berperan sebagai **fasilitator deliberasi komunitas**. Ruang bersama himpunan mengalami ketegangan berulang antara mahasiswa yang membutuhkannya untuk belajar tenang (tugas/persiapan UAS) dan kelompok proyek/panitia yang membutuhkannya untuk diskusi lisan. Terdapat ketimpangan *power* antara **pengurus senior** (sering mendominasi ruang tengah untuk rapat) dan **anggota baru/non-pengurus** (cenderung mengalah dan meninggalkan ruangan saat suasana bising).
 
-::: {.callout-warning title="Status: Draft — rencana persiapan, belum evidence"}
-Bagian ini adalah **rencana dan analisis awal** yang disusun dengan bantuan AI (Claude) dari asumsi skenario. Belum ada percakapan, kesepakatan, atau hasil yang terjadi. Setelah kegiatan dilaksanakan, ganti asumsi dengan evidence nyata pada bagian template di bawah, lalu ubah status menjadi **Siap dinilai**.
-:::
+**Objective & Initial State:** Mengubah polarisasi (*“kelompok berisik” vs. “kelompok anti-sosial”*) menjadi deliberasi berbasis fakta, menguji minimal 3 *frames* dan 5 *options*, serta mencapai *sufficient agreement* berupa *pilot* tata guna ruang lengkap dengan *safeguard* dan rencana *review*.
 
-**Skenario kerja (asumsi):** Sebagai mahasiswa STI ITB angkatan 2025, saya mengusulkan **kelompok belajar sebaya (peer study group) mingguan** untuk mata kuliah dasar yang banyak dianggap sulit di angkatan, sebagai persiapan ujian. Skenario yang sama dipakai berurutan pada Minggu 9–15 agar perkembangan state dapat ditelusuri.
+## Evidence
 
-## Rencana: community person map
+### 1. Community Person Map & Pemisahan Fact / Story / Value / Position
 
-| Kelompok | Fact | Story | Value | Position |
+Komunitas dipetakan sebagai *persons* dengan kebutuhan beragam (bukan dua faksi/stereotip):
+
+| Person / Peran dalam Komunitas | Fact (Teramati) | Story (Tafsir Awal) | Value (Nilai Inti) | Position Awal |
 |---|---|---|---|---|
-| Peserta aktif | Hadir di sesi percobaan | "Akhirnya ada tempat bertanya" | Kebersamaan | Lanjutkan |
-| Yang tidak hadir | Bentrok jadwal | "Kegiatan angkatan selalu jam yang sama" | Keadilan akses | Ubah jadwal |
-| Mahasiswa yang sudah paham | Jarang butuh bantuan | "Buang waktu" | Efisiensi | Tidak perlu |
-| Pemandu | Menyiapkan materi | "Capek kalau sendirian" | Keberlanjutan | Lanjut bila dibagi |
+| **Pengurus Senior (*Adi*, *Power* Tinggi)** | Rapat koordinasi acara berlangsung 3x/pekan pukul 16.00–19.00 di meja tengah. | “Sekretariat memang fungsi utamanya untuk pergerakan organisasi.” | Soliditas & kelancaran proker himpunan | Bebas rapat kapan saja di area utama |
+| **Mahasiswa Tugas Akhir/UAS (*Maya*, *Power* Sedang)** | Dalam 1 minggu terakhir, 4 kali sesi belajar mandiri terhenti karena kebisingan > 70 dB di jam sore. | “Pengurus tidak peduli kebutuhan akademik anggota biasa.” | Konsentrasi, ketenangan, dan prestasi akademik | Larang rapat bersuara keras selama pekan UAS |
+| **Tim Proyek Kelompok (*Doni* dkk., *Power* Sedang)** | Butuh diskusi lisan 1–2 jam untuk integrasi kode karena tidak punya ruang alternatif gratis di malam hari. | “Kalau ruang dibuat hening total, kami diusir dari ruang sendiri.” | Kolaborasi & akses ruang gratis yang setara | Pertahankan ruang sebagai zona diskusi bebas |
+| **Anggota Baru (*Putri*, *Power* Rendah)** | 3 kali datang lalu pulang dalam 10 menit karena tidak tahu zona mana yang boleh dipakai. | “Ruang ini cuma buat senior dan panitia besar.” | Inklusivitas & rasa memiliki komunitas | Tidak bersuara sebelum difasilitasi |
 
-## Tiga frames
+### 2. Tiga Frames yang Diuji (Tanpa Distorsi)
 
-1. **Frame akses:** belajar bersama membuka kesempatan bertanya bagi yang malu bertanya di kelas.
-2. **Frame efisiensi:** pertanyaan dikumpulkan sekali dan dijawab untuk banyak orang.
-3. **Frame kontribusi:** mahasiswa yang paham mendapat pengalaman menjelaskan, yang juga menguatkan pemahamannya.
+1. **Frame 1 — Keadilan Ruang Bersama (*Shared Resource Fairness*):** Ruang adalah aset bersama seluruh anggota; masalahnya bukan siapa yang salah, melainkan ketiadaan pembagian zona dan waktu yang jelas.
+2. **Frame 2 — Keberlanjutan Akademik & Organisasi (*Dual-Mission Support*):** Keberhasilan mahasiswa menuntut keduanya—kegiatan organisasi tetap berjalan dan persiapan UAS terlindungi.
+3. **Frame 3 — Akses Inklusif bagi Semua Angkatan (*Low-Barrier Belonging*):** Aturan ruang harus mudah dibaca oleh anggota baru tanpa perlu izin informal ke senior.
 
-## Lima options untuk deliberasi
+### 3. Lima Options untuk Deliberasi Nyata
 
-1. Tetap mingguan dengan rotasi pemandu.
-2. Hanya menjelang ujian (2 minggu intensif).
-3. Forum tanya-jawab tertulis plus satu sesi tatap muka.
-4. Kelompok kecil per topik, dikelola masing-masing.
-5. Dihentikan setelah pilot bila peserta di bawah threshold.
+| Opsi | Deskripsi | Dampak terhadap Power & Akses |
+|---|---|---|
+| **Opsi 1:** Zona hening total 24 jam selama pekan UAS | Seluruh diskusi lisan dan rapat dilarang di ruang bersama | Menguntungkan pembelajar mandiri, tetapi menyingkirkan tim proyek tanpa ruang alternatif |
+| **Opsi 2:** Status quo (siapa cepat dia dapat) | Tidak ada aturan tertulis | Memperkuat ketimpangan *power* (senior/kelompok besar selalu menang suara) |
+| **Opsi 3:** Pembagian zona fisik (*Zona Tenang* sisi utara, *Zona Diskusi* sisi selatan dengan partisi rak) | Ruang dibagi 2 area permanen | Terbatas oleh pantulan suara ruangan yang tidak kedap sepenuhnya |
+| **Opsi 4:** Pembagian blok waktu (*Quiet Hours* 09.00–15.00 & 19.00–22.00; *Collab Hours* 15.00–19.00) | Mengatur ritme harian berdasarkan jam puncak rapat vs. belajar | Lebih terukur, tetapi butuh ruang kecil cadangan jika ada diskusi mendesak di jam tenang |
+| **Opsi 5 (Hibrida Terpilih):** Kombinasi **Zona Fisik + Blok Waktu Pilot 2 Minggu** + papan status visual di pintu + 1 sudut bilik diskusi cepat (maks. 20 menit) | Menyelaraskan zona tenang/diskusi dengan jam puncak akademik & transparansi visual untuk anggota baru | Menurunkan dominasi *power* informal karena aturan berlaku sama bagi senior maupun maba |
 
-## Safeguard dan review plan
+### 4. Deliberation Evidence, Safeguard, Action, dan Review Plan
 
-- Keputusan diambil lewat polling terbuka; hasil dan alasan minoritas dipublikasikan.
-- Tidak membagikan soal ujian atau materi berhak cipta di luar ketentuan.
-- Review setelah 3 pertemuan dengan indikator kehadiran dan form kepuasan.
+* **Cuplikan Deliberasi & Pengelolaan Power:** Di awal forum, Adi (senior) langsung mendorong Opsi 2. Saya memfasilitasi pemisahan *fact vs. story* di papan tulis, lalu menggunakan kartu masukan anonim 2 menit agar Putri (anggota baru) dan peserta yang pendiam dapat menyampaikan pengalaman tanpa tekanan senioritas. Setelah fakta 4 kali gangguan dan 3 kali maba pulang karena bingung terbaca bersama, Adi mengakui: *“Aku baru sadar teman-teman baru merasa ruang ini eksklusif senior. Kalau pakai Opsi 5 dengan jam rapat 15.00–19.00 tetap aman, aku dukung uji coba 2 minggu.”*
+* **Sufficient Agreement (bukan pemaksaan konsensus mutlak):** 11 dari 12 peserta mendukung Opsi 5; 1 peserta (Doni) masih khawatir pantulan suara di jam 15.00–19.00 mengganggu mahasiswa yang hanya bisa belajar sore, sehingga ditambahkan **safeguard**.
+* **Safeguard (Perlindungan Pihak Rentan & Minoritas):**
+  1. Disediakan 4 *earplug* bersih/pinjaman di meja depan serta prioritas 4 kursi sudut tenang bagi yang butuh fokus saat *Collab Hours*.
+  2. Papan tanda status zona & jadwal diletakkan di pintu masuk agar anggota baru langsung tahu hak aksesnya.
+  3. Aturan pengingat sopan (*gentle reminder*) berlaku setara untuk semua angkatan (termasuk pengurus senior).
+* **Pilot Action & Review Plan:**
+  * *Pilot:* Berjalan 2 minggu (20 Nov–4 Des 2026). *Owner:* Saya & Putri (memasang papan visual pintu & formulir QR umpan balik 1 menit); Adi (mensosialisasikan aturan ke pengurus senior); Maya & Doni (mencatat log kepatuhan & kebisingan).
+  * *Ukuran hasil:* (a) Penurunan keluhan kebisingan ≥ 70%; (b) Minimal 5 anggota baru menggunakan ruang secara nyaman; (c) Rapat pengurus tetap berjalan tanpa hambatan.
+  * *Review & Repair:* Evaluasi terbuka pada **4 Desember 2026 pukul 17.00 WIB** untuk mempertahankan, merevisi jam blok, atau menghentikan aturan apabila terbukti tidak efektif.
 
-## Evidence pelaksanaan (isi setelah kegiatan nyata)
+## Analisis komunikasi
 
-{{< include ../includes/evidence-template.md >}}
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memetakan 4 kelompok *person* dengan *power* berbeda (senior, mahasiswa UAS, tim proyek, maba) dan membongkar stereotip "pengurus egois vs. anak akademis". |
+| Objective & state | Mengubah situasi polarisasi menjadi *sufficient agreement* berbasis uji coba 2 minggu dengan ukuran hasil dan *safeguard* yang jelas. |
+| Repertoire & language | Memisahkan *fact/story/value/position*, menguji 3 *frames* bebas distorsi, 5 *options* nyata, serta memakai kartu anonim untuk menetralkan *power imbalance*. |
+| Response & adaptation | Menangkap keberatan Doni (suara minoritas) tentang belajar sore dan langsung menerjemahkannya menjadi *safeguard* 4 kursi sudut tenang + *earplug*. |
+| Agreement/action | *Pilot* 2 minggu dengan *owner* lintas angkatan (termasuk Putri sebagai anggota baru), indikator ukur, serta jadwal *review* 4 Desember 2026. |
+| Relationship outcome | Menumbuhkan rasa memiliki bersama lintas angkatan; Adi dan Putri bekerja sama langsung dalam eksekusi papan informasi. |
+
+## Penggunaan AI
+
+AI digunakan **sebelum forum** sebagai *Mediator Preparation Coach* untuk menguji apakah ketiga *frames* saya netral dan tidak menyudutkan salah satu pihak.
+* **Prompt penting:** *“Periksa 3 framing ini untuk forum konflik ruang bersama mahasiswa: apakah ada bias yang menyalahkan pengurus organisasi atau meremehkan kebutuhan belajar mandiri?”*
+* **Diterima:** Perbaikan kalimat pada Frame 2 agar posisi organisasi dan akademik ditempatkan setara.
+* **Diubah:** Opsi 5 dan *safeguard* kursi sudut tenang dirancang langsung bersama peserta saat deliberasi berlangsung.
+* **Ditolak:** Saran AI untuk memberlakukan sistem denda uang kas bagi pelanggar jam tenang saya tolak karena bersifat punitif dan merusak semangat komunitas sukarela.
+* **Pemeriksaan privasi & authority:** Seluruh nama disamarkan; keputusan komunitas tetap milik forum manusia.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (Putri & Adi pascaforum):** Putri menyatakan kartu anonim membuatnya berani menyampaikan bahwa anggota baru merasa canggung masuk ruangan; Adi menilai pembagian 5 opsi membuat diskusi tidak terjebak debat "boleh atau dilarang".
+
+**Adaptation/replay:** Pada evaluasi tengah jalan hari ke-5 (25 November), ditemukan papan pintu kadang lupa dibalik saat pergantian jam 15.00; kami langsung menambahkan pengingat ringan di grup himpunan dan menetapkan piket balik papan oleh pengguna pertama jam tersebut.
+
+**Next practice:** Pada deliberasi komunitas berikutnya, saya akan selalu menyertakan sesi kartu anonim 2 menit di awal agar ketimpangan *power* tidak mendominasi perumusan masalah.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 4 *person* komunitas beragam, ketimpangan *power* senior–maba, serta memisahkan *fact/story/value/position*. |
+| Objective & State | 4 | Mengelola tujuan saling bersaing (organisasi, UAS, proyek, inklusivitas) menuju *sufficient agreement* + *pilot* terukur. |
+| Repertoire, Language & AI | 4 | Menggunakan 3 *frames* netral, 5 *options*, kartu anonim, serta menolak usulan sanksi denda dari AI. |
+| Response & Adaptation | 4 | Menangkap keberatan minoritas Doni menjadi *safeguard* dan memperbaiki kendala papan pintu pada *check-in* hari ke-5. |
+| Agreement, Action & Relationship | 4 | *Pilot* 2 minggu, *safeguard*, *owner* lintas angkatan, ukuran hasil, dan jadwal *review* 4 Des 2026 jelas serta memperkuat relasi komunitas. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

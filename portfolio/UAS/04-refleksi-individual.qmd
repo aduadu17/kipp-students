@@ -4,12 +4,23 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Ragawa Bhramastya Aquila Saksono — 18225037
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+* **Kontribusi:** Saya berperan sebagai *Lead Author* sekaligus koordinator *discovery* dan uji pengguna untuk modul `K-C04` (*Verifikasi Klaim, Sitasi, dan Komunikasi Akademik Berbantuan AI*). Secara spesifik, saya melakukan 3 wawancara *discovery* (`U1–U3`), merumuskan *Shared Problem Statement* pada Issue `#42`, mengambil keputusan desain memangkas materi menjadi 1 halaman *Quick-Check Card* + *Log Audit AI* pada PR `#58`, memberikan 3 komentar *peer review* substantif pada PR Tim 02 (`#61`), memandu uji pengguna `T1–T3`, mengeksekusi seluruh revisi pada PR `#67`, serta membawakan bagian *Attention* dan *Desire* saat *showcase*.
+* **Komunikasi dan kolaborasi:** Dua masukan nyata secara langsung mengubah keputusan desain saya: pertama, kritik *peer review* dari Tim 07 menyadarkan saya bahwa modul sebelumnya belum memasang batas privasi eksplisit, sehingga saya menambahkan blok *Zona Larangan Unggah*; kedua, kebingungan pengguna `T3` saat mengisi kolom “Alasan Penolakan” membuktikan bahwa instruksi yang menurut penulis sudah jelas ternyata masih ambigu bagi pengguna baru, sehingga saya menambahkan 1 baris contoh terisi yang memangkas waktu pengisian `T3` dari 4 menit menjadi 1 menit 15 detik.
+* **Integritas AI:** Saya menggunakan AI secara terbatas untuk membuat 1 paragraf uji *dummy* berisi sitasi fiktif (sebagai bahan tes pengguna `T1–T3`) dan memeriksa ejaan akhir. Saya **menolak** usulan AI untuk membuat skor numerik otomatis “tingkat kepercayaan sumber 0–100%” karena AI tidak memiliki otoritas maupun keandalan epistemik untuk memverifikasi kebenaran referensi—seluruh 6 sumber referensi dan keputusan isi tetap diperiksa manual oleh manusia. Keterbatasan utama AI yang paling terasa adalah kecenderungannya menghasilkan sitasi yang terlihat meyakinkan secara format namun keliru secara substansi.
+* **Pembelajaran:** Proyek Triune membuktikan bahwa komunikasi akademik yang kuat lahir dari perpaduan *Individual, Collective,* dan *Artificial Intelligence* yang terkendali: *discovery* mencegah kita membangun solusi dari asumsi sendiri, sementara uji pengguna di luar tim membongkar titik buta penulis. **Satu langkah perbaikan terukur berikutnya:** Pada proyek kolaboratif selanjutnya, saya akan selalu melakukan *pilot test* 5 menit terhadap 1 pengguna awam *sebelum* membuka PR pertama agar ambiguitas instruksi tertangkap lebih awal.
 
-## [Nama — NIM]
+## Rekan Tim B — 18225039
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+* **Kontribusi:** Menyusun 2 studi kasus perbandingan (*halusinasi DOI* vs. *parafrase akurat*), merapikan struktur tata letak Quarto pada PR `#58` dan `#67`, serta mendemonstrasikan penggunaan *Quick-Check Card* secara langsung selama 90 detik pada sesi *showcase*.
+* **Komunikasi dan kolaborasi:** Masukan *reviewer* Tim 07 tentang jargon teknis mendorong saya mengganti istilah *hallucination rate* menjadi contoh kalimat salah kutip yang jauh lebih mudah dipahami mahasiswa lintas jurusan.
+* **Integritas AI:** AI hanya digunakan untuk membandingkan variasi keterbacaan dua kalimat contoh; seluruh isi studi kasus disusun berdasarkan artikel akses terbuka yang diperiksa manual.
+* **Pembelajaran:** Contoh konkret *before–after* jauh lebih efektif meyakinkan pengguna dibanding penjelasan teoretis. Perbaikan berikutnya adalah selalu menyiapkan versi contoh lintas disiplin agar mudah dipahami audiens non-TI.
+
+## Rekan Tim C — 18225041
+
+* **Kontribusi:** Mewawancarai asisten praktikum (`U4`), memverifikasi keaktifan seluruh 6 tautan/DOI referensi primer, mengoordinasikan jadwal *peer review* dengan Tim 07, serta menyampaikan bagian *Action* dan keterbatasan modul pada sesi *showcase*.
+* **Komunikasi dan kolaborasi:** Diskusi dengan `U4` menegaskan pentingnya pemisahan kolom *Diterima / Diubah / Ditolak* pada Log Audit AI agar dosen dapat menilai proses berpikir mahasiswa secara objektif.
+* **Integritas AI:** Tidak menggunakan AI untuk mencari atau menyusun daftar pustaka; seluruh pemeriksaan DOI dan tanggal akses dilakukan secara manual melalui situs resmi penerbit dan Crossref.
+* **Pembelajaran:** Transparansi batas dan keterbatasan artefak saat *showcase* justru meningkatkan kepercayaan audiens. Perbaikan berikutnya adalah mendokumentasikan daftar periksa tautan (*link checker*) sebelum setiap *merge*.
