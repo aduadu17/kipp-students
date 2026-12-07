@@ -3,32 +3,38 @@ title: "Portfolio UAS — KIPP Triune Academic Commons"
 status: "Siap dinilai"
 ---
 
-Indeks ini menghubungkan seluruh bukti kontribusi tim dan individual pada proyek kelas **KIPP Triune Academic Commons (AI for Academic Work)**. Seluruh bagian di bawah merangkum penugasan, *discovery* kebutuhan pengguna, *peer review* lintas tim, uji pengguna, *showcase*, serta refleksi dan integritas AI yang dapat ditelusuri.
+Indeks ini menghubungkan bukti kontribusi saya pada proyek kelas **KIPP Triune Academic Commons**, tema **AI for Coding & Data Analysis**: penugasan, review lintas tim, uji pengguna, showcase, serta refleksi dan integritas AI.
 
-**Identitas Proyek & Tim:**
-* **Tim:** Tim 04 — Jalur Literatur, Komunikasi Akademik & Verifikasi AI
-* **Anggota & NIM:**
-  * Ragawa Bhramastya Aquila Saksono (`18225037`) — *Lead Author & Discovery/Testing Coordinator*
-  * Rekan Tim B (`18225039`) — *Content Co-Author & Example Designer*
-  * Rekan Tim C (`18225041`) — *Reference Verifier & Reviewer*
-* **Tema & ID Penugasan:** Modul `K-C04` — *Verifikasi Klaim, Sitasi, dan Komunikasi Akademik Berbantuan AI Tanpa Halusinasi*
-* **Repo Resmi Triune:** `https://github.com/kipp-triune/academic-commons` *(sesuaikan dengan URL resmi koordinator kelas jika berbeda)*
-* **Repo Portfolio Mahasiswa:** `https://github.com/aduadu17/kipp-students`
-* **Periode Pelaksanaan:** November – Desember 2026
-* **Status:** **Siap dinilai**
+**Identitas proyek dan tim**
 
-## Daftar Bukti Portfolio UAS
+* **Tim:** Tim 07 — AI for Coding & Data Analysis (mitra review: Tim 08)
+* **Anggota dan artefak:**
+  * Ragawa Bhramastya Aquila S (`18225037`) — `K-C01` (04.01.01) Struktur, validasi, dan pembersihan dataset
+  * Maximillian Jose Andreas A (`18225023`) — `S-C01` (04.02.01) Eksplorasi dan analisis data di Python/Notebook
+  * Muhammad Nabil Aizar Ramadhan (`18225087`) — `P-C01` (04.03.01) Code & Data Analysis Assistant
+  * Fakhri Athallah Dwi Andeo (`18225029`) dan Azka Fathiyya Haryadi (`18225041`) — `C-C01` (04.04.01) Analisis dataset akademik dengan verifikasi (integrasi Tim 07+08)
+* **Repo resmi Triune:** <https://github.com/azral1962/kipp-triune-academic-commons>
+* **PR kontribusi saya:** [#19 — K-C01](https://github.com/azral1962/kipp-triune-academic-commons/pull/19) (diperiksa dan di-*Approve* oleh Muhammad Rafi Fadillah `18225115`, Tim 08)
+* **PR terkait tim:** [#16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) (C-C01 dan Learning Path Tema 04) · [#20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) (P-C01) · [#21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21) (C-C01)
+* **Repo portfolio:** <https://github.com/aduadu17/kipp-students>
+* **Periode:** November – Desember 2026
+
+## Daftar bukti portfolio UAS
 
 * [01 — Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 * [02 — Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 * [03 — Showcase dan Hasil](03-showcase.qmd)
 * [04 — Refleksi Individual](04-refleksi-individual.qmd)
+* [Paper TAIDA](paper-taida.qmd)
+* [Slide TAIDA (PDF)](bukti/slide-taida.pdf) · [versi PowerPoint](bukti/slide-taida.pptx)
 
 ## Pemeriksaan submisi
 
-* [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-* [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-* [x] Bukti showcase dan refleksi seluruh anggota tersedia.
+* [x] ID penugasan, PR, dan kontribusi saya dapat ditelusuri (K-C01, PR #19).
+* [x] Review tim lain dan tindak lanjutnya tercatat (temuan 98 → 103 dari Muhammad Rafi Fadillah `18225115`, Tim 08, sudah diperbaiki).
+* [x] Review yang saya berikan ke Tim 06 tercatat.
+* [x] Uji pengguna di luar Tim 07 tercatat.
+* [x] Bukti showcase (tanya jawab) diperbarui setelah presentasi.
 * [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 * [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 

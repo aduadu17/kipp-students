@@ -1,0 +1,176 @@
+---
+title: "Kode yang Lolos Tanpa Error, Data yang Diam-diam Rusak"
+subtitle: "Paper TAIDA tentang problem akademik: verifikasi domain pada analisis data berbantuan AI"
+author: "Ragawa Bhramastya Aquila S - 18225037"
+date: "2026-12-07"
+lang: id
+status: "Selesai"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+---
+
+## Abstrak {.unnumbered}
+
+Mahasiswa makin sering meminta kode analisis data kepada AI, menjalankannya, lalu menganggap hasilnya benar karena tidak muncul error. Paper ini mengangkat problem akademik tersebut: kode yang lolos secara sintaksis bisa diam-diam merusak data. Pada dataset survei akademik sintetis 150 baris, skrip pembersihan tiga baris yang dihasilkan AI dari prompt umum membuang 44 dari 142 mahasiswa unik (31%) dan tetap meloloskan IPK 4.78 serta kehadiran 122%.
+
+Masalah ini dirancang ulang sebagai pesan persuasif dengan kerangka TAIDA (Target, Attention, Interest, Desire, Action). Sasarannya mahasiswa S1 yang mengolah data akademik dengan bantuan AI. Usulan yang ditawarkan adalah kebiasaan verifikasi tiga titik: profil sebelum membersihkan, urutan pembersihan yang tidak merusak, dan `assert` batas domain sesudahnya. Paper ini juga mencatat keberatan yang wajar, batas bukti dari data sintetis, dan risiko imputasi median.
+
+**Kata kunci:** analisis data berbantuan AI, validasi domain, pembersihan data, TAIDA, integritas akademik.
+
+## 1. Pendahuluan
+
+Problem yang dipilih adalah problem akademik: **mahasiswa memakai "tidak ada error" sebagai bukti bahwa analisis datanya benar.** Python hanya memeriksa apakah perintah bisa dijalankan. Python tidak tahu bahwa IPK tidak mungkin 4.45 atau bahwa satu mahasiswa tidak boleh dihitung dua kali.
+
+Asisten AI memperbesar celah ini. AI menulis kode yang rapi dan langsung jalan, sehingga mahasiswa jarang bertanya apa yang terjadi pada datanya. Studi pengguna Perry dkk. (2023) menemukan pola serupa di ranah keamanan: peserta yang dibantu AI menulis kode yang lebih rentan, tetapi justru lebih yakin kodenya aman.
+
+Dampaknya bukan sekadar nilai tugas. Rata-rata, simpangan baku, dan korelasi dari data rusak dipakai untuk laporan praktikum, rekomendasi organisasi, bahkan bab hasil tugas akhir. Rahm dan Do (2000) sudah memetakan sumber kerusakan ini sejak lama: nilai kosong, format tidak konsisten, duplikasi entitas, dan pelanggaran aturan domain.
+
+Paper ini menjawab tiga pertanyaan:
+
+1. Siapa yang paling dirugikan oleh problem ini, dan dalam kondisi apa? (Target)
+2. Bukti apa yang membuat mereka mau berhenti dan memperhatikan? (Attention)
+3. Kebiasaan apa yang layak mereka pahami, inginkan, dan jalankan? (Interest, Desire, Action)
+
+## 2. Kerangka TAIDA
+
+TAIDA dipakai di sini sebagai peta kesiapan sasaran, bukan urutan pidato yang kaku. Setiap tahap punya satu pertanyaan yang harus terjawab di kepala sasaran sebelum tahap berikutnya masuk akal. Alurnya boleh mundur: keberatan di tahap Desire bisa memaksa kita kembali menjelaskan Interest.
+
+| Tahap | Pertanyaan di kepala sasaran | Bukti bahwa tahap ini tercapai |
+| --- | --- | --- |
+| Target | Siapa saya, apa kendala saya, apa yang tidak mau saya korbankan? | Kebutuhan dan batas sasaran tertulis jelas |
+| Attention | Apakah masalah ini relevan untuk saya? | Sasaran mengakui masalahnya bisa terjadi pada tugasnya sendiri |
+| Interest | Bagaimana cara kerjanya, dan apakah masuk akal? | Sasaran bisa menjelaskan ulang mekanismenya |
+| Desire | Apakah hasilnya layak untuk saya? | Sasaran menyebut manfaat dan risikonya dengan kata-katanya sendiri |
+| Action | Apa langkah pertama yang bisa saya lakukan sekarang? | Ada tindakan konkret, pemilik, dan waktu |
+
+Pembedaan Interest dan Desire mengikuti materi Minggu 9: Interest bertanya "bagaimana", Desire bertanya "untuk saya?". Desire yang tidak didukung bukti hanya menjadi janji, jadi setiap klaim manfaat di paper ini disertai angka yang bisa diperiksa ulang.
+
+## 3. Target
+
+Sasaran utama adalah **mahasiswa S1 tahun awal sampai menengah yang mengolah data akademik dengan Python dan meminta bantuan AI**. Contohnya data praktikum, survei himpunan atau organisasi, dan data awal tugas akhir. Sasaran kedua adalah asisten praktikum yang memeriksa pekerjaan mereka.
+
+Kondisi mereka saat ini kira-kira begini. Mereka paham dasar sintaks Python tetapi belum terbiasa membaca data sebelum mengolahnya. Mereka bekerja dekat tenggat, sehingga kode yang langsung jalan terasa seperti kemenangan. Data mereka sering berasal dari Google Forms atau spreadsheet lokal Indonesia yang memakai koma sebagai pemisah desimal.
+
+Ada tiga hal yang tidak mau mereka korbankan, dan pesan apa pun harus menghormatinya:
+
+- **Waktu.** Usulan yang menambah satu jam pekerjaan akan ditolak, sebaik apa pun alasannya.
+- **Rasa mampu.** Pesan yang terdengar seperti "kamu ceroboh" membuat orang defensif, bukan berubah.
+- **Bantuan AI.** Mereka tidak akan berhenti memakai AI. Usulan yang realistis adalah memakai AI dengan aturan, bukan melarangnya.
+
+Yang bukan sasaran paper ini adalah analis data berpengalaman. Mereka umumnya sudah punya kebiasaan validasi, dan pesan dasar seperti ini akan terasa menggurui.
+
+## 4. Attention
+
+Pesan pembukanya satu kalimat: **"Kode kamu tidak error. Tapi 31% responden kamu baru saja hilang."** Kalimat ini sengaja tidak menyalahkan siapa pun. Ia menunjuk celah antara apa yang dilihat mahasiswa (tidak ada error) dan apa yang terjadi pada data.
+
+Buktinya ditunjukkan langsung, bukan diceritakan. Berikut skrip pembersihan seperti yang dihasilkan prompt umum "bersihkan datanya" dalam pengujian modul P-C01:
+
+```python
+df["IPK"] = pd.to_numeric(df["IPK"], errors="coerce")
+df = df.drop_duplicates()
+df = df.dropna()
+```
+
+Dijalankan pada dataset survei akademik sintetis 150 baris, skrip ini selesai tanpa satu pun pesan error. Hasilnya:
+
+| Yang terjadi | Angka |
+| --- | --- |
+| Mahasiswa unik yang hilang | 44 dari 142 (31%) |
+| Hilang murni karena IPK ditulis dengan koma, misalnya `"3,07"` | 18 mahasiswa |
+| IPK mustahil yang tetap lolos | 4 nilai (4.45, 4.32, 4.78, -0.45) |
+| Kehadiran mustahil yang tetap lolos | 4 nilai (115%, 108.5%, 122%, -12%) |
+| Simpangan baku IPK | 0.573, padahal setelah divalidasi 0.374 |
+
+Bukti kedua lebih dekat lagi, karena terjadi pada penulis sendiri. Saat menyusun modul K-C01 untuk KIPP Triune Academic Commons, soal latihan yang kami tulis menyebut kode `to_numeric` + `dropna()` menghasilkan 98 baris. Reviewer dari Tim 08 menjalankannya dan mendapat **103 baris**: 5 duplikat lolos karena `dropna()` tidak membuang baris kembar. Kami yang menulis modul tentang verifikasi pun terpeleset di verifikasi. Pesannya jelas: kebiasaan memeriksa harus dibangun, karena tidak datang dari rasa yakin.
+
+## 5. Interest
+
+Setelah sasaran mengakui masalahnya, pertanyaan berikutnya adalah "terus caranya bagaimana?". Jawabannya bukan kursus statistik, tetapi **tiga titik periksa** yang menempel pada alur kerja yang sudah mereka punya.
+
+1. **Sebelum membersihkan: lihat datanya dulu.** Lima perintah cukup: `df.info()` untuk tipe kolom, `df.isnull().sum()` untuk sel kosong, `df.duplicated(subset=["NIM"]).sum()` untuk duplikat per mahasiswa, cek tanda koma di kolom angka, dan `df.describe()` untuk melihat nilai minimum dan maksimum.
+2. **Saat membersihkan: urutannya menentukan.** Ganti koma menjadi titik dulu, baru ubah ke angka. Hapus duplikat berdasarkan kunci (`NIM`), bukan berdasarkan seluruh kolom. Nilai yang mustahil diubah menjadi kosong (dikarantina), bukan menghapus seluruh baris mahasiswanya. Baru setelah itu sel kosong diisi median, dan jumlah sel yang diisi dicatat.
+3. **Sesudah membersihkan: kunci aturan dunia nyata dengan `assert`.** Dua baris ini menghentikan skrip jika ada nilai mustahil yang lolos:
+
+```python
+assert df["IPK"].between(0.00, 4.00).all(), "Ada IPK di luar 0-4"
+assert df["Kehadiran_Persen"].between(0, 100).all(), "Ada kehadiran di luar 0-100"
+```
+
+Mengapa ini bekerja? Ketiga titik itu menutup tiga celah yang berbeda. Profil menutup celah "tidak tahu ada masalah". Urutan menutup celah "perbaikan yang merusak", seperti koma yang berubah menjadi kosong lalu terhapus. `assert` menutup celah "lupa memeriksa", karena pemeriksaannya berjalan sendiri setiap kali skrip dijalankan.
+
+AI tetap dipakai, dengan aturan. Template prompt P-C01 versi v0.2 meminta AI menulis kode sesuai tiga titik di atas dan melarang `dropna()` sebelum format distandarkan. Keputusan batas domain, misalnya IPK 0 sampai 4, tetap ditentukan manusia dan ditulis di prompt.
+
+## 6. Desire
+
+Interest membuat sasaran paham caranya. Desire harus membuat mereka melihat diri mereka sendiri di kondisi setelahnya: **angka yang bisa dipertahankan ketika ditanya dosen, asisten, atau reviewer.**
+
+Perbandingannya pada dataset yang sama:
+
+| Ukuran | Skrip tiga baris | Dengan tiga titik periksa |
+| --- | --- | --- |
+| Mahasiswa unik yang dipertahankan | 98 dari 142 | 142 dari 142 |
+| IPK dan kehadiran mustahil di data akhir | 8 nilai | 0 nilai |
+| Rentang IPK | -0.45 sampai 4.78 | 2.09 sampai 3.98 |
+| Simpangan baku IPK | 0.573 | 0.374 |
+| Yang terjadi jika ada nilai mustahil baru | Lolos diam-diam | Skrip berhenti dengan pesan jelas |
+
+Angka-angka ini menjawab pertanyaan "untuk saya?" secara konkret. Laporan dengan 142 responden lebih kuat daripada 98. Simpangan baku 0.573 yang membengkak karena IPK -0.45 bisa membuat dua kelompok tampak berbeda padahal tidak, atau sebaliknya. Dan ketika dosen bertanya "datanya sudah dicek?", mahasiswa bisa menunjuk baris `assert`, bukan sekadar menjawab "sudah".
+
+Desire yang jujur juga menyebut harganya. Imputasi median sedikit menyempitkan sebaran data, sehingga jumlah sel yang diisi wajib dilaporkan. Tiga titik periksa juga menambah beberapa baris kode dan sedikit waktu di awal. Mengikuti formula *desire pitch* Minggu 9, kalimat ajakannya menjadi: *jika tiga titik periksa ini bisa dijalankan dalam tenggat kamu, data yang tadinya diam-diam bocor bisa berubah menjadi hasil yang berani kamu pertahankan. Bagian mana yang paling penting buat tugasmu sekarang, dan bagian mana yang masih kamu ragukan?*
+
+## 7. Action
+
+Ajakan bertindak dibuat sekecil mungkin supaya tidak bertabrakan dengan tenggat: **pada tugas olah data berikutnya, tambahkan dua baris `assert` dan catat jumlah baris sebelum dan sesudah pembersihan.** Itu langkah minimum. Sisanya bertahap.
+
+| Langkah | Kapan | Bukti bahwa langkah itu dilakukan |
+| --- | --- | --- |
+| Baca modul K-C01 di portal KIPP Triune Academic Commons dan kerjakan tiga soal latihannya | Sebelum tugas olah data berikutnya | Jawaban Soal 1 menyebut mengapa hasilnya 103, bukan 98 |
+| Jalankan notebook S-C01 dari awal sampai akhir dengan *Restart & Run All* | Saat latihan pertama | Muncul tulisan `[PASS]` dan dua grafik tersimpan |
+| Salin template prompt P-C01 v0.2, isi aturan domain kolommu sendiri | Saat meminta kode ke AI | Prompt memuat batas nilai setiap kolom angka |
+| Tambahkan dua `assert` dan catat jumlah baris sebelum dan sesudah pembersihan | Di setiap tugas olah data | Laporan memuat kalimat seperti "150 baris, 8 duplikat dihapus, 142 dianalisis" |
+
+Untuk asisten praktikum, aksinya satu: **tanyakan "berapa baris yang hilang dan kenapa?" setiap kali memeriksa laporan olah data.** Pertanyaan ini murah, tetapi memaksa kebiasaan mencatat tumbuh dari luar sampai menjadi kebiasaan dari dalam.
+
+Tanda bahwa Action berhasil bukan mahasiswa yang setuju saat mendengar paper ini. Tandanya adalah laporan berikutnya yang memuat jumlah baris dan blok `assert` tanpa harus diingatkan.
+
+## 8. Keberatan, keterbatasan, dan risiko
+
+Pesan persuasif yang baik siap menghadapi bantahan. Ada empat keberatan yang paling mungkin muncul.
+
+**"AI makin pintar, nanti kesalahan begini hilang sendiri."** Mungkin kodenya makin baik, tetapi masalah intinya bukan kepintaran AI. AI tidak tahu bahwa di kampusmu IPK berskala 4 atau bahwa satu NIM hanya boleh muncul sekali, kecuali kamu menuliskannya. Perry dkk. (2023) juga menunjukkan bahwa bantuan AI bisa menaikkan rasa yakin tanpa menaikkan kualitas.
+
+**"Mengisi sel kosong dengan median itu sama saja memalsukan data."** Keberatan ini sah. Imputasi memang mengubah data, dan karena itu jumlah sel yang diisi wajib dilaporkan. Alternatifnya, membuang semua baris yang punya sel kosong, juga mengubah hasil dengan cara yang lebih tersembunyi: 44 mahasiswa hilang tanpa catatan. Untuk riset sungguhan, nilai yang dikarantina sebaiknya dicek dulu ke sumber aslinya.
+
+**"`assert` cuma memeriksa hal yang sudah saya pikirkan."** Benar, dan ini batas terpenting usulan ini. `assert` tidak menemukan aturan yang lupa ditulis. Karena itu titik pertama, membaca profil data, tetap wajib: profil yang memunculkan hal yang belum terpikir.
+
+**"Saya tidak punya waktu."** Langkah minimum di bagian Action sengaja hanya dua baris kode dan satu kalimat laporan. Kalau itu pun tidak muat, masalahnya ada di tenggat, bukan di kebiasaan verifikasi.
+
+Paper ini juga punya keterbatasan bukti yang perlu dinyatakan terang:
+
+- Semua angka berasal dari **dataset sintetis** (`seed=42`) yang sengaja dibuat kotor. Angka itu menunjukkan mekanismenya, bukan seberapa sering kesalahan ini terjadi pada mahasiswa sungguhan.
+- Gambaran kondisi sasaran di bagian Target adalah **asumsi penulis**, belum hasil wawancara atau survei.
+- Usulan ini **belum diuji** pada mahasiswa di luar tim penulis. Uji pengguna minimal dua orang di luar Tim 07 diperlukan sebelum klaim manfaatnya bisa disebut terbukti.
+
+Risiko komunikasinya juga ada. Pembuka "31% responden kamu hilang" bisa terdengar menakut-nakuti jika tidak langsung disusul cara mengatasinya. Alur TAIDA juga bisa macet di Interest: mahasiswa paham, setuju, lalu tetap tidak mengubah kebiasaan karena tenggat. Itulah alasan Action dibuat sekecil mungkin.
+
+## 9. Penutup
+
+"Tidak ada error" adalah bukti bahwa kode bisa dijalankan, bukan bukti bahwa hasilnya benar. Pada data yang sama, perbedaan antara keduanya adalah 44 mahasiswa yang hilang dan delapan nilai mustahil yang ikut dihitung.
+
+Dengan TAIDA, problem ini tidak disampaikan sebagai teguran. Ia disampaikan sebagai tawaran: Target yang realistis soal waktu dan AI, Attention dari bukti yang bisa dijalankan sendiri, Interest berupa tiga titik periksa yang masuk akal, Desire berupa angka yang berani dipertahankan, dan Action yang cukup kecil untuk dimulai di tugas berikutnya.
+
+Langkah lanjut yang paling penting justru untuk penulis: menguji pesan ini pada mahasiswa di luar Tim 07, lalu merevisinya berdasarkan bagian mana yang membuat mereka berhenti, paham, atau tetap tidak berubah.
+
+## Referensi {.unnumbered}
+
+1. Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do Users Write More Insecure Code with AI Assistants? *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS '23)*, 2785–2799. <https://doi.org/10.1145/3576915.3623157>
+2. Rahm, E., & Do, H. H. (2000). Data Cleaning: Problems and Current Approaches. *IEEE Data Engineering Bulletin, 23*(4), 3–13.
+3. Wickham, H. (2014). Tidy Data. *Journal of Statistical Software, 59*(10), 1–23. <https://doi.org/10.18637/jss.v059.i10>
+4. Tim 07 KIPP Triune Academic Commons (2026). K-C01 (04.01.01) Struktur, validasi, dan pembersihan dataset; S-C01 (04.02.01) Eksplorasi dan analisis data di Python/Notebook; P-C01 (04.03.01) Code & Data Analysis Assistant. [Repositori](https://github.com/azral1962/kipp-triune-academic-commons), PR [#19](https://github.com/azral1962/kipp-triune-academic-commons/pull/19).
+5. Materi KIPP 2026, Minggu 8 dan Minggu 9 (TAIDA III: Desire), repositori kipp-students.
+
+## Catatan penggunaan AI {.unnumbered}
+
+AI membantu menyusun kerangka paper dan merapikan bahasa. Semua angka dihitung ulang dengan menjalankan kode pada `datasets/04_akademik_survei_kotor.csv` dan notebook `04_02_01_analisis_verifikasi_akademik.ipynb`, termasuk angka 103 baris dan 18 mahasiswa yang hilang karena format koma. Referensi Perry dkk. (2023) diperiksa langsung pada halaman makalahnya. Data yang dipakai seluruhnya sintetis, tanpa data pribadi mahasiswa nyata.
