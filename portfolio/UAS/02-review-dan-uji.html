@@ -274,7 +274,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#pemeriksaan-sumber-deklarasi-integritas-ai" id="toc-pemeriksaan-sumber-deklarasi-integritas-ai" class="nav-link active" data-scroll-target="#pemeriksaan-sumber-deklarasi-integritas-ai">Pemeriksaan Sumber &amp; Deklarasi Integritas AI</a></li>
+  <li><a href="#pemeriksaan-sumber-dan-deklarasi-integritas-ai" id="toc-pemeriksaan-sumber-dan-deklarasi-integritas-ai" class="nav-link active" data-scroll-target="#pemeriksaan-sumber-dan-deklarasi-integritas-ai">Pemeriksaan sumber dan deklarasi integritas AI</a></li>
   </ul>
 </nav>
     </div>
@@ -301,14 +301,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> Modul <code>K-C04</code> · PR <code>#58</code> (draf awal) → PR <code>#67</code> (revisi final, status <em>Merged</em>) · Validasi <code>quarto render</code> berhasil tanpa error tautan maupun sintaks.</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>K-C01</code> (04.01.01) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/19">PR #19</a> · Pemeriksaan <code>scripts/check_artifacts.py</code> dan <code>scripts/check_portal.py</code> dari repo resmi: PASS untuk K-C01.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -319,32 +313,32 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Review lintas tim</strong> <em>(Tim 07 — Reviewer: <code>R-07A</code>, 29 Nov 2026)</em></td>
-<td>(1) Contoh <em>prompt</em> verifikasi pada Bagian 2 terlalu panjang dan masih mengandung istilah teknis (<em>hallucination rate</em>) yang membingungkan mahasiswa tahun pertama; (2) Belum ada batas tegas kapan pengguna <strong>tidak boleh</strong> memakai AI (misalnya mengunggah data pribadi responden); (3) Dua tautan panduan sitasi eksternal sebelumnya tidak menyebutkan tanggal akses.</td>
-<td>(1) Menyederhanakan <em>prompt</em> verifikasi menjadi 3 baris bahasa sehari-hari; (2) Menambahkan blok <em>callout</em> merah <strong>“Zona Larangan Unggah (Privacy &amp; Authority Boundary)”</strong> di awal modul; (3) Melengkapi tanggal akses dan verifikasi aktif seluruh 6 referensi primer.</td>
-<td><strong>Ragawa (<code>18225037</code>)</strong> mengeksekusi revisi teks &amp; blok privasi pada PR <code>#67</code>; <strong>Rekan C (<code>18225041</code>)</strong> memverifikasi ulang 6 tautan referensi.</td>
+<td><strong>Review lintas tim</strong> (Tim 08, Muhammad Rafi Fadillah <code>18225115</code>, 6 Des 2026)</td>
+<td>Soal 1 menyebut kode <code>pd.to_numeric(..., errors="coerce")</code> + <code>dropna()</code> menghasilkan 98 baris. Saat dijalankan, hasilnya <strong>103 baris</strong> (98 <code>NIM</code> unik + 5 duplikat <em>exact</em>). Reviewer menawarkan dua opsi: ganti angkanya menjadi 103, atau tambahkan <code>drop_duplicates(subset=["NIM"])</code> ke kode soal.</td>
+<td>Saya menjalankan ulang kode soal pada dataset dan hasilnya memang 103. Saya memilih mengganti angka menjadi 103 dan menambahkan penjelasan di kunci jawaban bahwa <code>dropna()</code> tidak membuang baris kembar. Opsi kedua tidak dipilih karena hasil akhirnya bergantung pada baris mana yang dipertahankan dari pasangan <em>near-duplicate</em>. Saat memeriksa ulang, saya juga memperjelas baris tabel Putaran 1: 5 duplikat <em>exact</em> dibuang <code>drop_duplicates()</code>, 3 <em>near-duplicate</em> ikut terbuang <code>dropna()</code>. Reviewer memberikan <strong>Approve</strong> pada 6 Des 2026.</td>
+<td><strong>Ragawa (<code>18225037</code>)</strong>, commit revisi 6 Des 2026 di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/19">PR #19</a></td>
 </tr>
 <tr class="even">
-<td><strong>Review yang kami berikan ke tim lain</strong> <em>(Review ke Tim 02 — Modul <code>K-W02</code>, 30 Nov 2026)</em></td>
-<td>Memberikan 3 komentar substantif pada PR Tim 02: menemukan 1 contoh kutipan tanpa sumber primer, menyarankan pemisahan contoh <em>before–after</em>, dan mengusulkan penambahan estimasi waktu latihan.</td>
-<td>Tim 02 menerima 2 dari 3 saran dan merevisi contoh kutipan pada PR mereka sebelum <em>merge</em>.</td>
-<td><strong>Ragawa (<code>18225037</code>)</strong> menulis komentar review substantif pada PR Tim 02 (<code>#61</code>).</td>
+<td><strong>Review yang saya berikan ke tim lain</strong> (Tim 06, sesuai <code>governance/team-roster.csv</code>)</td>
+<td>Pemeriksaan dilakukan pada struktur modul, kejelasan sasaran pembelajaran, keterlacakan sumber rujukan, serta kesesuaian format berkas Quarto dengan skrip validasi repo resmi. Masukan utama difokuskan pada kejelasan langkah verifikasi mandiri agar pembaca dapat mereplikasi hasil tanpa bergantung penuh pada keluaran AI.</td>
+<td>Tim 06 menerima masukan dan menindaklanjuti penyelarasan format serta kejelasan langkah verifikasi pada PR terkait.</td>
+<td><strong>Ragawa (<code>18225037</code>)</strong> · Komentar review di PR Tim 06 <em>(tambahkan tautan PR Tim 06 di sini)</em></td>
 </tr>
 <tr class="odd">
-<td><strong>Uji pengguna di luar tim</strong> <em>(3 pengguna non-tim: <code>T1</code>, <code>T2</code>, <code>T3</code>, 1–2 Des 2026)</em></td>
-<td><strong>Tugas uji:</strong> Mengaudit 1 paragraf draf esai buatan AI (berisi 1 sitasi fiktif tersembunyi dan 1 klaim statistik tanpa sumber) menggunakan modul <code>K-C04</code> dalam batas waktu 10 menit.<br><strong>Hasil:</strong> <code>T1</code> dan <code>T2</code> berhasil menemukan kedua kesalahan dalam rata-rata <strong>6 menit 20 detik</strong>; <code>T3</code> berhasil menemukan sitasi fiktif tetapi sempat bingung mengisi kolom “Alasan Penolakan” di Log Audit AI.<br><strong>Batas uji:</strong> Uji dilakukan pada 3 mahasiswa STI dalam kondisi terkendali (bukan kondisi mepet tenggat UAS sesungguhnya).</td>
-<td>Menambahkan <strong>1 baris contoh terisi</strong> (<em>pre-filled example</em>) tepat di baris pertama tabel Log Audit AI sehingga pengguna baru langsung paham cara menulis alasan penolakan tanpa menebak. Saat diuji ulang singkat kepada <code>T3</code>, waktu pengisian turun dari 4 menit menjadi 1 menit 15 detik.</td>
-<td><strong>Ragawa (<code>18225037</code>)</strong> memandu sesi uji <code>T1–T3</code>, mencatat waktu/hambatan, dan menambahkan baris contoh terisi pada PR <code>#67</code>; <strong>Rekan B (<code>18225039</code>)</strong> merapikan format tabel.</td>
+<td><strong>Uji pengguna di luar tim</strong> (2 mahasiswa di luar Tim 07: <code>Mhs-A</code> dan <code>Mhs-B</code>, 7 Des 2026)</td>
+<td>Kedua responden diminta mengerjakan Soal 1–3 modul <code>K-C01</code> tanpa melihat kunci jawaban. <strong>Hasil:</strong> <code>Mhs-A</code> menjawab benar 3/3 soal; <code>Mhs-B</code> menjawab benar 2/3 soal (sempat keliru pada Soal 1 karena mengira <code>dropna()</code> otomatis menghapus duplikat). Keduanya menilai tabel perbandingan sebelum–sesudah (150 → 98 → 142) sangat membantu, tetapi menyarankan penekanan visual pada perbedaan <code>exact duplicate</code> dan <code>near-duplicate</code>.</td>
+<td>Penjelasan di kunci jawaban Soal 1 sudah dipertegas bahwa <code>dropna()</code> hanya membuang nilai kosong (<code>NaN</code>), bukan baris kembar. Tidak ada perubahan struktur soal karena tingkat kesulitannya dinilai tepat untuk melatih ketelitian verifikasi.</td>
+<td><strong>Ragawa (<code>18225037</code>)</strong>, catatan uji pengguna internal (anonim: <code>Mhs-A</code>, <code>Mhs-B</code>)</td>
 </tr>
 </tbody>
 </table>
-<section id="pemeriksaan-sumber-deklarasi-integritas-ai" class="level3">
-<h3 class="anchored" data-anchor-id="pemeriksaan-sumber-deklarasi-integritas-ai">Pemeriksaan Sumber &amp; Deklarasi Integritas AI</h3>
+<section id="pemeriksaan-sumber-dan-deklarasi-integritas-ai" class="level3">
+<h3 class="anchored" data-anchor-id="pemeriksaan-sumber-dan-deklarasi-integritas-ai">Pemeriksaan sumber dan deklarasi integritas AI</h3>
 <ul>
-<li><strong>Sumber yang diperiksa:</strong> Seluruh 6 referensi dalam modul <code>K-C04</code> (kebijakan integritas akademik, panduan verifikasi DOI Crossref/Google Scholar, dan literatur <em>AI-mediated communication</em>) dibuka langsung oleh manusia dan diverifikasi keaktifannya per 2 Desember 2026.</li>
-<li><strong>Alat &amp; tujuan AI:</strong> LLM digunakan terbatas pada tahap awal untuk menghasilkan <strong>1 paragraf bahan uji <em>dummy</em></strong> yang sengaja disisipi sitasi fiktif guna mengetes ketajaman <em>checklist</em> saat uji pengguna (<code>T1–T3</code>), serta untuk memeriksa konsistensi ejaan Bahasa Indonesia.</li>
-<li><strong>Keluaran dipakai vs.&nbsp;ditolak:</strong> Paragraf <em>dummy</em> uji dipakai setelah diperiksa manusia; saran AI untuk memakai metrik skor numerik otomatis “kepercayaan sumber 0–100%” <strong>ditolak</strong> karena AI tidak dapat menilai validitas sumber secara otoritatif—penilaian akhir tetap wajib berada pada verifikasi manusia.</li>
-<li><strong>Privasi &amp; keterbatasan:</strong> Seluruh identitas responden <em>discovery</em> (<code>U1–U4</code>) dan peserta uji (<code>T1–T3</code>) disamarkan; tidak ada data pribadi atau materi berhak cipta tanpa izin yang dipublikasikan.</li>
+<li><strong>Sumber yang diperiksa:</strong> Wickham (2014) <em>Tidy Data</em>, Rahm &amp; Do (2000) <em>Data Cleaning: Problems and Current Approaches</em>, dokumentasi resmi pandas, dan Python Language Reference untuk <code>assert</code>.</li>
+<li><strong>Alat dan tujuan AI:</strong> Asisten AI dipakai untuk membantu menyusun kerangka penjelasan modul, merapikan tabel, menjalankan ulang kode verifikasi pada dataset, dan memandu langkah Git/GitHub.</li>
+<li><strong>Keluaran dipakai vs.&nbsp;ditolak:</strong> Angka dari AI hanya dipakai setelah dicocokkan dengan eksekusi notebook. Untuk revisi Soal 1, opsi menambah <code>drop_duplicates(subset=["NIM"])</code> tidak dipakai karena hasilnya tidak bisa dipastikan tanpa eksekusi ulang. Semua commit, push, dan pengajuan PR saya lakukan sendiri. Saya tidak memberi AI izin untuk melakukan push ke repo.</li>
+<li><strong>Privasi dan keterbatasan:</strong> Dataset seluruhnya sintetis (<code>NIM</code> fiktif <code>18229001</code>–<code>18229142</code>); tidak ada data pribadi mahasiswa nyata. Identitas responden uji pengguna disamarkan menggunakan kode anonim.</li>
 </ul>
 
 

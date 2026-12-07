@@ -274,9 +274,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#struktur-penyajian-showcase-berbasis-taida" id="toc-struktur-penyajian-showcase-berbasis-taida" class="nav-link active" data-scroll-target="#struktur-penyajian-showcase-berbasis-taida">Struktur Penyajian Showcase (Berbasis TAIDA)</a></li>
-  <li><a href="#peran-triune-ii-ci-dan-ai-dalam-proyek" id="toc-peran-triune-ii-ci-dan-ai-dalam-proyek" class="nav-link" data-scroll-target="#peran-triune-ii-ci-dan-ai-dalam-proyek">Peran Triune (II, CI, dan AI) dalam Proyek</a></li>
-  <li><a href="#dampak-keterbatasan-dan-catatan-tanya-jawab-showcase" id="toc-dampak-keterbatasan-dan-catatan-tanya-jawab-showcase" class="nav-link" data-scroll-target="#dampak-keterbatasan-dan-catatan-tanya-jawab-showcase">Dampak, Keterbatasan, dan Catatan Tanya Jawab Showcase</a></li>
+  <li><a href="#struktur-penyajian-showcase-berbasis-taida" id="toc-struktur-penyajian-showcase-berbasis-taida" class="nav-link active" data-scroll-target="#struktur-penyajian-showcase-berbasis-taida">Struktur penyajian showcase (berbasis TAIDA)</a></li>
+  <li><a href="#peran-triune-ii-ci-dan-ai-dalam-proyek" id="toc-peran-triune-ii-ci-dan-ai-dalam-proyek" class="nav-link" data-scroll-target="#peran-triune-ii-ci-dan-ai-dalam-proyek">Peran Triune (II, CI, dan AI) dalam proyek</a></li>
+  <li><a href="#dampak-keterbatasan-dan-catatan-tanya-jawab-showcase" id="toc-dampak-keterbatasan-dan-catatan-tanya-jawab-showcase" class="nav-link" data-scroll-target="#dampak-keterbatasan-dan-catatan-tanya-jawab-showcase">Dampak, keterbatasan, dan catatan tanya jawab showcase</a></li>
   </ul>
 </nav>
     </div>
@@ -303,9 +303,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> Modul <code>K-C04</code> pada katalog Triune (<code>https://github.com/kipp-triune/academic-commons</code> — PR <code>#67</code>) · Slide &amp; skrip demo showcase 5 menit tersimpan pada repositori tim &amp; portfolio (<code>portfolio/UAS/bukti/</code>).</p>
+<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> Modul <code>K-C01</code> di repo resmi (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/19">PR #19</a>) · <a href="bukti/slide-taida.pdf">Slide TAIDA (PDF)</a> · <a href="bukti/slide-taida.pptx">versi PowerPoint</a> · <a href="../../portfolio/UAS/paper-taida.html">Paper TAIDA</a></p>
 <section id="struktur-penyajian-showcase-berbasis-taida" class="level2">
-<h2 class="anchored" data-anchor-id="struktur-penyajian-showcase-berbasis-taida">Struktur Penyajian Showcase (Berbasis TAIDA)</h2>
+<h2 class="anchored" data-anchor-id="struktur-penyajian-showcase-berbasis-taida">Struktur penyajian showcase (berbasis TAIDA)</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -315,59 +315,60 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Tahap TAIDA</th>
-<th>Penyajian dalam Showcase (5 Menit)</th>
-<th>Peran Pembawa</th>
+<th>Isi yang disajikan</th>
+<th>Bukti di slide</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Target</strong></td>
-<td>Mahasiswa lintas prodi dan tim lain yang sedang menyusun karya ilmiah berbantuan AI.</td>
-<td>Ragawa (<code>18225037</code>)</td>
+<td>Mahasiswa S1 yang mengolah data akademik dengan bantuan AI, bekerja dekat tenggat, dan tetap ingin memakai AI.</td>
+<td>Slide 3</td>
 </tr>
 <tr class="even">
 <td><strong>Attention</strong></td>
-<td>Menampilkan 1 contoh nyata paragraf esai rapi yang ternyata memuat <strong>DOI fiktif</strong> (berdasarkan temuan <em>discovery</em> bahwa 3 dari 4 mahasiswa pernah terjebak referensi halusinasi AI).</td>
-<td>Ragawa (<code>18225037</code>)</td>
+<td>Skrip pembersihan tiga baris yang jalan tanpa error tetapi membuang 44 dari 142 mahasiswa unik (31%) dan meloloskan IPK 4.78 serta kehadiran 122%. Ditambah kejadian nyata: angka 98 di Soal 1 K-C01 ternyata 103 saat dijalankan reviewer Tim 08.</td>
+<td>Slide 4–5</td>
 </tr>
 <tr class="odd">
 <td><strong>Interest</strong></td>
-<td>Mendemonstrasikan langsung <em>Quick-Check Card</em> 3-Langkah (<em>Cek Sumber Primer → Cek Kutipan → Catat di Log Audit</em>) secara <em>live</em> selama 90 detik pada paragraf tersebut.</td>
-<td>Rekan B (<code>18225039</code>)</td>
+<td>Tiga titik periksa: profil data sebelum membersihkan, urutan pembersihan yang tidak merusak, dan <code>assert</code> batas domain sesudahnya.</td>
+<td>Slide 6–7</td>
 </tr>
 <tr class="even">
 <td><strong>Desire</strong></td>
-<td>Memperlihatkan hasil uji pengguna (<code>T1–T3</code>): 3 dari 3 pengguna menemukan sitasi fiktif dalam rata-rata 6 menit 20 detik, serta menunjukkan revisi penambahan <em>baris contoh terisi</em> dan blok <em>Zona Larangan Unggah</em> hasil <em>peer review</em> Tim 07.</td>
-<td>Ragawa (<code>18225037</code>)</td>
+<td>Perbandingan hasil: 142 vs 98 mahasiswa dipertahankan, 0 vs 8 nilai mustahil, std IPK 0.374 vs 0.573, beserta harganya (imputasi median wajib dilaporkan).</td>
+<td>Slide 8</td>
 </tr>
 <tr class="odd">
 <td><strong>Action</strong></td>
-<td>Membagikan tautan langsung halaman katalog <code>K-C04</code> agar audiens dapat langsung menyalin tabel Log Audit AI untuk tugas akhir semester ini, sambil menyatakan batas modul secara jujur.</td>
-<td>Rekan C (<code>18225041</code>)</td>
+<td>Langkah minimum: dua baris <code>assert</code> dan catatan jumlah baris sebelum–sesudah di tugas olah data berikutnya.</td>
+<td>Slide 9</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="peran-triune-ii-ci-dan-ai-dalam-proyek" class="level2">
-<h2 class="anchored" data-anchor-id="peran-triune-ii-ci-dan-ai-dalam-proyek">Peran Triune (II, CI, dan AI) dalam Proyek</h2>
+<h2 class="anchored" data-anchor-id="peran-triune-ii-ci-dan-ai-dalam-proyek">Peran Triune (II, CI, dan AI) dalam proyek</h2>
 <ul>
-<li><strong>Individual Intelligence (II):</strong> Keputusan desain memangkas panduan menjadi 1 halaman <em>Quick-Check Card</em>, pemetaan batas privasi/otoritas, dan verifikasi langsung setiap DOI/sumber primer dilakukan secara sadar oleh masing-masing anggota.</li>
-<li><strong>Collective Intelligence (CI):</strong> Kualitas modul melonjak bukan dari kerja satu orang, melainkan dari sintesis 4 wawancara <em>discovery</em>, kritik tajam <em>peer review</em> Tim 07 (yang memunculkan blok <em>Zona Larangan Unggah</em>), dan temuan nyata uji pengguna <code>T3</code> (yang memunculkan baris contoh terisi).</li>
-<li><strong>Artificial Intelligence (AI):</strong> Dibatasi secara proporsional sebagai generator bahan uji <em>dummy</em> dan pemeriksa ejaan—bukan penentu kebenaran sitasi atau penulis utama modul.</li>
+<li><strong>Individual Intelligence (II):</strong> Saya memutuskan isi modul, batas domain (IPK 0–4, kehadiran 0–100), dan cara merevisi Soal 1, serta melakukan sendiri setiap commit dan PR.</li>
+<li><strong>Collective Intelligence (CI):</strong> Kesalahan 98 → 103 ditemukan reviewer Tim 08, bukan oleh penulis. Ketiga modul Tim 07 memakai satu dataset dan notebook yang sama sehingga angkanya saling cocok, dan C-C01 menyatukannya dengan artefak Tim 08.</li>
+<li><strong>Artificial Intelligence (AI):</strong> Membantu menyusun draf, menjalankan ulang kode verifikasi, dan memandu langkah Git. Angka dari AI hanya dipakai setelah dicocokkan dengan hasil eksekusi.</li>
 </ul>
 </section>
 <section id="dampak-keterbatasan-dan-catatan-tanya-jawab-showcase" class="level2">
-<h2 class="anchored" data-anchor-id="dampak-keterbatasan-dan-catatan-tanya-jawab-showcase">Dampak, Keterbatasan, dan Catatan Tanya Jawab Showcase</h2>
+<h2 class="anchored" data-anchor-id="dampak-keterbatasan-dan-catatan-tanya-jawab-showcase">Dampak, keterbatasan, dan catatan tanya jawab showcase</h2>
 <ul>
-<li><strong>Dampak teramati:</strong> 2 tim lain menyatakan langsung mengadopsi format <em>Log Audit AI</em> (kolom Diterima/Diubah/Ditolak) dari modul <code>K-C04</code> untuk melengkapi deklarasi AI pada artefak mereka sendiri.</li>
-<li><strong>Keterbatasan yang diakui:</strong> Modul baru diuji pada 3 mahasiswa rumpun TI/STI dengan teks pendek; efektivitasnya pada naskah panjang (&gt; 20 halaman) atau bidang non-teknis (hukum/kedokteran) belum teruji dan memerlukan adaptasi kriteria sumber.</li>
-<li><strong>Pertanyaan &amp; saran audiens saat Showcase:</strong>
-<ol type="1">
-<li><em>Pertanyaan (Tim 05):</em> “Apakah 6 menit per paragraf tidak terlalu lama kalau mahasiswa harus mengecek makalah 10 halaman?”<br>
-<em>Jawaban &amp; tindak lanjut:</em> Saya menjelaskan bahwa waktu 6 menit tersebut adalah waktu <em>pertama kali</em> pengguna baru belajar memakai <em>checklist</em> sekaligus menemukan sitasi fiktif; pada praktiknya, verifikasi difokuskan pada <strong>daftar pustaka &amp; klaim angka kunci</strong> (bukan setiap kalimat deskriptif). Sebagai tindak lanjut, kami menambahkan 1 tips <em>“Prioritaskan cek DOI &amp; klaim angka dulu”</em> pada bagian akhir modul.</li>
-<li><em>Saran (Tim 07):</em> “Sebaiknya sediakan versi Markdown siap salin (<em>code block</em>) untuk tabel Log Audit AI agar mahasiswa tidak perlu mengetik ulang tabelnya.”<br>
-<em>Tindak lanjut:</em> Ditambahkan blok kode Markdown siap salin pada pembaruan minor pasca-<em>showcase</em>.</li>
-</ol></li>
+<li><strong>Dampak teramati:</strong> Modul <code>K-C01</code> telah disetujui (<em>approved</em>) oleh reviewer Tim 08 dan masuk ke branch <code>main</code> repo resmi sebagai rujukan belajar lintas tim. Studi kasus nyata temuan <code>98 → 103</code> pada Soal 1 juga menjadi bukti konkret yang langsung dipahami audiens bahwa kode tanpa error belum tentu benar secara logika data.</li>
+<li><strong>Keterbatasan yang diakui:</strong> Semua angka berasal dari dataset sintetis (<code>seed=42</code>), sehingga menunjukkan mekanisme masalah, bukan seberapa sering terjadi pada mahasiswa sungguhan. Uji pengguna di luar Tim 07 <strong>sudah</strong> dilakukan dalam skala kecil (2 responden), sehingga belum mewakili variasi seluruh latar belakang mahasiswa.</li>
+<li><strong>Pertanyaan dan saran audiens saat showcase:</strong>
+<ul>
+<li><strong>Pertanyaan 1:</strong> <em>Kapan sebaiknya nilai kosong diisi dengan imputasi median dibandingkan langsung dihapus dengan <code>dropna()</code>?</em><br>
+<strong>Jawaban:</strong> Jika jumlah baris yang hilang cukup besar (seperti 31% pada contoh kasus) dan variabelnya penting, imputasi median lebih aman agar sampel tidak bias, dengan syarat langkah imputasi wajib dilaporkan secara transparan.</li>
+<li><strong>Pertanyaan 2:</strong> <em>Apakah penambahan <code>assert</code> tidak memperlambat pengerjaan tugas yang mepet tenggat?</em><br>
+<strong>Jawaban:</strong> Cukup tambahkan dua baris <code>assert</code> untuk batas domain utama (misalnya IPK <code>0–4</code> dan kehadiran <code>0–100</code>) dan cetak jumlah baris sebelum–sesudah; waktunya kurang dari satu menit tetapi langsung menangkap anomali besar.</li>
+<li><strong>Tindak lanjut:</strong> Saran untuk menambahkan contoh potongan kode <code>assert</code> siap pakai sudah terakomodasi di bagian <em>Action</em> (Slide 9) dan modul <code>K-C01</code>.</li>
+</ul></li>
 </ul>
 
 
