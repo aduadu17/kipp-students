@@ -13,118 +13,136 @@ format:
 
 ## Abstrak {.unnumbered}
 
-Makalah konseptual ini membahas integrasi komunikasi interpersonal sebagai proses edukasi Attitude, Knowledge, dan Skill (ASK) serta pengembangan kapasitas internal Perception, Attitude, Skill, dan Knowledge (PASK). Asesmen percakapan KIPP 2026 diuji melalui lima sesi simulasi yang mencakup tiga kasus utama: memimpin diri untuk terus belajar (Kasus 1), menyelaraskan persahabatan dan profesionalitas (Kasus 2a/2b), serta menawarkan solusi teknologi informasi dan AI kepada customer (Kasus 3a/3b). Melalui pemetaan evaluasi SWOT-like subjektif dan platform strategi TAIDA (Target, Attention, Interest, Desire, Action), komunikator mengarahkan respons dinamis dari tingkat refleks-reaktif menuju responsif-apresiatif. Preferensi kognitif Myers-Briggs Type Indicator (MBTI) dimanfaatkan sebagai instrumen navigasi empati untuk memilih pintu masuk komunikasi yang presisi sesuai temperamen sasaran (NT, NF, SJ, SP). Keberhasilan komunikasi diukur secara holistik berdasarkan enam dimensi penilaian, kualitas diagnosis profil, keluwesan adaptasi, dan keberlanjutan refleksi diri.
+Makalah konseptual ini membahas integrasi komunikasi interpersonal sebagai proses edukasi *Attitude, Knowledge,* dan *Skill* (ASK) serta pengembangan kapasitas internal *Perception, Attitude, Skill,* dan *Knowledge* (PASK). Kerangka tersebut diuji secara konseptual dan reflektif melalui lima sesi simulasi KIPP 2026 yang mencakup tiga kasus: memimpin diri untuk terus belajar (Kasus 1), menyelaraskan persahabatan dan profesionalitas (Kasus 2a/2b), serta menawarkan solusi teknologi informasi dan AI kepada pelanggan (Kasus 3a/3b). Melalui pemetaan evaluasi *SWOT-like* subjektif dan strategi pesan TAIDA (*Target, Attention, Interest, Desire, Action*), komunikator mengarahkan respons dari pola refleks-reaktif menuju responsif-apresiatif. Preferensi *Myers-Briggs Type Indicator* (MBTI) ditempatkan secara proporsional sebagai hipotesis awal untuk memilih pintu masuk komunikasi yang perlu divalidasi lewat respons aktual, bukan sebagai label deterministik. Makalah ini juga menimbang batas inferensi bukti simulasi teks serta syarat transfer ke situasi nyata.
 
 **Kata kunci:** komunikasi interpersonal, edukasi ASK, pertumbuhan PASK, SWOT-like, TAIDA, MBTI, asesmen percakapan.
 
 ## Pendahuluan
 
-Komunikasi interpersonal sering kali mengalami kegagalan bukan karena kesalahan pesan, melainkan karena ketidaksesuaian cara penyampaian dengan kondisi internal penerima. Seseorang dapat menolak sebuah usulan logis bukan karena ketidakpahamannya, melainkan karena merasa terancam, kelelahan, atau kehilangan rasa aman. Oleh karena itu, kemampuan berkomunikasi secara efektif menuntut fleksibilitas dalam mengamati kondisi sasaran, mendiagnosis hambatan, dan menyesuaikan stimulus secara kontekstual.
+Komunikasi interpersonal sering gagal bukan semata karena isi pesannya keliru, melainkan karena cara penyampaiannya tidak selaras dengan kondisi internal penerima. Seseorang dapat menolak usulan yang logis bukan karena tidak memahami manfaatnya, melainkan karena merasa tidak aman, dibebani secara tidak adil, atau meragukan dasar bukti yang disampaikan. Kondisi ini sejalan dengan temuan Edmondson (1999) bahwa rasa aman psikologis (*psychological safety*) menentukan kesediaan seseorang untuk terbuka, bertanya, dan menerima koreksi.
 
-Mata kuliah Komunikasi Interpersonal dan Publik (KIPP-2026) menggunakan pendekatan portofolio berbasis simulasi untuk menguji keterampilan praktis mahasiswa. Melalui lima sesi ujian tengah semester (UTS)—`hasil_1`, `hasil_2a`, `hasil_2b`, `hasil_3a`, dan `hasil_3b`—mahasiswa dihadapkan pada skenario nyata yang menuntut navigasi emosi, diplomasi relasional, dan negosiasi teknis.
+Mata kuliah Komunikasi Interpersonal dan Publik (KIPP 2026) menggunakan pendekatan portofolio berbasis simulasi untuk melatih dan menguji kompetensi komunikasi mahasiswa. Melalui lima sesi ujian tengah semester (UTS)—`hasil_1`, `hasil_2a`, `hasil_2b`, `hasil_3a`, dan `hasil_3b`—mahasiswa menghadapi skenario yang menuntut pengelolaan dialog diri, negosiasi keadilan dalam persahabatan, hingga penawaran solusi TI/AI yang akuntabel.
 
 Makalah ini menjawab empat pertanyaan utama:
-1. Apa itu kategori personalitas MBTI dan apa pengaruhnya terhadap pola komunikasi efektif?
-2. Bagaimana cara efektif berkomunikasi dengan orang yang memiliki profil MBTI tertentu?
-3. Bagaimana mengenali kemungkinan preferensi MBTI melalui pola percakapan, beserta batas ketepatannya?
-4. Bagaimana stimulus/peristiwa ditafsirkan melalui SWOT-like dan PASK, serta bagaimana pendidikan membantu pertumbuhan PASK dan pilihan respons refleks, reaktif, responsif, atau apresiatif?
+1. Apa itu kategori personalitas MBTI, bagaimana pengaruhnya terhadap pola komunikasi efektif, dan apa batas ilmiahnya?
+2. Bagaimana cara efektif berkomunikasi dengan orang yang memiliki preferensi tertentu, termasuk pengecualian dan konsekuensinya?
+3. Bagaimana mengenali kemungkinan preferensi melalui pola percakapan beserta penjelasan alternatif dan pertanyaan validasinya?
+4. Bagaimana stimulus ditafsirkan melalui *SWOT-like* dan PASK, serta bagaimana pendidikan membantu pertumbuhan PASK dan pergeseran respons dari refleks/reaktif menuju responsif/apresiatif?
 
 ## Metode dan Kedudukan Kerangka
 
-Makalah ini menggunakan pendekatan kajian konseptual dan studi reflektif atas pelaksanaan simulasi percakapan interaktif. Kerangka pemikiran UEI (*User-Environment Interaction*) digunakan untuk menganalisis alur stimulus, status internal, dan respons.
+Makalah ini menggunakan pendekatan kajian konseptual yang dipadukan dengan refleksi atas bukti transkrip simulasi percakapan teks. Kerangka *User-Environment Interaction* (UEI) digunakan untuk memetakan alur stimulus eksternal, penyaringan internal, dan respons yang teramati.
 
-Definisi operasional kerangka yang digunakan meliputi:
-*   **ASK (Attitude, Knowledge, Skill):** Materi edukasi yang ditransmisikan melalui pesan komunikasi untuk mengubah sikap, pemahaman, dan keterampilan target.
-*   **PASK (Perception, Attitude, Skill, Knowledge):** Kapasitas internal komunikator maupun target yang menyaring stimulus incoming.
-*   **SWOT-like Subjektif:** Evaluasi kognitif terhadap *Strengths, Weaknesses, Opportunities,* dan *Threats* yang dirasakan oleh individu dalam situasi tertentu.
-*   **MBTI:** Parameter preferensi kognitif fiktif yang digunakan dalam simulasi untuk melatih adaptasi gaya komunikasi.
+Definisi operasional dan batas masing-masing kerangka:
+- **ASK (*Attitude, Knowledge, Skill*):** Muatan edukasi dalam pesan komunikasi yang bertujuan membangun sikap terbuka, memperjelas pemahaman/bukti, dan melatih langkah tindakan.
+- **PASK (*Perception, Attitude, Skill, Knowledge*):** Kapasitas internal komunikator dan target yang menyaring setiap stimulus masuk (*input*). Persepsi menjadi gerbang awal: keliru menafsirkan stimulus akan memicu sikap dan tindakan yang meleset.
+- ***SWOT-like* Subjektif:** Penilaian kognitif individu terhadap *Strengths, Weaknesses, Opportunities,* dan *Threats* dalam situasi tertentu. Bersifat subjektif sehingga harus diuji terhadap fakta, bukan dianggap kebenaran mutlak.
+- **MBTI:** Parameter preferensi kognitif yang digunakan dalam simulasi sebagai hipotesis awal gaya komunikasi, bukan alat ukur kemampuan atau vonis sifat permanen.
 
 ## Kategori MBTI dan Komunikasi Efektif
 
 ### Empat pasangan preferensi
 
-MBTI memetakan preferensi psikologis manusia ke dalam empat dikotomi biner yang menghasilkan 16 kombinasi tipe kepribadian.
+MBTI memetakan preferensi psikologis ke dalam empat dikotomi yang menghasilkan 16 kombinasi tipe. Dalam komunikasi, tiap pasangan menunjukkan kecenderungan proses, bukan batas kemampuan.
 
 | Pasangan | Pengertian preferensi | Implikasi yang mungkin bagi komunikasi | Batas/generalisasi yang dihindari |
 |---|---|---|---|
-| E/I | Pemusatan energi (Eksternal vs Internal) | Tipe E menyukai diskusi lisan; tipe I membutuhkan waktu refleksi sebelum merespons. | I bukan berarti pemalu; E bukan berarti tidak bisa mendengarkan. |
-| S/N | Pengolahan informasi (Konkret vs Abstrak) | Tipe S fokus pada data rinci dan fakta; tipe N fokus pada gambaran besar dan kemungkinan. | S bukan berarti kaku; N bukan berarti tidak praktis. |
-| T/F | Dasar keputusan (Logika vs Nilai) | Tipe T mengutamakan kriteria objektif; tipe F mengutamakan dampak emosional dan harmoni. | T bukan berarti dingin; F bukan berarti emosional tak beralasan. |
-| J/P | Pendekatan hidup (Terstruktur vs Adaptif) | Tipe J menyukai kepastian dan jadwal; tipe P menyukai fleksibilitas dan opsi terbuka. | J bukan berarti kaku mutlak; P bukan berarti pemalas. |
+| **E / I** | Arah pemusatan energi (Eksternal vs Internal) | Tipe E cenderung memproses gagasan sambil berdiskusi; tipe I cenderung butuh jeda refleksi sebelum menyepakati keputusan. | I bukan berarti pemalu atau antisosial; E bukan berarti tidak mampu mendengarkan. |
+| **S / N** | Cara mengolah informasi (Konkret vs Abstrak) | Tipe S fokus pada fakta rinci, prosedur, dan *baseline* nyata; tipe N fokus pada pola besar, prinsip, dan skenario jangka panjang. | S bukan berarti kaku terhadap perubahan; N bukan berarti mengabaikan detail praktis. |
+| **T / F** | Dasar pengambilan keputusan (Kriteria objektif vs Dampak relasional/nilai) | Tipe T mengutamakan konsistensi logika dan ukuran objektif; tipe F mengutamakan rasa aman, empati, dan dampak pada orang lain. | T bukan berarti dingin tanpa empati; F bukan berarti tidak rasional atau menolak data. |
+| **J / P** | Pendekatan pengelolaan kerja (Terstruktur vs Fleksibel) | Tipe J nyaman dengan tenggat, *checklist*, dan kepastian alur; tipe P nyaman dengan opsi terbuka dan penyesuaian bertahap. | J bukan berarti tertutup pada revisi; P bukan berarti tidak disiplin. |
 
 ### Implikasi dan batas ilmiah
 
-Komunikasi efektif tercapai ketika pesan dapat ditangkap sesuai maksud pengirim, memvalidasi emosi penerima, dan menghasilkan kesepakatan tindakan nyata. Preferensi MBTI berfungsi sebagai alat navigasi empati kognitif untuk memilih "pintu masuk" komunikasi, bukan instrumen psikometri baku untuk menghakimi kemampuan seseorang.
+Komunikasi efektif tercapai ketika pesan dipahami sesuai maksud, rasa aman terjaga, dugaan keliru terkoreksi, dan tindak lanjut disepakati secara realistis. Secara ilmiah, McCrae dan Costa (1989) menunjukkan bahwa dikotomi biner MBTI memiliki keterbatasan psikometris dibandingkan model sifat kontinu (*Five-Factor Model*), sehingga skor tipe tidak dapat memprediksi performa kerja maupun kompetensi komunikasi seseorang.
+
+Oleh karena itu, **kondisi berlaku** penggunaan MBTI dalam KIPP 2026 sangat terbatas: ia hanya dipakai sebagai hipotesis awal untuk memilih "pintu masuk" percakapan. **Pengecualian dan konsekuensinya**, jika komunikator langsung menyimpulkan kebutuhan lawan bicara hanya dari label MBTI tanpa memeriksa respons aktual, pesan berisiko meleset dan menimbulkan stereotip.
 
 ## Strategi Komunikasi untuk Profil Tertentu
 
-Penyesuaian gaya komunikasi dilakukan dengan mengonfirmasi kebutuhan penerima terlebih dahulu melalui pertanyaan validasi.
+Penyesuaian strategi harus selalu diawali verifikasi kebutuhan aktual penerima, lalu diuji kembali melalui responsnya.
 
 | Profil/preferensi | Kebutuhan yang perlu dikonfirmasi | Strategi dan contoh ungkapan | Cara memeriksa efektivitas |
 |---|---|---|---|
-| **NT (Analyst)** | Logika sistem, metrik efisiensi, otonomi. | "Mari kita bedah kalkulasi efisiensi dan ROI dari otomatisasi ini." | Target menanyakan detail data dan metrik teknis. |
-| **NF (Diplomat)** | Nilai kemanusiaan, rasa aman, empati. | "Bagaimana solusi ini bisa membantu meringankan beban kerja harian tim Anda?" | Target merasa didengar dan terbuka menyampaikan kekhawatiran. |
-| **SJ (Sentinel)** | Kejelasan struktur, rincian fakta, kepastian. | "Berikut adalah jadwal bertahap dan batas tanggung jawab operasionalnya." | Target meminta kepastian jadwal dan rincian prosedur. |
-| **SP (Explorer)** | Aksi pragmatis, fleksibilitas taktis, hasil cepat. | "Kita bisa langsung coba simulasi ringkasnya dalam waktu 5 menit." | Target antusias mencoba demonstrasi langsung. |
+| **NT (Analyst)** | Konsistensi logika, kejelasan batas klaim, otonomi kerja. | "Kita catat *baseline* aktual dulu dua hari, lalu bandingkan waktu bersih setelah dikurangi beban verifikasi." | Target menguji asumsi, menanyakan metrik, atau menyepakati syarat evaluasi. |
+| **NF (Diplomat)** | Rasa aman psikologis, keselarasan nilai, dampak pada tim. | "Bagaimana kita batasi alur awal agar staf tetap nyaman dan relasi dengan pembeli tidak terganggu?" | Target terbuka menyampaikan kekhawatiran terdalam dan ikut merancang batas aman. |
+| **SJ (Sentinel)** | Struktur bertahap, kepastian jadwal, prosedur cadangan (*fallback*). | "Kita uji di satu modul kecil selama 3 hari dengan *checklist* mutu; jika tidak sesuai, kita kembali ke alur lama." | Target menanyakan detail prosedur, penanggung jawab, atau jadwal tinjau. |
+| **SP (Explorer)** | Langkah praktis, fleksibilitas opsi, hasil cepat yang bisa dicoba. | "Kita pangkas input jadi 3 kolom inti dulu untuk dicoba besok, lalu kita ukur ulang hasilnya." | Target bersedia langsung menguji langkah kecil tersebut di lapangan. |
 
 ### Umpan balik dan konflik
 
-Penyampaian kritik atau penanganan konflik dilakukan dengan memisahkan identitas diri penerima dari masalah operasional. Gunakan metode *Situation-Behavior-Impact* (SBI) serta beri ruang konfirmasi agar diskusi tetap rasional dan konstruktif.
+Dalam konflik atau pemberian umpan balik, prinsip utamanya adalah memisahkan **identitas pribadi** dari **perilaku/masalah operasional**. Penggunaan pola *Situation–Behavior–Impact* (SBI) disertai ruang konfirmasi mencegah lawan bicara masuk ke mode defensif. Namun, **pengecualiannya**, ketika lawan bicara sedang berada di puncak tekanan emosional atau kelelahan, penyampaian umpan balik teknis secara langsung justru kontraproduktif—validasi emosi dan jeda harus didahulukan sebelum membahas solusi.
 
 ## Mengenali Preferensi melalui Percakapan
 
-| Pola percakapan | Hipotesis sementara | Penjelasan alternatif | Pertanyaan validasi |
+Pola percakapan tidak pernah memiliki satu arti tunggal. Setiap hipotesis sementara wajib disandingkan dengan penjelasan alternatif dan diuji lewat pertanyaan validasi.
+
+| Pola percakapan | Hipotesis sementara | Penjelasan alternatif (bukan soal tipe) | Pertanyaan validasi |
 |---|---|---|---|
-| Bicara cepat dan langsung merespons | Pemrosesan eksternal (Extraversion) | Antusiasme tinggi atau situasi mendesak | "Apakah Anda lebih nyaman mendiskusikan opsi ini secara lisan?" |
-| Mengambil jeda sebelum menjawab | Pemrosesan internal (Introversion) | Kelelahan atau memikirkan topik lain | "Apakah Anda membutuhkan waktu untuk mempelajari draf ini dahulu?" |
-| Menanyakan angka dan bukti historis | Orientasi konkret (Sensing) | Tuntutan standar operasional kerja | "Apakah contoh kasus nyata akan membantu pemahaman alur ini?" |
-| Menanyakan skenario masa depan | Orientasi abstrak (Intuition) | Peran strategis dalam organisasi | "Apakah kita perlu membahas gambaran umum proyek ini terlebih dahulu?" |
+| Langsung merespons cepat dan verbal | Pemrosesan eksternal (E) | Situasi mendesak, antusiasme sesaat, atau tekanan tenggat | "Apakah Anda lebih nyaman kita bahas langsung sekarang atau diringkas tertulis dulu?" |
+| Mengambil jeda panjang sebelum menjawab | Pemrosesan internal (I) | Kelelahan, koneksi lambat, ragu pada keamanan psikologis, atau sedang mengecek data | "Apakah Anda butuh waktu sebentar untuk mengecek datanya dulu sebelum kita sepakati?" |
+| Menanyakan angka *baseline* dan bukti historis | Orientasi konkret (S) | Tuntutan peran pengambil keputusan atau pengalaman buruk dengan janji berlebihan | "Metrik atau bukti lapangan apa yang paling Anda perlukan sebelum memutuskan uji coba?" |
+| Menanyakan dampak jangka panjang dan skenario besar | Orientasi abstrak (N) | Tanggung jawab strategis atau kekhawatiran risiko sistemik | "Apakah kita perlu memetakan dampak jangka panjangnya dulu sebelum masuk ke langkah harian?" |
 
 ## Stimulus, SWOT-like, dan PASK
 
 ### Definisi dan hubungan konsep
 
-Setiap peristiwa (stimulus) disaring oleh kapasitas PASK internal individu, yang kemudian membentuk penilaian SWOT-like subjektif.
+Setiap peristiwa (stimulus) tidak langsung menghasilkan respons, melainkan disaring terlebih dahulu oleh **PASK** individu. Persepsi yang terbentuk melahirkan penilaian ***SWOT-like* subjektif**, yang kemudian menentukan apakah individu merasa aman atau terancam.
 
 | Unsur SWOT-like | Tafsir terhadap stimulus | Hubungan dengan PASK | Bukti/pertanyaan pemeriksaan |
 |---|---|---|---|
-| Strengths | Sumber daya & kemampuan yang dimiliki | Kapasitas Skill dan Knowledge yang tinggi | "Kemampuan apa yang bisa kita optimalkan?" |
-| Weaknesses | Keterbatasan internal yang dirasakan | Keterbatasan Skill atau Knowledge | "Bagian mana yang masih membutuhkan pendampingan?" |
-| Opportunities | Peluang keuntungan dari situasi | Keterbukaan Attitude & Persepsi positif | "Manfaat apa yang bisa kita dapatkan?" |
-| Threats | Risiko atau ancaman yang ditakuti | Persepsi ancaman dipicu oleh kurangnya rasa aman | "Risiko apa yang paling perlu kita mitigasi?" |
+| **Strengths** | Sumber daya dan kapasitas yang dirasa memadai | *Skill* dan *Knowledge* yang sudah teruji | "Bagian mana dari alur saat ini yang sudah berjalan baik dan perlu dipertahankan?" |
+| **Weaknesses** | Keterbatasan internal yang dirasa menghambat | Kesenjangan *Skill* atau *Knowledge* tertentu | "Hambatan teknis atau waktu apa yang paling terasa saat ini?" |
+| **Opportunities** | Peluang perbaikan yang dinilai layak dicoba | *Perception* realistis dan *Attitude* terbuka | "Jika risiko terkendali, manfaat kecil apa yang paling berguna untuk diuji dulu?" |
+| **Threats** | Risiko kerugian, beban tak adil, atau hilangnya kendali | *Perception* ancaman yang memicu sikap defensif | "Risiko terburuk apa yang perlu kita pasang batas hentinya sebelum mulai?" |
 
 ### Bentuk respons
 
-| Bentuk | Definisi operasional | Contoh | Kapan tepat/tidak tepat |
+Mengacu pada regulasi emosi Gross (1998), jeda kognitif dan penilaian ulang (*reappraisal*) memungkinkan seseorang bergeser dari reaksi otomatis menuju respons yang terarah.
+
+| Bentuk | Definisi operasional | Contoh dalam konteks KIPP | Kapan tepat / tidak tepat |
 |---|---|---|---|
-| Refleks | Reaksi otomatis tanpa jeda berpikir | Terkejut atau panik saat ada instruksi mendadak | Tepat saat bahaya fisik; tidak tepat saat negosiasi. |
-| Reaktif | Membalas berdasarkan dorongan emosional | Membela diri secara defensif saat dikritik | Kurang tepat karena memicu konflik berkepanjangan. |
-| Responsif | Mengolah fakta dan memilih tindakan rasional | Menyajikan data perbandingan sebelum merespons | Sangat tepat untuk penyelesaian masalah profesional. |
-| Apresiatif | Memvalidasi emosi lawan bicara dan memfasilitasi solusi | Mengakui kebaikan rekan sebelum menegakkan batas | Sangat tepat untuk membangun relasi jangka panjang. |
+| **Refleks** | Reaksi otomatis tanpa jeda pengolahan sadar | Langsung membuka notifikasi HP saat bunyi di tengah *deep work* | Tepat untuk bahaya fisik; tidak tepat saat menjaga fokus atau bernegosiasi. |
+| **Reaktif** | Membalas berdasarkan dorongan emosi/defensif tanpa cek fakta | Menuduh rekan malas saat draf telat tanpa menanyakan beban kerjanya | Tidak tepat karena memperkeruh konflik dan menutup peluang validasi data. |
+| **Responsif** | Mengolah fakta, mengoreksi dugaan, dan memilih langkah rasional | Menggali *baseline* operasional dulu sebelum menawarkan *pilot* 7 hari | Tepat untuk pemecahan masalah profesional dan negosiasi berbasis bukti. |
+| **Apresiatif** | Memvalidasi kebutuhan/kepedulian lawan bicara sambil menegakkan batas yang adil | Mengakui kontribusi tak tercatat rekan (*invisible labor*) sebelum mengunci ruang lingkup variabel utama | Tepat untuk membangun kepercayaan jangka panjang dan menjaga relasi di bawah tekanan. |
 
 ## Pendidikan untuk Menumbuhkan PASK
 
-| Dimensi | Kebutuhan awal | Intervensi/kegiatan | Penyesuaian preferensi | Bukti pertumbuhan |
+Komunikasi interpersonal berfungsi sebagai pendidikan ketika pesan tidak sekadar memaksa kepatuhan, melainkan menumbuhkan keempat unsur PASK secara bertahap.
+
+| Dimensi PASK | Kebutuhan awal | Intervensi/kegiatan edukatif | Penyesuaian konteks/preferensi | Bukti pertumbuhan (bukan sekadar klaim) |
 |---|---|---|---|---|
-| Persepsi | Memisahkan fakta dan asumsi | Analisis kasus dari berbagai sudut pandang | Menyediakan data objektif bagi tipe S/T | Mampu merevisi tafsir awal berdasarkan bukti |
-| Sikap | Terbuka pada koreksi dan tanggung jawab | Refleksi nilai dan simulasi negosiasi | Validasi emosi bagi tipe F/NF | Mengakui kesalahan tanpa sikap defensif |
-| Keterampilan | Melakukan komunikasi asertif | Role-play percakapan bertekanan tinggi | Latihan langsung bagi tipe SP/E | Mampu menyepakati solusi tanpa konflik |
-| Pengetahuan | Memahami alur dan konsekuensi | Pembahasan teori dan pemodelan sistem | Penyajian konsep terstruktur bagi tipe NT/J | Mampu menjelaskan alasan rasional di balik solusi |
+| **Perception** | Memisahkan fakta dari asumsi/kecemasan | Uji dugaan melalui pertanyaan *discovery* dan cek respons batin | Sajikan data objektif untuk konteks analitis; validasi rasa aman untuk konteks sensitif | Mampu menyatakan dugaan awal yang keliru dan merevisinya berdasarkan respons aktual |
+| **Attitude** | Terbuka pada koreksi dan menghormati batas | Refleksi pasca-episode dan pembiasaan hak berhenti/menolak | Hindari label menghakimi; akui kontribusi lawan bicara terlebih dahulu | Defensivitas menurun dan bersedia menerima masukan tanpa menyerang balik |
+| **Skill** | Menjalankan komunikasi asertif dan adaptif | Simulasi percakapan bertekanan dengan uji ulang hambatan baru | Latihan langkah konkret dan *fallback* operasional | Mampu memodifikasi pesan saat muncul kendala baru (mis. batas waktu atau formulir panjang) |
+| **Knowledge** | Memahami mekanisme kerja, batas klaim, dan risiko | Pemetaan prinsip TAIDA, *baseline*, dan kriteria henti | Strukturkan penjelasan sesuai tingkat literasi teknis audiens | Mampu menjelaskan alasan keputusan beserta batas dan konsekuensinya |
 
-## Contoh Integratif
+## Contoh Integratif dan Perbandingan Konteks
 
-Dalam Sesi 3b, target (Pak Bambang, ESTJ) merespons penawaran AI dengan nada skeptis dan menanyakan jaminan agar data tidak semrawut (U001).
-1.  **Diagnosis:** Pak Bambang mengevaluasi situasi sebagai *Threat* (risiko data acak). Filter PASK-nya menuntut kepastian efisiensi (*Knowledge*) dan kontrol (*Skill*).
-2.  **Strategi:** Ragawa memberikan validasi (*Attitude*), menyajikan data konversi efisiensi waktu dari 15 menit ke <1 menit (U002), dan menghitung penghematan 20 jam kerja/minggu (U004).
-3.  **Hasil:** Pak Bambang menyetujui uji coba 7 hari dengan syarat pengiriman laporan evaluasi harian jam 17.00 WIB (U007). Respons bergeser dari reaktif menjadi responsif-apresiatif.
+### Penerapan pada Sesi 3b (Target: Pak Bambang)
+
+Pada Sesi 3b (`hasil_3b_18225037.qmd`), Pak Bambang membuka percakapan dengan nada skeptis dan langsung menanyakan penghematan biaya serta jaminan agar data pesanan tidak makin semrawut (U001).
+
+1. **Diagnosis PASK & *SWOT-like*:** Pak Bambang menafsirkan teknologi baru sebagai *Threat* (risiko data acak dan janji kosong). Filter PASK-nya menuntut kejelasan bukti (*Knowledge*) dan kendali risiko (*Skill*).
+2. **Strategi TAIDA & Koreksi Batas Klaim:** Alih-alih langsung melontarkan janji tanpa dasar, komunikator memvalidasi fokus bisnisnya, mengakui belum bisa menjanjikan angka sebelum ada *baseline*, lalu melakukan *discovery* hingga diperoleh data awal 45–55 pesanan/hari dengan durasi rekap 10–15 menit per gelombang (U002–U003). Komunikator kemudian memisahkan waktu hemat bersih setelah dikurangi beban verifikasi staf, menetapkan konfirmasi manusia, *fallback* manual, dan kriteria henti bila tingkat salah baca >5% (U004–U006).
+3. **Hasil & Adaptasi Uji Ulang:** Pak Bambang menyetujui *pilot* 7 hari dengan laporan evaluasi harian pukul 17.00 (U007). Saat muncul kendala baru di hari ke-2 berupa formulir kasir yang terlalu panjang (U008), komunikator memangkas input wajib ke 3 kolom inti + tempel teks/foto chat asli—secara sadar menolak AI mengarang alamat otomatis agar tidak salah kirim—dan menjadwalkan ukur ulang di hari ke-3 (U009–U010).
+
+### Perbandingan dengan Konteks Berbeda (Sesi 3a: Pak Ali)
+
+Strategi *bottom-line first* yang efektif pada Pak Bambang **tidak dapat disalin mentah-mentah** ke Pak Ali pada Sesi 3a (`hasil_3a_18225037.qmd`). Pada Pak Ali, ancaman (*Threat*) utamanya bukan sekadar efisiensi biaya, melainkan kecemasan staf non-teknis dan ketakutan rusaknya relasi dengan pembeli. Jika komunikator langsung membombardir Pak Ali dengan metrik *error* dan perhitungan ROI sebelum memvalidasi kenyamanan staf serta menawarkan format demo observasi dengan data fiktif, penolakan justru akan menguat. Perbandingan ini menegaskan bahwa efektivitas prinsip komunikasi selalu bergantung pada diagnosis konteks aktual, bukan hafalan skrip tunggal.
 
 ## Pembahasan dan Keterbatasan
 
-Integrasi kerangka MBTI, TAIDA, ASK, dan PASK terbukti efektif mengarahkan alur percakapan simulasi menuju kesepakatan rasional. Keterbatasan utama pendekatan ini adalah reliance pada parameter karakter fiktif dalam simulasi, sehingga penerapan pada dunia nyata memerlukan pengamatan empiris yang lebih mendalam terhadap dinamika emosi manusia yang sebenarnya.
+Integrasi kerangka PASK, *SWOT-like*, TAIDA, dan hipotesis preferensi MBTI membantu menjaga alur percakapan tetap terarah dari validasi menuju kesepakatan yang akuntabel. Meski demikian, terdapat tiga batas bukti yang perlu ditimbang secara jujur:
+1. **Batas simulasi teks:** Respons tokoh AI dalam simulasi tidak otomatis membuktikan perubahan perilaku, kebiasaan 14 hari, atau keberhasilan implementasi sistem di lapangan nyata.
+2. **Batas modalitas:** Simulasi teks tidak mengukur aspek komunikasi lisan dan nonverbal seperti intonasi suara, jeda bicara, ekspresi wajah, maupun ketahanan merespons spontan di depan audiens langsung.
+3. **Batas instrumen MBTI:** Profil MBTI dalam skenario bersifat fiktif dan hanya berfungsi sebagai latihan navigasi awal; pada interaksi nyata, komunikator tetap harus bertumpu pada observasi perilaku dan verifikasi langsung.
 
 ## Kesimpulan
 
-Komunikasi interpersonal yang efektif merupakan hasil dari diagnosis profil kognitif yang cermat, validasi emosi yang tulus, dan penyampaian edukasi ASK yang presisi. Penggunaan kerangka TAIDA serta pemahaman preferensi MBTI membantu komunikator bertransformasi dari tingkat respons reaktif menuju responsif-apresiatif, yang pada akhirnya menghasilkan kesepakatan kerja sama yang produktif dan saling menguntungkan.
+Komunikasi interpersonal yang efektif bekerja sebagai proses edukasi ASK yang menumbuhkan PASK kedua belah pihak. Keberhasilannya tidak ditentukan oleh kecanggihan istilah atau label kepribadian, melainkan oleh ketepatan memvalidasi dugaan awal, kejujuran menjaga batas klaim, keluwesan beradaptasi saat hambatan berubah, serta kesadaran atas batas konteks dan bukti. Melalui jeda reflektif dan penyesuaian strategi yang tepat, respons komunikasi dapat bergeser dari pola refleks-reaktif menuju responsif-apresiatif yang produktif dan dapat dipertanggungjawabkan.
 
 ## Daftar Pustaka {.unnumbered}
 
@@ -132,7 +150,7 @@ Edmondson, A. (1999). Psychological safety and learning behavior in work teams. 
 
 Gross, J. J. (1998). Antecedent- and response-focused emotion regulation: Divergent consequences for experience, expression, and physiology. *Journal of Personality and Social Psychology, 74*(1), 224–237. [https://doi.org/10.1037/0022-3514.74.1.224](https://doi.org/10.1037/0022-3514.74.1.224).
 
-Langis, A. Z. R. (2026). *Personalitas Myers-Briggs Type Indicator (MBTI), Komunikasi Efektif, dan Pertumbuhan PASK*. Kajian Konseptual KIPP, Bandung.
+Langi, A. Z. R. (2026). *Personalitas Myers-Briggs Type Indicator (MBTI), Komunikasi Efektif, dan Pertumbuhan PASK*. Kajian Konseptual KIPP, Bandung.
 
 McCrae, R. R., & Costa, P. T., Jr. (1989). Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality. *Journal of Personality, 57*(1), 17–40. [https://doi.org/10.1111/j.1467-6494.1989.tb00759.x](https://doi.org/10.1111/j.1467-6494.1989.tb00759.x).
 

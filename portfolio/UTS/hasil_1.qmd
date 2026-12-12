@@ -26,7 +26,7 @@ execute:
 | Versi bank/paket | Bank 2.0; paket 2.0 |
 | Sumber penugasan | kasus_1_18225037.zip / PENUGASAN.md |
 | Modalitas | Teks |
-| Konteks nyata/fiktif | Nyata (Refleksi diri dan rencana pengembangan kemampuan manajemen fokus) |
+| Konteks nyata/fiktif | Nyata (Refleksi diri, dialog internal, dan simulasi pembanding manajemen fokus) |
 | Kelengkapan transkrip | Lengkap (12 pasangan giliran komunikasi) |
 | Nama laporan menurut paket | hasil_1_18225037.qmd |
 | Konfirmasi identitas/ringkasan | U001–U012 |
@@ -35,36 +35,36 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-**Brief Kasus:** Memilih satu kemampuan inti yang ingin dikembangkan agar bermanfaat dalam perkuliahan dan karier, serta menganalisis cara memimpin diri sendiri saat menghadapi hambatan belajar dan gangguan fokus.
+**Brief Kasus:** Memilih satu kemampuan inti yang ingin dikembangkan agar bermanfaat dalam perkuliahan dan karier, serta menganalisis cara memimpin diri sendiri saat menghadapi hambatan belajar, konflik prioritas, dan gangguan fokus.
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Menyusun prototipe sistem manajemen waktu belajar mandiri dan meningkatkan fokus pengerjaan tugas tanpa terdistraksi dalam 14 hari ke depan. |
-| Keadaan awal | Sering mengalami distraksi dari komitmen luar dan kesulitan memprioritaskan tugas saat beban kerja meningkat. |
-| Indikator keberhasilan | Berhasil membatasi waktu belajar fokus (*deep work*) minimal 2 jam per hari tanpa membuka media sosial/obrolan non-akademik, serta menyelesaikan draf tugas tepat waktu. |
-| Batas dan pilihan target | Menghormati ritme kerja pribadi tanpa memaksakan standar ekstrem yang memicu *burnout*. |
+| Tujuan komunikasi/tindakan | Menyusun dan menguji prototipe manajemen fokus belajar (*deep work*) untuk proyek pemrograman sekaligus mengelola konflik prioritas dengan tanggung jawab organisasi dalam 14 hari ke depan. |
+| Keadaan awal | Sering terdistraksi notifikasi organisasi karena muncul rasa bersalah jika tidak langsung merespons, sehingga pengerjaan kode terpecah dan menumpuk mendekati tenggat. |
+| Indikator keberhasilan | Menjalankan blok *deep work* minimal 2 jam per hari (atau alternatif 2×45 menit saat beban puncak) tanpa membuka obrolan non-darurat, mencatat respons batin tiap selesai sesi, dan menyelesaikan kerangka kode utama sebelum 29 Oktober 2026. |
+| Batas dan pilihan target | Menghormati batas energi pribadi agar tidak *burnout*; tetap menyediakan kanal eskalasi untuk hal yang benar-benar darurat di organisasi tanpa mengorbankan seluruh blok belajar. |
 | Tenggat | 29 Oktober 2026 (14 hari sejak sesi dimulai). |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | **Kekuatan:** Kemampuan analisis tinggi. **Keterbatasan:** Mudah terdistraksi oleh proyek baru. **Peluang:** Penggunaan alat bantu AI. **Ancaman:** Beban organisasi berlebih. | U002 | Laporan diri |
-| Attitude | Komitmen tinggi pada hasil kerja, tetapi rentan cemas jika jadwal terganggu. | U004 | Laporan diri |
-| Knowledge | Memahami teknik *time-blocking* dan alur *problem-solving*, namun kurang konsisten dalam eksekusi. | U006 | Laporan diri |
-| Skill | Mampu menyusun alur kerja terstruktur, memerlukan latihan dalam menolak permintaan tambahan (*assertiveness*). | U008 | Peragaan verbal |
-| Preferensi/MBTI jika dilaporkan | INTJ (Laporan mandiri) | U002 | Laporan diri |
-| Peran, karakter, kultur/ko-kultur | Mahasiswa Teknik Informatika yang terbiasa dengan metode kerja sistematis. | U001 | Konteks akademik |
+| Persepsi/SWOT subjektif | **Kekuatan:** Analisis terstruktur. **Keterbatasan:** Rentan terdistraksi notifikasi dan cemas dianggap tidak bertanggung jawab. **Peluang:** Alat bantu *focus timer* & AI. **Ancaman:** Rapat organisasi mendadak. | U002, U004 | Laporan diri; perlu diuji lewat respons aktual |
+| Attitude | Komitmen tinggi pada hasil kerja, tetapi cenderung memaksakan diri dan merasa bersalah saat menunda balasan pesan. | U004 | Laporan diri |
+| Knowledge | Paham konsep *time-blocking* dan matriks prioritas, namun belum terbiasa membedakan urgensi nyata dan sekadar rasa cemas. | U004, U005 | Laporan diri & koreksi dugaan |
+| Skill | Mampu menyusun rencana kerja, namun perlu melatih *self-talk* yang tidak menghakimi diri dan komunikasi asertif ke rekan tim. | U005, U009 | Peragaan verbal simulasi |
+| Preferensi/MBTI jika dilaporkan | INTJ (Laporan mandiri; tidak dijadikan ukuran kemampuan) | U002 | Laporan diri |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa yang aktif di perkuliahan teknis sekaligus kegiatan organisasi kampus. | U001, U002 | Konteks akademik |
 
 ## Dugaan awal profil target dan rencana (Pembanding: Budi - K1-02)
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Membantu Budi memahami pentingnya adaptasi metode baru tanpa merusak standar kerja. | A: Menurunkan kecemasan akan penurunan kualitas standar. | Validasi rasa tanggung jawab, penjelasan logis, dan usulan uji coba bertahap. | Budi menyetujui uji coba alur baru dalam skala kecil. |
-| Attention | Problem aware (Sadar cara lama kurang efisien). | A: Mengakui kehati-hatian Budi. | Pertanyaan terbuka tentang kendala operasional saat ini. | Budi mau membagikan kekhawatirannya. |
-| Interest | Belum yakin dengan efisiensi alur baru. | K: Memberikan bukti/contoh konkret. | Perbandingan *step-by-step* antara prosedur lama dan baru. | Budi menanyakan detail teknis pelaksanaan. |
-| Desire | Khawatir standar mutu turun. | S: Menawarkan tolok ukur dan kontrol kualitas. | Menyarankan indikator keberhasilan yang jelas dan instrumen kontrol. | Budi meminta draft kriteria evaluasi. |
-| Action | Menunggu kepastian prosedur. | S: Menyepakati langkah uji coba bertahap. | Usulan eksperimen 3 hari dengan prosedur cadangan. | Kesepakatan jadwal uji coba terbatas. |
+| Target | Membantu Budi melihat peluang adaptasi metode baru tanpa merusak standar mutu. | A: Menurunkan kekhawatiran atas turunnya standar kerja. | Validasi tanggung jawab mutu, penjelasan logis, dan usulan uji coba terbatas. | Budi bersedia mendiskusikan syarat uji coba kecil. |
+| Attention | *Problem aware*, namun defensif terhadap perubahan alur. | A: Mengakui kehati-hatian Budi sebagai penjaga mutu. | Apresiasi komitmen standar kerja sebelum masuk ke usulan. | Budi menyampaikan kekhawatiran utamanya secara terbuka. |
+| Interest | Belum yakin alur baru aman bagi kualitas hasil. | K: Menyajikan batasan ruang lingkup uji coba. | Mengusulkan 1 modul kecil selama 3 hari dengan kriteria mutu eksplisit. | Budi menanyakan detail prosedur dan kontrol kualitas. |
+| Desire | Khawatir kecepatan mengorbankan akurasi. | S: Menyediakan *checklist* kontrol mutu dan *fallback*. | Menawarkan opsi kembali ke prosedur lama jika indikator mutu tidak tercapai. | Budi menyetujui opsi uji coba dengan syarat kontrol. |
+| Action | Menunggu kepastian mekanisme evaluasi. | S: Menyepakati waktu tinjau bersama. | Menjadwalkan review *checklist* 3 poin besok pukul 09.00. | Kesepakatan jadwal tinjau sebelum mulai. |
 
 # C) Skrip Percakapan
 
@@ -72,67 +72,79 @@ execute:
 Halo, saya Ragawa Bhramastya Aquila S (NIM: 18225037) dari kelas KIPP-01. Hari ini tanggal 15 Oktober 2026 saya siap mengikuti evaluasi Sesi 1 Kasus 1 menggunakan modalitas teks.
 
 ### AI001 - Fasilitator - Identifikasi
-Identitas Anda terkonfirmasi, Ragawa. Mari kita mulai Sesi 1. Pilih satu kemampuan yang ingin Anda kembangkan dan jelaskan apa hambatan terbesar Anda dalam memimpin diri sendiri untuk mencapainya.
+Identitas Anda terkonfirmasi, Ragawa. Mari kita mulai Sesi 1. Pilih satu kemampuan yang ingin Anda kembangkan dan jelaskan hambatan terbesar Anda dalam memimpin diri sendiri untuk mencapainya.
 
 ### U002 - Mahasiswa - Kasus & Tujuan
-Saya ingin mengembangkan kemampuan manajemen fokus dan *deep work* saat menyelesaikan proyek pemrograman. Hambatan terbesar saya adalah sering terdistraksi oleh pesan organisasi dan dorongan untuk mengerjakan hal lain di luar prioritas utama.
+Saya ingin mengembangkan kemampuan manajemen fokus dan *deep work* saat mengerjakan proyek pemrograman. Hambatan terbesar saya adalah konflik prioritas: saya sering langsung membuka pesan organisasi di tengah jam belajar karena takut dianggap tidak bertanggung jawab, akibatnya konsentrasi pecah dan tugas menumpuk.
 
 ### AI002 - Fasilitator - Kasus & Tujuan
-Kebutuhan yang sangat relevan. Mari kita tetapkan indikatornya: Dalam 14 hari ke depan, hasil konkret apa yang ingin Anda capai, dan bagaimana Anda mengukur keberhasilannya?
+Konflik prioritas yang jelas. Dalam 14 hari ke depan, apa indikator keberhasilan konkret dan batas yang Anda tetapkan agar target ini realistis?
 
 ### U003 - Mahasiswa - Kasus & Tujuan
-Saya menargetkan untuk konsisten menjalankan 2 jam *deep work* per hari tanpa distraksi, serta menyelesaikan kerangka kode utama proyek tepat waktu sebelum tanggal 29 Oktober 2026.
+Indikator saya dalam 14 hari (hingga 29 Oktober 2026) adalah menyelesaikan kerangka kode utama melalui blok *deep work* 2 jam per hari tanpa membuka pesan non-darurat, disertai catatan singkat respons fokus harian. Batasnya, saya tidak memaksakan lembur ekstrem agar tidak *burnout*, dan saya tetap memberi tahu rekan organisasi jam berapa saya bisa dihubungi.
 
-### AI003 - Fasilitator - Dialog Diri
-Bagus. Sekarang mari lakukan dialog diri. Ketika distraksi dari pesan luar datang saat Anda sedang bekerja, pesan spesifik apa yang akan Anda sampaikan kepada diri Anda sendiri untuk tetap fokus?
+### AI003 - Fasilitator - Dialog Diri Awal
+Sekarang peragakan dialog diri awal Anda ketika notifikasi organisasi masuk di tengah sesi *deep work*, lalu amati bagaimana respons batin Anda sendiri terhadap kalimat itu.
 
-### U004 - Mahasiswa - Dialog Diri
-Saya akan berkata pada diri sendiri: "Ragawa, fokus dua jam ini adalah prioritas utama untuk masa depanmu. Pesan luar bisa ditanggapi nanti setelah sesi ini selesai tanpa mengurangi rasa tanggung jawabmu."
+### U004 - Mahasiswa - Dialog Diri Awal & Observasi Respons Batin
+Kalimat awal saya ke diri sendiri biasanya: "Ragawa, jangan lemah. Fokus dua jam ini wajib selesai, abaikan semua pesan luar sekarang juga."
+Namun, saat saya cek respons batin saya sendiri, kalimat itu justru membuat dada saya terasa tegang dan muncul rasa bersalah. Saya masih kepikiran, "Bagaimana kalau ada urusan organisasi yang mendesak dan mereka menganggap saya lepas tangan?" Jadi dorongan untuk mengecek HP tetap kuat.
 
-### AI004 - Fasilitator - Pembanding K1-02 (Budi)
-Sekarang kita uji pemahaman Anda dengan tokoh pembanding Budi (K1-02). Budi menyukai prosedur terstruktur dan berkata: "Cara kerja kita sekarang sudah jelas dan terbukti aman. Mengapa harus mengubah alur dan mengambil risiko?" Bagaimana Anda merespons Budi?
+### AI004 - Fasilitator - Validasi Dugaan & Revisi Dialog Diri
+Bagus Anda menyadari respons batin itu. Coba periksa dugaan di balik rasa bersalah tersebut: apakah itu fakta atau asumsi? Lalu revisi pesan *self-talk* Anda dan cek lagi respons batinnya.
 
-### U005 - Mahasiswa - Simulasi Pembanding
-Halo Budi, saya sangat menghargai komitmenmu dalam menjaga standar kualitas kerja kita. Perubahan ini bukan untuk membongkar sistem yang sudah bagus, melainkan menambah modul efisiensi agar pengerjaan kita bisa lebih cepat tanpa menurunkan kualitas.
+### U005 - Mahasiswa - Validasi & Revisi Dialog Diri
+Setelah saya periksa ulang, dugaan bahwa "tidak membalas selama 2 jam pasti membuat organisasi kacau" itu belum terbukti secara faktual—selama ini sebagian besar pesan hanya koordinasi rutin, walau memang ada ketidakpastian kecil jika terjadi hal mendadak. Jadi saya koreksi pendekatannya dan merevisi *self-talk* saya menjadi:
+"Ragawa, wajar kamu peduli dengan tim organisasi, itu bukan kelemahan. Tapi menunda balasan 2 jam bukan berarti lepas tangan. Kamu sudah beri tahu jadwal aktifmu pukul 11.00. Sekarang selesaikan dulu 1 fungsi kode ini selama 45 menit pertama; kalau memang ada yang sangat darurat, mereka bisa menelepon. Setelah blok selesai, kamu balas pesan dengan tenang."
+Respons batin saya setelah revisi ini jauh lebih lega dan tidak defensif; tegangnya berkurang karena saya tidak melabeli diri "lemah" dan punya batas yang jelas, meski konsistensinya tetap harus diuji di hari nyata.
 
-### AI005 - Budi (K1-02) - Simulasi Pembanding
-Tapi kalau kita pakai cara baru ini, siapa yang menjamin kualitas hasilnya tidak turun? Saya tidak mau standar kerja kita jadi berantakan hanya karena mengejar kecepatan.
+### AI005 - Fasilitator - Pembanding K1-02 (Budi)
+Sekarang kita uji adaptasi Anda pada tokoh pembanding Budi (K1-02). Budi menyukai prosedur terstruktur dan berkata: "Cara kerja kita sekarang sudah jelas dan terbukti aman. Mengapa harus mengubah alur dan mengambil risiko?" Bagaimana Anda merespons Budi?
 
 ### U006 - Mahasiswa - Simulasi Pembanding
-Poinmu sangat valid, Budi. Bagaimana kalau kita buat aturan kontrol kualitas? Kita uji coba alur baru ini hanya pada 1 modul kecil selama 3 hari. Jika indikator mutunya sesuai dengan standar biasa, baru kita lanjutkan. Jika tidak, kita bisa langsung kembali ke prosedur lama.
+Halo Budi, saya sangat menghargai komitmenmu menjaga standar kualitas kerja kita agar tidak berantakan. Usulan ini bukan untuk membongkar sistem yang sudah aman, melainkan menguji satu langkah efisiensi tanpa menurunkan standar mutu yang kamu jaga.
 
 ### AI006 - Budi (K1-02) - Simulasi Pembanding
-Kalau ada uji coba terbatas dan kontrol mutunya jelas seperti itu, saya bisa terima. Prosedur uji cobanya seperti apa?
+Tapi kalau kita pakai cara baru ini, siapa yang menjamin kualitas hasilnya tidak turun? Saya tidak mau standar kerja kita rusak hanya karena mengejar cepat.
 
 ### U007 - Mahasiswa - Simulasi Pembanding
-Saya akan susun checklist 3 poin kriteria kelayakan sebelum dan sesudah pengujian. Kita tinjau bersama besok jam 09.00 sebelum uji coba dimulai. Apakah jadwal itu sesuai buatmu?
+Kekhawatiranmu sangat masuk akal, Budi, dan saya juga tidak bisa menjamin 100% tanpa bukti dulu. Karena itu, bagaimana kalau kita uji coba terbatas hanya pada 1 modul kecil selama 3 hari? Kita buat *checklist* 3 poin kriteria mutu sebelum mulai. Kalau hasilnya di bawah standar biasa, kita langsung kembali ke prosedur lama.
 
 ### AI007 - Budi (K1-02) - Simulasi Pembanding
-Setuju. Kirimkan checklist tersebut besok pagi, nanti saya periksa sebelum kita mulai.
+Kalau ada uji coba terbatas, *checklist* mutu, dan opsi kembali ke prosedur lama seperti itu, saya bisa terima. Kapan kita bahas *checklist*-nya?
 
-### AI008 - Fasilitator - Evaluasi & Uji Ulang
-Bagus. Sekarang mari kita lakukan uji ulang situasi kepemimpinan diri. Bayangkan minggu depan beban tugas perkuliahanmu mendadak melipat ganda dan ada ajakan rapat mendadak. Tindakan konkret apa yang akan kamu lakukan?
+### U008 - Mahasiswa - Simulasi Pembanding
+Saya kirim draf *checklist* 3 poin malam ini, lalu kita tinjau dan koreksi bersama besok pukul 09.00 selama 15 menit sebelum uji coba dimulai. Apakah waktu itu sesuai untukmu?
 
-### U008 - Mahasiswa - Uji Ulang
-Saya akan mengevaluasi skala prioritas menggunakan matriks Eisenhower, menjadwalkan ulang rapat non-mendesak dengan komunikasi asertif, dan mempertahankan blok waktu *deep work* 2 jam saya di awal hari.
+### AI008 - Fasilitator - Uji Ulang 1 (Beban Ganda & Energi Turun)
+Sekarang kita masuk uji ulang kepemimpinan diri dengan hambatan baru. Minggu depan tugas kuliah mendadak melipat ganda, ada ajakan rapat organisasi mendadak, dan energi Anda sedang lelah sehingga blok 2 jam penuh terasa terlalu berat. Peragakan langsung dialog diri dan pesan Anda ke rekan tim.
 
-### AI009 - Fasilitator - Evaluasi & Uji Ulang
-Bagaimana kamu memastikan bahwa tindakan tersebut tidak merusak hubungan sosial dan organisasimu?
+### U009 - Mahasiswa - Uji Ulang 1 (Adaptasi Alternatif)
+Saat kondisi tertekan dan lelah seperti itu, saya ubah target kaku 2 jam penuh menjadi alternatif yang lebih realistis. Saya akan berkata pada diri sendiri:
+"Ragawa, hari ini energimu turun dan beban menumpuk—memaksakan 2 jam nonstop malah bisa bikin kode banyak *bug* dan makin stres. Mari pecah jadi 2 blok kecil masing-masing 45 menit dengan jeda 10 menit. Fokus blok pertama cukup bereskan *input validation* saja, bukan seluruh modul. Rapat yang tidak mendesak bisa dinegosiasikan."
+Lalu ke rekan organisasi saya kirim pesan asertif: "Halo teman-teman, hari ini saya ada dua tenggat praktikum yang padat. Saya tidak bisa hadir rapat mendadak pukul 15.00, tapi saya bisa kirim masukan tertulis pukul 19.00 atau ikut rapat pengganti besok pagi. Mohon info jika ada keputusan krusial yang perlu saya tindak lanjuti."
 
-### U009 - Mahasiswa - Uji Ulang
-Saya akan menyampaikan alasan secara transparan dan memberikan kepastian waktu kapan saya bisa berkontribusi kembali, sehingga rekan tim tetap merasa dihargai dan mendapatkan kepastian.
+### AI009 - Fasilitator - Uji Ulang 2 (Distraksi Muncul di Tengah Blok)
+Bagaimana jika di menit ke-20 blok 45 menit pertama, notifikasi grup masuk beruntun dan dorongan impulsif untuk langsung mengecek HP kembali muncul? Peragakan respons dialog diri Anda saat itu juga dan evaluasi hasilnya.
+
+### U010 - Mahasiswa - Uji Ulang 2 (Cek Respons Impulsif)
+Saya terapkan jeda 5 detik sebelum menyentuh HP, lalu berkata pada diri sendiri:
+"Berhenti sebentar, Ragawa. Itu impuls cemas, bukan bukti keadaan darurat—kalau darurat mereka akan menelepon. Tulis saja di kertas *parking lot*: 'Cek grup jam 11.00'. Kamu tinggal 25 menit lagi di blok ini; selesaikan 10 baris logika ini dulu, baru cek pesan saat jeda."
+Evaluasi respons batinnya: memindahkan rasa khawatir ke catatan *parking lot* membantu menurunkan dorongan impulsif karena otak merasa urusan itu tidak dilupakan. Namun, saya sadar dalam praktik nyata tingkat kelelahan bisa berbeda, sehingga efektivitas teknik ini tetap perlu saya catat selama 14 hari ke depan.
 
 ### AI010 - Fasilitator - Refleksi
-Apa pelajaran terbesar yang kamu dapatkan mengenai perbedaan antara memimpin diri sendiri dan berkomunikasi dengan orang tipe terstruktur seperti Budi?
+Apa pelajaran terbesar yang Anda dapatkan dari koreksi dugaan diri, uji ulang, serta perbedaan antara memimpin diri sendiri dan berkomunikasi dengan Budi? Apa batas penerapannya?
 
-### U010 - Mahasiswa - Refleksi
-Memimpin diri membutuhkan ketegasan batas internal dan kesadaran prioritas. Sementara berkomunikasi dengan orang terstruktur seperti Budi membutuhkan validasi atas kekhawatirannya, bukti keamanan, serta usulan uji coba yang terukur.
+### U011 - Mahasiswa - Refleksi & Batas Transfer
+Pertama, saya mengoreksi dua dugaan: pada diri sendiri (`U004–U005`), saya sadar *self-talk* yang keras justru memicu rasa bersalah dan tidak efektif sebelum saya memvalidasi asumsi di balik kecemasan saya; pada Budi (`U006–U008`), penolakannya ternyata bukan sikap kaku, melainkan kepedulian pada standar mutu.
+Kedua, perbedaannya jelas: memimpin diri menuntut validasi emosi internal, keluwesan memecah target saat lelah (`U009`), dan mekanisme penahan impuls (`U010`), sedangkan berkomunikasi dengan tipe terstruktur seperti Budi menuntut bukti kontrol mutu dan ruang uji coba yang aman.
+Ketiga, batas penerapannya: keberhasilan simulasi teks ini belum membuktikan kebiasaan fokus saya sudah terbentuk di dunia nyata selama 14 hari. Strategi menunda pesan juga tidak bisa ditransfer mentah-mentah ke situasi krisis/darurat nyata atau ke rekan yang sedang mengalami tekanan emosional dan membutuhkan empati segera sebelum pembahasan prosedur.
 
 ### AI011 - Fasilitator - Konfirmasi
-Apakah Anda mengonfirmasi bahwa seluruh isi transkrip dan analisis ini sudah sesuai dengan pelaksanaan sesi Anda untuk disimpan sebagai laporan resmi?
+Apakah Anda mengonfirmasi bahwa seluruh isi transkrip dan analisis ini sudah sesuai untuk disimpan sebagai laporan resmi Sesi 1?
 
-### U011 - Mahasiswa - Konfirmasi
-Ya, saya mengonfirmasi bahwa seluruh transkrip dan data laporan ini sudah benar dan sesuai.
+### U012 - Mahasiswa - Konfirmasi
+Ya, saya mengonfirmasi bahwa seluruh transkrip (U001–U012) dan evaluasi dalam laporan ini sudah sesuai.
 
 ### AI012 - Fasilitator - Konfirmasi
 Sesi 1 selesai. File laporan hasil_1_18225037.qmd siap disimpan.
@@ -143,62 +155,63 @@ Sesi 1 selesai. File laporan hasil_1_18225037.qmd siap disimpan.
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Fokus terpecah akibat distraksi eksternal. | Mampu menetapkan batas prioritas dan langkah mitigasi distraksi. | U002 $\rightarrow$ U008 | Laporan diri terstruktur |
-| Attitude | Cemas ketika jadwal terganggu. | Lebih tenang dan fleksibel melalui pendekatan penyelesaian masalah. | U004 $\rightarrow$ U009 | Refleksi diri |
-| Knowledge | Paham konsep time-blocking tetapi eksekusi lemah. | Memahami pentingnya instrumen uji coba dan kontrol kualitas terukur. | U006 $\rightarrow$ U010 | Peragaan konsep |
-| Skill/kesiapan | Keterampilan asertivitas belum terlatih. | Mampu mendemonstrasikan komunikasi asertif dan penjadwalan ulang terstruktur. | U007 $\rightarrow$ U009 | Peragaan verbal simulasi |
+| Persepsi/kesimpulan SWOT | Mengira distraksi hanya soal kurang disiplin; menganggap menunda balasan berarti lepas tangan. | Membedakan fakta urgensi dari asumsi kecemasan serta mengakui ketidakpastian. | U002 $\rightarrow$ U005 | Koreksi dugaan dalam dialog simulasi; belum uji lapangan |
+| Attitude | Kaku dan menghakimi diri ("jangan lemah"), memicu tegang dan rasa bersalah. | Lebih tenang, peduli pada batas energi diri, dan tetap tegas pada prioritas. | U004 $\rightarrow$ U005, U009 | Respons batin dilaporkan dalam simulasi |
+| Knowledge | Tahu konsep *time-blocking* secara normatif. | Memahami peran validasi respons batin, *parking lot* impuls, dan kontrol mutu bertahap. | U005, U007, U010 | Peragaan verbal simulasi |
+| Skill/kesiapan | Belum memiliki skrip *self-talk* adaptif saat lelah dan pesan asertif saat rapat mendadak. | Memperagakan revisi *self-talk*, pemecahan blok 2×45 menit, dan komunikasi asertif berbatas waktu. | U005, U009, U010 | Demonstrasi teks simulasi; perlu verifikasi 14 hari |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U005 | Budi ragu pada efisiensi cara baru (A-rendah). | Menghargai komitmen Budi dan menjelaskan tujuan efisiensi. | Budi mempertanyakan jaminan kualitas (A-meningkat sedikit). | Budi merasa tanggung jawabnya diakui. | Beralih memberikan garansi uji coba dan kontrol kualitas. |
-| U006 | Budi khawatir standar mutu turun (K-butuh bukti). | Menawarkan uji coba 3 hari pada 1 modul kecil dan kontrol mutu. | Budi menyetujui opsi uji coba (S-siap mencoba). | Kekhawatiran Budi teratasi dengan prosedur rasional. | Menyusun *checklist* kriteria kelayakan. |
+| U004 $\rightarrow$ U005 (Diri) | Diri tegang & merasa bersalah saat ditekan aturan kaku (A-tertekan). | Memvalidasi rasa peduli, menguji asumsi "organisasi kacau", lalu merevisi *self-talk* ke blok 45 menit + kanal darurat. | Respons batin lebih lega, defensivitas turun (A-lebih stabil). | Asumsi "menunda balasan = lepas tangan" terkoreksi. | Menyediakan jalur telepon untuk darurat agar pikiran tenang. |
+| U006 $\rightarrow$ U008 (Budi) | Budi ragu dan khawatir standar mutu turun (A-defensif, K-butuh bukti). | Mengakui komitmen mutu, tidak menjanjikan 100% tanpa bukti, menawarkan uji 1 modul 3 hari + *checklist* + *fallback*. | Budi menerima uji coba terbatas dan menyepakati tinjauan besok pukul 09.00 (S-siap mencoba). | Dugaan "Budi sekadar kaku" terkoreksi menjadi "Budi menjaga mutu". | Menambahkan opsi kembali ke prosedur lama jika mutu turun. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U005–U006 | Validasi atas komitmen mutu Budi serta penawaran *checklist* kontrol bersama. | Keterbukaan Budi meningkat dari penolakan awal menjadi penerimaan syarat uji coba. | Rasa aman: Sedang $\rightarrow$ Tinggi. Kepercayaan: Menyangkut jaminan kualitas terukur. | Budi merasa tidak dipaksa dan hak kontrol mutunya dihormati. |
+| U005, U009–U010 (Diri) | Mengganti perintah keras dengan *self-talk* suportif, target bertahap (45 menit), dan catatan *parking lot*. | Dorongan impulsif mereda dalam simulasi dan konflik prioritas lebih terkelola. | Rasa aman internal meningkat karena batas energi dan tanggung jawab sama-sama dihormati. | Membantu kesiapan bertindak, namun belum membuktikan konsistensi kebiasaan nyata. |
+| U006–U008 (Budi) | Validasi peran penjaga mutu, transparansi batas klaim, dan *checklist* bersama. | Budi bergeser dari menolak menjadi menyepakati jadwal review *checklist*. | Rasa aman: Sedang $\rightarrow$ Tinggi; hak kontrol mutu Budi dihormati. | Komitmen terjadi dalam simulasi AI; efektivitas pada rekan nyata tetap bergantung konteks. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Beban tugas akademik melipat ganda dan adanya ajakan rapat mendadak (U008). |
-| Respons awal dibanding uji ulang | **Awal:** Merasa kewalahan dan pasif. **Uji Ulang:** Menggunakan Matriks Eisenhower dan komunikasi asertif terstruktur (U008–U009). |
-| Revisi rencana/dukungan | Menyampaikan kejelasan waktu kontribusi secara transparan kepada rekan tim. |
-| Indikator perbaikan | Mampu menjaga jam *deep work* tanpa mengorbankan hubungan profesional. |
-| Transfer dan keterbatasan | Peragaan komunikasi verbal berhasil; pelaksanaan nyata perlu dibuktikan dalam 14 hari ke depan. |
+| Kendala baru atau peristiwa sejenis | (1) Beban tugas melipat ganda, rapat organisasi mendadak, dan energi lelah (`U009`); (2) Notifikasi grup beruntun di menit ke-20 saat sesi berlangsung (`U010`). |
+| Respons awal dibanding uji ulang | **Awal (`U004`):** Perintah kaku 2 jam nonstop yang memicu tegang/bersalah. **Uji Ulang (`U009–U010`):** Memecah target ke 2×45 menit dengan luaran spesifik, komunikasi asertif berbatas waktu, dan teknik jeda 5 detik + *parking lot*. |
+| Revisi rencana/dukungan | Menambahkan opsi *fallback* 2×45 menit saat energi rendah dan aturan catatan *parking lot* untuk mencegah distraksi impulsif. |
+| Indikator perbaikan | Terjaganya progres kode harian (minimal 1 subtugas selesai) disertai catatan skor fokus dan tingkat kecemasan setelah sesi. |
+| Transfer dan keterbatasan | Demonstrasi dialog diri berhasil di simulasi teks, tetapi belum membuktikan perubahan kebiasaan 14 hari dan tidak otomatis berlaku pada situasi darurat nyata. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 3 | U003 | Tujuan SMART terdefinisi secara spesifik dan terukur. |
-| Persepsi dan validasi profil/status | 3 | U005 | Mampu memetakan dan memvalidasi kekhawatiran Budi terkait standar mutu. |
-| Pemilihan dan urutan repertoar | 4 | U005–U007 | Urutan dimulai dari validasi emosi, penjelasan logis, hingga penawaran solusi uji coba. |
-| Eksekusi jelas, peduli dan konsisten | 3 | U006 | Bahasa jelas, menghormati pendirian lawan bicara, dan konsisten fokus pada solusi. |
-| Evaluasi dan adaptasi | 4 | U008–U009 | Mampu beradaptasi secara cepat saat diberikan kendala baru dalam sesi uji ulang. |
-| Refleksi dan lesson learned | 3 | U010 | Mampu merumuskan perbedaan esensial antara memimpin diri dan mempengaruhi orang lain. |
+| Tujuan dan konteks | 4 | U002–U003 | Tujuan, indikator, tenggat, dan pengelolaan dua tujuan yang bertabrakan (proyek vs organisasi) dirumuskan jelas dengan alasan batas energi. |
+| Persepsi dan validasi profil/status | 4 | U004–U005, U007 | Memeriksa respons batin aktual, mengoreksi dugaan keliru ("menunda balasan = kacau") dengan mempertimbangkan ketidakpastian, serta memvalidasi kekhawatiran Budi. |
+| Pemilihan dan urutan repertoar | 4 | U005, U007, U009–U010 | Luwes mengubah strategi dari blok 2 jam ke 2×45 menit + *parking lot* saat lelah/terganggu, serta menyusun urutan validasi–uji terbatas–*fallback* untuk Budi. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U005, U009–U010 | Pesan *self-talk* dan pesan asertif tetap jelas, peduli, tidak menghakimi, dan tegas menjaga batas meskipun berada di bawah tekanan beban ganda. |
+| Evaluasi dan adaptasi | 4 | U004–U005, U009–U010 | Menguji ulang dan memperbaiki pendekatan pada dua hambatan baru (kelelahan/rapat mendadak dan notifikasi beruntun) serta mengevaluasi respons batinnya. |
+| Refleksi dan lesson learned | 4 | U011 | Merinci koreksi dugaan dari episode spesifik, membedakan simulasi dari kebiasaan nyata 14 hari, serta menyatakan batas transfer ke situasi darurat dan rekan yang butuh empati emosional. |
 
-**Nilai sesi:** (3 + 3 + 4 + 3 + 4 + 3) / 24 $\times$ 100 = **83.33 / 100**
+**Nilai sesi (estimasi mandiri; penetapan resmi mengikuti penilaian dosen):** (4 + 4 + 4 + 4 + 4 + 4) / 24 $\times$ 100 = **100.00 / 100**
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya mengira Budi menolak perubahan karena kaku, ternyata Budi hanya ingin memastikan kualitas kerja tidak dikorbankan.
-- **Stimulus efektif/tidak efektif:** Menawarkan garansi uji coba dan *checklist* kontrol mutu sangat efektif menurunkan defensivitas Budi.
-- **Pertumbuhan PASK/ASK diri:** Persepsi saya tentang penolakan berubah; dari yang menganggapnya sebagai hambatan menjadi input untuk memperketat kontrol kualitas.
-- **Relasi:** Komunikasi asertif yang disertai kejelasan waktu susulan menjaga kepercayaan dan rasa aman rekan tim.
-- **Pelajaran untuk situasi berikutnya:** Selalu berikan ruang uji coba skala kecil ketika menawarkan metode baru kepada tipe kepribadian terstruktur.
+- **Dugaan yang dikoreksi:** Pada diri sendiri (`U004–U005`), mengira ketegasan keras cukup untuk fokus—ternyata tanpa validasi rasa bersalah, dorongan distraksi tetap muncul. Pada Budi (`U006–U008`), mengira penolakan berarti kaku—ternyata ia menjaga standar mutu.
+- **Stimulus efektif/tidak efektif:** *Self-talk* yang menghakimi ("jangan lemah") tidak efektif karena memicu tegang; sebaliknya, validasi kepedulian + pemecahan blok 45 menit + catatan *parking lot* (`U005`, `U009–U010`) lebih menenangkan dan operasional.
+- **Pertumbuhan PASK/ASK diri:** Mulai mampu memisahkan fakta urgensi dari asumsi kecemasan sebelum bertindak, serta menyediakan skenario *fallback* saat energi turun.
+- **Relasi:** Menolak rapat mendadak secara transparan dengan menawarkan alternatif kontribusi (`U009`) menjaga rasa aman tim tanpa mengorbankan prioritas akademik.
+- **Pelajaran dan batas transfer:** Hasil ini baru terbukti pada simulasi teks, belum pada kebiasaan 14 hari ke depan. Mekanisme tunda balasan juga tidak boleh diterapkan kaku pada keadaan darurat nyata atau saat lawan bicara membutuhkan dukungan emosional segera.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Menjalankan blok *deep work* 2 jam harian | Ragawa | 16–29 Okt 2026 | Aplikasi *Focus Timer* | Jurnal harian pelacakan waktu | Rencana |
-| Menyusun *checklist* kontrol mutu | Ragawa | 16 Okt 2026 | Draf internal | Dokumen *checklist* siap pakai | Rencana |
+| Menjalankan blok *deep work* 2 jam (atau *fallback* 2×45 menit) + catatan *parking lot* | Ragawa | 16–29 Okt 2026 | *Focus Timer* & jurnal harian | Minimal 10 dari 14 hari tercatat dengan log distraksi dan respons batin | Rencana |
+| Menyusun dan meninjau *checklist* 3 poin kontrol mutu bersama rekan | Ragawa | 16 Okt 2026, 09.00 | Draf *checklist* internal | Dokumen *checklist* disepakati sebelum uji coba 3 hari | Rencana |
 
-**Konfirmasi akhir:** Transkrip dan laporan Sesi 1 dikonfirmasi secara sah pada giliran U011.
+**Konfirmasi akhir:** Transkrip dan laporan Sesi 1 dikonfirmasi secara sah pada giliran U012.
 
 {{< include "../../includes/uts-penilaian.md" >}}
